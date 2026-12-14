@@ -1,0 +1,13 @@
+{
+  "zone": "ZONE_FREE",
+  "owner": null,
+  "token": null,
+  "deadline": null,
+  "queue": [],
+  "error": null,
+  "completed": [],
+  "fastened": [],
+  "product_finished": false,
+  "events": [],
+  "conveyor_permit": false
+}

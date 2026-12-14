@@ -1,0 +1,590 @@
+﻿action,step,kind,operation,model_start_s,modeled_duration_s,source,real_process_time_s
+BASE,0,axis,后续零件上料,0.0,2.4375,Quintic conveyor speed/acceleration bound,NA
+BASE,1,motion,抓取接近,2.4375,2.010352099225264,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,2,motion,抓取轴向接近,4.447852099225264,6.250000000000008,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,3,attach,吸附/夹持 Base Plat,10.697852099225273,0.25,Configured conceptual tool/state operation,NA
+BASE,4,motion,抬起工件,10.947852099225273,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,5,motion,安全通道抬升,17.197852099225273,15.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,6,motion,高位转移至装配位,32.82285209922527,3.296551111731012,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,7,motion,从高位下降至接近点,36.119403210956285,15.625000000000007,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,8,motion,装配轴向就位,51.74440321095629,6.249999999999992,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,9,release,释放 Base Plat,57.994403210956285,0.25,Configured conceptual tool/state operation,NA
+BASE,10,motion,装配退刀,58.244403210956285,6.250000000000008,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,11,motion,回程抬升避让,64.49440321095629,21.875,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+BASE,12,motion,经高位返回安全等待,86.36940321095629,4.022273662422623,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,0,axis,后续零件上料,0.0,3.1875,Quintic conveyor speed/acceleration bound,NA
+M1,1,motion,抓取接近,3.1875,2.6143689016961074,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,2,motion,抓取轴向接近,5.801868901696107,6.250000000459934,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,3,attach,吸附/夹持 Support Base,12.051868902156041,0.25,Configured conceptual tool/state operation,NA
+M1,4,motion,抬起工件,12.301868902156041,6.249999932804742,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,5,motion,转移至装配位,18.551868834960782,4.900606924353635,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,6,motion,装配轴向就位,23.452475759314417,6.250000000953307,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,7,release,释放 Support Base,29.702475760267724,0.25,Configured conceptual tool/state operation,NA
+M1,8,motion,装配退刀,29.952475760267724,6.249999999930495,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1,9,motion,返回安全等待,36.20247576019822,4.233726019439081,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,0,axis,螺钉送料 R2_Fastening_socket head cap screw_iso-4,0.0,0.7208744689611362,Quintic conveyor speed/acceleration bound,NA
+M1_FASTEN,1,tool,选择批头 H4,0.7208744689611362,0.6,Configured conceptual tool/state operation,NA
+M1_FASTEN,2,motion,PICK_APPROACH R2_Fastening_socket head cap screw_iso-4,1.320874468961136,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,3,motion,PICK_SOCKET R2_Fastening_socket head cap screw_iso-4,3.5219877136007245,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,4,attach,吸附/夹持 R2_Fastening_socket head cap screw_iso-4,7.27198774135538,0.25,Configured conceptual tool/state operation,NA
+M1_FASTEN,5,motion,PICK_LIFT R2_Fastening_socket head cap screw_iso-4,7.52198774135538,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,6,motion,HOLE_APPROACH R2_Fastening_socket head cap screw_iso-4,11.271987740976483,4.177950358544962,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,7,motion,INSERT_START R2_Fastening_socket head cap screw_iso-4,15.449938099521445,3.7500000000020606,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,8,motion,ILLUSTRATIVE_FASTENING R2_Fastening_socket head cap screw_iso-4,19.199938099523507,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,9,release,释放 R2_Fastening_socket head cap screw_iso-4,19.824938099523507,0.25,Configured conceptual tool/state operation,NA
+M1_FASTEN,10,motion,RETRACT R2_Fastening_socket head cap screw_iso-4,20.074938099523507,3.7499999999854836,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,11,motion,返回安全等待,23.82493809950899,4.816093321116434,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,12,screw_complete,紧固完成 R2_Fastening_socket head cap screw_iso-4,28.641031420625424,0.05,Configured conceptual tool/state operation,NA
+M1_FASTEN,13,axis,螺钉送料 R2_Fastening_socket head cap screw_iso-5,28.691031420625425,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M1_FASTEN,14,tool,选择批头 H4,29.34174385071007,0.6,Configured conceptual tool/state operation,NA
+M1_FASTEN,15,motion,PICK_APPROACH R2_Fastening_socket head cap screw_iso-5,29.941743850710072,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,16,motion,PICK_SOCKET R2_Fastening_socket head cap screw_iso-5,32.14285709534966,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,17,attach,吸附/夹持 R2_Fastening_socket head cap screw_iso-5,35.89285712310432,0.25,Configured conceptual tool/state operation,NA
+M1_FASTEN,18,motion,PICK_LIFT R2_Fastening_socket head cap screw_iso-5,36.14285712310432,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,19,motion,HOLE_APPROACH R2_Fastening_socket head cap screw_iso-5,39.892857122725424,3.920768538762751,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,20,motion,INSERT_START R2_Fastening_socket head cap screw_iso-5,43.813625661488175,3.750000000454584,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,21,motion,ILLUSTRATIVE_FASTENING R2_Fastening_socket head cap screw_iso-5,47.56362566194276,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,22,release,释放 R2_Fastening_socket head cap screw_iso-5,48.18862566194276,0.25,Configured conceptual tool/state operation,NA
+M1_FASTEN,23,motion,RETRACT R2_Fastening_socket head cap screw_iso-5,48.43862566194276,3.749999999985455,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,24,motion,返回安全等待,52.188625661928214,4.558911501510988,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M1_FASTEN,25,screw_complete,紧固完成 R2_Fastening_socket head cap screw_iso-5,56.747537163439205,0.05,Configured conceptual tool/state operation,NA
+M2,0,axis,后续零件上料,0.0,3.9375,Quintic conveyor speed/acceleration bound,NA
+M2,1,motion,抓取接近,3.9375,2.010352099225264,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,2,motion,抓取轴向接近,5.947852099225264,6.250000000000008,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,3,attach,吸附/夹持 Lead Screw,12.197852099225273,0.25,Configured conceptual tool/state operation,NA
+M2,4,motion,抬起工件,12.447852099225273,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,5,motion,转移至装配位,18.697852099225273,3.3308715293803726,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,6,motion,装配轴向就位,22.028723628605647,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,7,release,释放 Lead Screw,28.278723628605647,0.25,Configured conceptual tool/state operation,NA
+M2,8,motion,装配退刀,28.528723628605647,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,9,motion,回程抬升避让,34.77872362860565,21.875,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2,10,motion,经高位返回安全等待,56.65372362860565,4.056594080071971,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,0,axis,螺钉送料 R3_Fastening_socket head cap screw_iso-27,0.0,0.7208744689611362,Quintic conveyor speed/acceleration bound,NA
+M2_FASTEN,1,tool,选择批头 H5,0.7208744689611362,0.6,Configured conceptual tool/state operation,NA
+M2_FASTEN,2,motion,PICK_APPROACH R3_Fastening_socket head cap screw_iso-27,1.320874468961136,1.9777140597143292,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,3,motion,PICK_SOCKET R3_Fastening_socket head cap screw_iso-27,3.2985885286754653,3.749999999966249,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,4,attach,吸附/夹持 R3_Fastening_socket head cap screw_iso-27,7.048588528641714,0.25,Configured conceptual tool/state operation,NA
+M2_FASTEN,5,motion,PICK_LIFT R3_Fastening_socket head cap screw_iso-27,7.298588528641714,3.749999999700087,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,6,motion,HOLE_APPROACH R3_Fastening_socket head cap screw_iso-27,11.048588528341801,4.509301829798038,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,7,motion,INSERT_START R3_Fastening_socket head cap screw_iso-27,15.55789035813984,3.7500000612218023,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,8,motion,ILLUSTRATIVE_FASTENING R3_Fastening_socket head cap screw_iso-27,19.30789041936164,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,9,release,释放 R3_Fastening_socket head cap screw_iso-27,19.93289041936164,0.25,Configured conceptual tool/state operation,NA
+M2_FASTEN,10,motion,RETRACT R3_Fastening_socket head cap screw_iso-27,20.18289041936164,3.749999999796266,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,11,motion,返回安全等待,23.932890419157907,4.786942053925027,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,12,screw_complete,紧固完成 R3_Fastening_socket head cap screw_iso-27,28.719832473082935,0.05,Configured conceptual tool/state operation,NA
+M2_FASTEN,13,axis,螺钉送料 R3_Fastening_socket head cap screw_iso-26,28.769832473082936,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M2_FASTEN,14,tool,选择批头 H5,29.42054490316758,0.6,Configured conceptual tool/state operation,NA
+M2_FASTEN,15,motion,PICK_APPROACH R3_Fastening_socket head cap screw_iso-26,30.020544903167583,1.9777140597143292,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,16,motion,PICK_SOCKET R3_Fastening_socket head cap screw_iso-26,31.998258962881913,3.749999999966249,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,17,attach,吸附/夹持 R3_Fastening_socket head cap screw_iso-26,35.74825896284816,0.25,Configured conceptual tool/state operation,NA
+M2_FASTEN,18,motion,PICK_LIFT R3_Fastening_socket head cap screw_iso-26,35.99825896284816,3.749999999700087,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,19,motion,HOLE_APPROACH R3_Fastening_socket head cap screw_iso-26,39.74825896254825,4.310417334343552,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,20,motion,INSERT_START R3_Fastening_socket head cap screw_iso-26,44.058676296891804,3.7500000003258975,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,21,motion,ILLUSTRATIVE_FASTENING R3_Fastening_socket head cap screw_iso-26,47.8086762972177,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,22,release,释放 R3_Fastening_socket head cap screw_iso-26,48.4336762972177,0.25,Configured conceptual tool/state operation,NA
+M2_FASTEN,23,motion,RETRACT R3_Fastening_socket head cap screw_iso-26,48.6836762972177,3.749999999796266,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,24,motion,返回安全等待,52.43367629701397,4.588057539690134,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M2_FASTEN,25,screw_complete,紧固完成 R3_Fastening_socket head cap screw_iso-26,57.0217338367041,0.05,Configured conceptual tool/state operation,NA
+M3,0,axis,后续零件上料,0.0,2.8125,Quintic conveyor speed/acceleration bound,NA
+M3,1,motion,抓取接近,2.8125,2.6143689016961074,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,2,motion,抓取轴向接近,5.426868901696107,6.250000000459934,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,3,attach,吸附/夹持 Lead Screw Motor,11.676868902156041,0.25,Configured conceptual tool/state operation,NA
+M3,4,motion,抬起工件,11.926868902156041,6.249999932804742,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,5,motion,转移至装配位,18.176868834960782,4.4169704929354685,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,6,motion,装配轴向就位,22.59383932789625,6.250000000150286,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,7,release,释放 Lead Screw Motor,28.84383932804654,0.25,Configured conceptual tool/state operation,NA
+M3,8,motion,装配退刀,29.09383932804654,6.249999968923114,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3,9,motion,返回安全等待,35.343839296969655,3.7500895880226026,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,0,axis,螺钉送料 R4_Fastening_socket head cap screw_iso-18,0.0,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M3_FASTEN,1,tool,选择批头 H4,0.6507124300846471,0.6,Configured conceptual tool/state operation,NA
+M3_FASTEN,2,motion,PICK_APPROACH R4_Fastening_socket head cap screw_iso-18,1.250712430084647,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,3,motion,PICK_SOCKET R4_Fastening_socket head cap screw_iso-18,3.4518256747242355,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,4,attach,吸附/夹持 R4_Fastening_socket head cap screw_iso-18,7.201825702478891,0.25,Configured conceptual tool/state operation,NA
+M3_FASTEN,5,motion,PICK_LIFT R4_Fastening_socket head cap screw_iso-18,7.451825702478891,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,6,motion,HOLE_APPROACH R4_Fastening_socket head cap screw_iso-18,11.201825702099995,3.922016611643831,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,7,motion,INSERT_START R4_Fastening_socket head cap screw_iso-18,15.123842313743825,3.7500000001641283,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,8,motion,ILLUSTRATIVE_FASTENING R4_Fastening_socket head cap screw_iso-18,18.873842313907954,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,9,release,释放 R4_Fastening_socket head cap screw_iso-18,19.498842313907954,0.25,Configured conceptual tool/state operation,NA
+M3_FASTEN,10,motion,RETRACT R4_Fastening_socket head cap screw_iso-18,19.748842313907954,3.7499999997544577,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,11,motion,返回安全等待,23.49884231366241,4.560160035922864,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,12,screw_complete,紧固完成 R4_Fastening_socket head cap screw_iso-18,28.059002349585274,0.05,Configured conceptual tool/state operation,NA
+M3_FASTEN,13,axis,螺钉送料 R4_Fastening_socket head cap screw_iso-21,28.109002349585275,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M3_FASTEN,14,tool,选择批头 H4,28.75971477966992,0.6,Configured conceptual tool/state operation,NA
+M3_FASTEN,15,motion,PICK_APPROACH R4_Fastening_socket head cap screw_iso-21,29.359714779669922,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,16,motion,PICK_SOCKET R4_Fastening_socket head cap screw_iso-21,31.56082802430951,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,17,attach,吸附/夹持 R4_Fastening_socket head cap screw_iso-21,35.31082805206417,0.25,Configured conceptual tool/state operation,NA
+M3_FASTEN,18,motion,PICK_LIFT R4_Fastening_socket head cap screw_iso-21,35.56082805206417,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,19,motion,HOLE_APPROACH R4_Fastening_socket head cap screw_iso-21,39.31082805168527,4.176696183518967,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,20,motion,INSERT_START R4_Fastening_socket head cap screw_iso-21,43.48752423520423,3.7500000000612985,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,21,motion,ILLUSTRATIVE_FASTENING R4_Fastening_socket head cap screw_iso-21,47.23752423526553,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,22,release,释放 R4_Fastening_socket head cap screw_iso-21,47.86252423526553,0.25,Configured conceptual tool/state operation,NA
+M3_FASTEN,23,motion,RETRACT R4_Fastening_socket head cap screw_iso-21,48.11252423526553,3.749999999754465,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,24,motion,返回安全等待,51.86252423502,4.5297488944789945,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,25,screw_complete,紧固完成 R4_Fastening_socket head cap screw_iso-21,56.39227312949899,0.05,Configured conceptual tool/state operation,NA
+M3_FASTEN,26,concept_tool,概念H2.5角度头换装 1,56.442273129498986,3.0,Configured conceptual tool/state operation,NA
+M3_FASTEN,27,motion,H2.5夹紧点接近 1,59.442273129498986,4.7803343784681,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,28,motion,H2.5孔对准 1,64.22260750796708,2.5000003426347917,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,29,dwell,H2.5示意锁紧就位,66.72260785060188,0.5,Configured conceptual tool/state operation,NA
+M3_FASTEN,30,motion,H2.5原位旋转 1,67.22260785060188,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,31,motion,H2.5退出 1,67.84760785060188,2.500000133901843,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,32,motion,返回安全等待,70.34760798450372,4.780334371460926,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,33,clamp_complete,原位夹紧示意完成；不消耗外装库存,75.12794235596465,0.1,Configured conceptual tool/state operation,NA
+M3_FASTEN,34,concept_tool,概念H2.5角度头换装 2,75.22794235596464,3.0,Configured conceptual tool/state operation,NA
+M3_FASTEN,35,motion,H2.5夹紧点接近 2,78.22794235596464,4.131248941135212,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,36,motion,H2.5孔对准 2,82.35919129709985,2.4999999987440362,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,37,dwell,H2.5示意锁紧就位,84.85919129584389,0.5,Configured conceptual tool/state operation,NA
+M3_FASTEN,38,motion,H2.5原位旋转 2,85.35919129584389,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,39,motion,H2.5退出 2,85.98419129584389,2.5000000213635425,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,40,motion,返回安全等待,88.48419131720743,4.13124892973165,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M3_FASTEN,41,clamp_complete,原位夹紧示意完成；不消耗外装库存,92.61544024693909,0.1,Configured conceptual tool/state operation,NA
+M3_FASTEN,42,concept_tool,概念换装结束，恢复原H3/H4/H5工具,92.71544024693908,3.0,Configured conceptual tool/state operation,NA
+M4,0,axis,后续零件上料,0.0,3.28125,Quintic conveyor speed/acceleration bound,NA
+M4,1,motion,抓取接近,3.28125,2.010352099225264,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,2,motion,抓取轴向接近,5.291602099225264,6.250000000000008,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,3,attach,吸附/夹持 Adapter Platform,11.541602099225273,0.25,Configured conceptual tool/state operation,NA
+M4,4,motion,抬起工件,11.791602099225273,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,5,motion,转移至装配位,18.041602099225273,3.3760965231548905,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,6,motion,装配轴向就位,21.417698622380165,6.249999999999986,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,7,release,释放 Adapter Platform,27.66769862238015,0.25,Configured conceptual tool/state operation,NA
+M4,8,motion,装配退刀,27.91769862238015,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,9,motion,回程抬升避让,34.16769862238015,12.5,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4,10,motion,经高位返回安全等待,46.66769862238015,4.101819073846461,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,0,tool,选择批头 H3,0.0,0.6,Configured conceptual tool/state operation,NA
+M4_FASTEN,1,axis,螺钉送料 R5_Fastening_socket head cap screw_iso-34,0.6,0.7208744689611362,Quintic conveyor speed/acceleration bound,NA
+M4_FASTEN,2,tool,选择批头 H3,1.320874468961136,0.6,Configured conceptual tool/state operation,NA
+M4_FASTEN,3,motion,PICK_APPROACH R5_Fastening_socket head cap screw_iso-34,1.9208744689611361,2.456087749379068,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,4,motion,PICK_SOCKET R5_Fastening_socket head cap screw_iso-34,4.3769622183402035,3.750000000008569,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,5,attach,吸附/夹持 R5_Fastening_socket head cap screw_iso-34,8.126962218348773,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,6,motion,PICK_LIFT R5_Fastening_socket head cap screw_iso-34,8.376962218348773,3.749999999514479,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,7,motion,HOLE_APPROACH R5_Fastening_socket head cap screw_iso-34,12.126962217863252,3.2885086769737506,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,8,motion,INSERT_START R5_Fastening_socket head cap screw_iso-34,15.415470894837002,3.7500000715673227,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,9,motion,ILLUSTRATIVE_FASTENING R5_Fastening_socket head cap screw_iso-34,19.165470966404325,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,10,release,释放 R5_Fastening_socket head cap screw_iso-34,19.790470966404325,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,11,motion,RETRACT R5_Fastening_socket head cap screw_iso-34,20.040470966404325,3.7499999998098303,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,12,motion,返回安全等待,23.790470966214155,4.169792436879763,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,13,screw_complete,紧固完成 R5_Fastening_socket head cap screw_iso-34,27.96026340309392,0.05,Configured conceptual tool/state operation,NA
+M4_FASTEN,14,axis,螺钉送料 R5_Fastening_socket head cap screw_iso-35,28.01026340309392,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M4_FASTEN,15,tool,选择批头 H3,28.660975833178565,0.6,Configured conceptual tool/state operation,NA
+M4_FASTEN,16,motion,PICK_APPROACH R5_Fastening_socket head cap screw_iso-35,29.260975833178566,2.456087749379068,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,17,motion,PICK_SOCKET R5_Fastening_socket head cap screw_iso-35,31.717063582557635,3.750000000008569,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,18,attach,吸附/夹持 R5_Fastening_socket head cap screw_iso-35,35.467063582566205,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,19,motion,PICK_LIFT R5_Fastening_socket head cap screw_iso-35,35.717063582566205,3.749999999514479,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,20,motion,HOLE_APPROACH R5_Fastening_socket head cap screw_iso-35,39.467063582080684,3.191346717504386,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,21,motion,INSERT_START R5_Fastening_socket head cap screw_iso-35,42.65841029958507,3.7500000938463667,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,22,motion,ILLUSTRATIVE_FASTENING R5_Fastening_socket head cap screw_iso-35,46.40841039343144,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,23,release,释放 R5_Fastening_socket head cap screw_iso-35,47.03341039343144,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,24,motion,RETRACT R5_Fastening_socket head cap screw_iso-35,47.28341039343144,3.7499999998117772,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,25,motion,返回安全等待,51.033410393243216,3.7875396920423223,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,26,screw_complete,紧固完成 R5_Fastening_socket head cap screw_iso-35,54.82095008528554,0.05,Configured conceptual tool/state operation,NA
+M4_FASTEN,27,axis,螺钉送料 R5_Fastening_socket head cap screw_iso-36,54.870950085285536,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M4_FASTEN,28,tool,选择批头 H3,55.52166251537018,0.6,Configured conceptual tool/state operation,NA
+M4_FASTEN,29,motion,PICK_APPROACH R5_Fastening_socket head cap screw_iso-36,56.12166251537018,2.456087749379068,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,30,motion,PICK_SOCKET R5_Fastening_socket head cap screw_iso-36,58.57775026474925,3.750000000008569,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,31,attach,吸附/夹持 R5_Fastening_socket head cap screw_iso-36,62.32775026475782,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,32,motion,PICK_LIFT R5_Fastening_socket head cap screw_iso-36,62.57775026475782,3.749999999514479,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,33,motion,HOLE_APPROACH R5_Fastening_socket head cap screw_iso-36,66.3277502642723,4.421085347034825,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,34,motion,INSERT_START R5_Fastening_socket head cap screw_iso-36,70.74883561130711,3.7500000126634987,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,35,motion,ILLUSTRATIVE_FASTENING R5_Fastening_socket head cap screw_iso-36,74.49883562397062,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,36,release,释放 R5_Fastening_socket head cap screw_iso-36,75.12383562397062,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,37,motion,RETRACT R5_Fastening_socket head cap screw_iso-36,75.37383562397062,3.749999999811763,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,38,motion,返回安全等待,79.12383562378238,4.989869401800293,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,39,screw_complete,紧固完成 R5_Fastening_socket head cap screw_iso-36,84.11370502558268,0.05,Configured conceptual tool/state operation,NA
+M4_FASTEN,40,axis,螺钉送料 R5_Fastening_socket head cap screw_iso-37,84.16370502558267,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M4_FASTEN,41,tool,选择批头 H3,84.81441745566732,0.6,Configured conceptual tool/state operation,NA
+M4_FASTEN,42,motion,PICK_APPROACH R5_Fastening_socket head cap screw_iso-37,85.41441745566732,2.456087749379068,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,43,motion,PICK_SOCKET R5_Fastening_socket head cap screw_iso-37,87.87050520504638,3.750000000008569,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,44,attach,吸附/夹持 R5_Fastening_socket head cap screw_iso-37,91.62050520505495,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,45,motion,PICK_LIFT R5_Fastening_socket head cap screw_iso-37,91.87050520505495,3.749999999514479,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,46,motion,HOLE_APPROACH R5_Fastening_socket head cap screw_iso-37,95.62050520456944,4.323923385631932,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,47,motion,INSERT_START R5_Fastening_socket head cap screw_iso-37,99.94442859020137,3.7500000005520135,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,48,motion,ILLUSTRATIVE_FASTENING R5_Fastening_socket head cap screw_iso-37,103.69442859075338,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,49,release,释放 R5_Fastening_socket head cap screw_iso-37,104.31942859075338,0.25,Configured conceptual tool/state operation,NA
+M4_FASTEN,50,motion,RETRACT R5_Fastening_socket head cap screw_iso-37,104.56942859075338,3.7499999998098446,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,51,motion,返回安全等待,108.31942859056322,4.892707442806606,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M4_FASTEN,52,screw_complete,紧固完成 R5_Fastening_socket head cap screw_iso-37,113.21213603336983,0.05,Configured conceptual tool/state operation,NA
+M5,0,axis,后续零件上料,0.0,2.8125,Quintic conveyor speed/acceleration bound,NA
+M5,1,motion,抓取接近,2.8125,2.6143689012719835,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,2,motion,抓取轴向接近,5.426868901271984,6.250000000487055,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,3,attach,吸附/夹持 Legacy6_M5_Worm_Shaft_FK10,11.67686890175904,0.25,Configured conceptual tool/state operation,NA
+M5,4,motion,抬起工件,11.92686890175904,6.249999930625884,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,5,motion,转移至装配位,18.176868832384923,4.5675617529141,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,6,motion,装配轴向就位,22.74443058529902,6.250000000071921,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,7,release,释放 Legacy6_M5_Worm_Shaft_FK10,28.994430585370942,0.25,Configured conceptual tool/state operation,NA
+M5,8,motion,装配退刀,29.244430585370942,6.249999975617797,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5,9,motion,返回安全等待,35.49443056098874,3.9006808482009605,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,0,tool,选择批头 H3,0.0,0.6,Configured conceptual tool/state operation,NA
+M5_FASTEN,1,fixture_motion,概念升降工装抬升,0.6,3.75,SIMULATION_ASSUMED supported workholder motion,NA
+M5_FASTEN,2,fixture_motion,概念工装翻转以开放侧向孔位,4.35,2.8125,SIMULATION_ASSUMED supported workholder motion,NA
+M5_FASTEN,3,axis,螺钉送料 M5_FK10_Mount_iso_69,7.1625,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M5_FASTEN,4,tool,选择批头 H3,7.813212430084647,0.6,Configured conceptual tool/state operation,NA
+M5_FASTEN,5,motion,PICK_APPROACH M5_FK10_Mount_iso_69,8.413212430084647,2.4560877439590447,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,6,motion,PICK_SOCKET M5_FK10_Mount_iso_69,10.86930017404369,3.750000007974045,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,7,attach,吸附/夹持 M5_FK10_Mount_iso_69,14.619300182017735,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,8,motion,PICK_LIFT M5_FK10_Mount_iso_69,14.869300182017735,3.749999999514486,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,9,motion,外侧安全转移 M5_FK10_Mount_iso_69,18.61930018153222,2.0872166271545725,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,10,motion,沿工装前侧平移 M5_FK10_Mount_iso_69,20.706516808686793,3.0851981538457136,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,11,motion,从前侧进入孔接近点 M5_FK10_Mount_iso_69,23.791714962532506,2.897617657462301,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,12,motion,INSERT_START M5_FK10_Mount_iso_69,26.689332619994808,1.8749999740015642,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,13,motion,ILLUSTRATIVE_FASTENING M5_FK10_Mount_iso_69,28.564332593996372,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,14,release,释放 M5_FK10_Mount_iso_69,29.189332593996372,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,15,motion,RETRACT M5_FK10_Mount_iso_69,29.439332593996372,1.9749999989460816,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,16,motion,沿已检查路线退出 M5_FK10_Mount_iso_69,31.414332592942454,2.897617649663277,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,17,motion,沿已检查路线退出 M5_FK10_Mount_iso_69,34.31195024260573,15.076790881717743,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,18,motion,沿已检查路线退出 M5_FK10_Mount_iso_69,49.388741124323474,2.0872166089808015,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,19,motion,返回安全等待,51.47595773330428,2.4560877311282274,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,20,screw_complete,紧固完成 M5_FK10_Mount_iso_69,53.932045464432505,0.05,Configured conceptual tool/state operation,NA
+M5_FASTEN,21,axis,螺钉送料 M5_FK10_Mount_iso_70,53.9820454644325,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M5_FASTEN,22,tool,选择批头 H3,54.63275789451715,0.6,Configured conceptual tool/state operation,NA
+M5_FASTEN,23,motion,PICK_APPROACH M5_FK10_Mount_iso_70,55.23275789451715,2.4560877439590447,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,24,motion,PICK_SOCKET M5_FK10_Mount_iso_70,57.688845638476195,3.750000007974045,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,25,attach,吸附/夹持 M5_FK10_Mount_iso_70,61.43884564645024,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,26,motion,PICK_LIFT M5_FK10_Mount_iso_70,61.68884564645024,3.749999999514486,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,27,motion,外侧安全转移 M5_FK10_Mount_iso_70,65.43884564596473,2.0872166271545725,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,28,motion,沿工装前侧平移 M5_FK10_Mount_iso_70,67.52606227311931,3.138064499423718,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,29,motion,从前侧进入孔接近点 M5_FK10_Mount_iso_70,70.66412677254303,4.735708962947464,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,30,motion,INSERT_START M5_FK10_Mount_iso_70,75.3998357354905,1.8749999806390536,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,31,motion,ILLUSTRATIVE_FASTENING M5_FK10_Mount_iso_70,77.27483571612956,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,32,release,释放 M5_FK10_Mount_iso_70,77.89983571612956,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,33,motion,RETRACT M5_FK10_Mount_iso_70,78.14983571612956,1.9749999992317553,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,34,motion,沿已检查路线退出 M5_FK10_Mount_iso_70,80.12483571536131,4.735708982091048,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,35,motion,沿已检查路线退出 M5_FK10_Mount_iso_70,84.86054469745237,15.335117756027472,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,36,motion,沿已检查路线退出 M5_FK10_Mount_iso_70,100.19566245347984,2.087216608941695,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,37,motion,返回安全等待,102.28287906242153,2.4560877311282274,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,38,screw_complete,紧固完成 M5_FK10_Mount_iso_70,104.73896679354975,0.05,Configured conceptual tool/state operation,NA
+M5_FASTEN,39,axis,螺钉送料 M5_FK10_Mount_iso_71,104.78896679354975,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M5_FASTEN,40,tool,选择批头 H3,105.4396792236344,0.6,Configured conceptual tool/state operation,NA
+M5_FASTEN,41,motion,PICK_APPROACH M5_FK10_Mount_iso_71,106.0396792236344,2.4560877439590447,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,42,motion,PICK_SOCKET M5_FK10_Mount_iso_71,108.49576696759344,3.750000007974045,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,43,attach,吸附/夹持 M5_FK10_Mount_iso_71,112.24576697556749,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,44,motion,PICK_LIFT M5_FK10_Mount_iso_71,112.49576697556749,3.749999999514486,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,45,motion,外侧安全转移 M5_FK10_Mount_iso_71,116.24576697508198,2.087216627154572,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,46,motion,沿工装前侧平移 M5_FK10_Mount_iso_71,118.33298360223655,3.5141087053444617,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,47,motion,从前侧进入孔接近点 M5_FK10_Mount_iso_71,121.84709230758101,4.477381953067778,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,48,motion,INSERT_START M5_FK10_Mount_iso_71,126.32447426064878,1.8749999840687972,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,49,motion,ILLUSTRATIVE_FASTENING M5_FK10_Mount_iso_71,128.19947424471758,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,50,release,释放 M5_FK10_Mount_iso_71,128.82447424471758,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,51,motion,RETRACT M5_FK10_Mount_iso_71,129.07447424471758,1.9749999992623157,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,52,motion,沿已检查路线退出 M5_FK10_Mount_iso_71,131.0494742439799,4.4773819747025865,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,53,motion,沿已检查路线退出 M5_FK10_Mount_iso_71,135.52685621868247,17.173209090778446,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,54,motion,沿已检查路线退出 M5_FK10_Mount_iso_71,152.7000653094609,2.087216608957107,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,55,motion,返回安全等待,154.78728191841802,2.4560877311282274,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,56,screw_complete,紧固完成 M5_FK10_Mount_iso_71,157.24336964954625,0.05,Configured conceptual tool/state operation,NA
+M5_FASTEN,57,axis,螺钉送料 M5_FK10_Mount_iso_72,157.29336964954626,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M5_FASTEN,58,tool,选择批头 H3,157.9440820796309,0.6,Configured conceptual tool/state operation,NA
+M5_FASTEN,59,motion,PICK_APPROACH M5_FK10_Mount_iso_72,158.5440820796309,2.4560877439590447,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,60,motion,PICK_SOCKET M5_FK10_Mount_iso_72,161.00016982358994,3.750000007974045,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,61,attach,吸附/夹持 M5_FK10_Mount_iso_72,164.750169831564,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,62,motion,PICK_LIFT M5_FK10_Mount_iso_72,165.000169831564,3.749999999514486,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,63,motion,外侧安全转移 M5_FK10_Mount_iso_72,168.7501698310785,2.087216627154572,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,64,motion,沿工装前侧平移 M5_FK10_Mount_iso_72,170.83738645823306,3.461416586354334,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,65,motion,从前侧进入孔接近点 M5_FK10_Mount_iso_72,174.2988030445874,2.639290644888949,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,66,motion,INSERT_START M5_FK10_Mount_iso_72,176.93809368947635,1.874999980924124,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,67,motion,ILLUSTRATIVE_FASTENING M5_FK10_Mount_iso_72,178.81309367040046,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,68,release,释放 M5_FK10_Mount_iso_72,179.43809367040046,0.25,Configured conceptual tool/state operation,NA
+M5_FASTEN,69,motion,RETRACT M5_FK10_Mount_iso_72,179.68809367040046,1.974999998997774,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,70,motion,沿已检查路线退出 M5_FK10_Mount_iso_72,181.66309366939825,2.6392906416484716,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,71,motion,沿已检查路线退出 M5_FK10_Mount_iso_72,184.30238431104672,16.914882151632156,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,72,motion,沿已检查路线退出 M5_FK10_Mount_iso_72,201.21726646267888,2.087216608992234,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,73,motion,返回安全等待,203.30448307167111,2.4560877311282274,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M5_FASTEN,74,screw_complete,紧固完成 M5_FK10_Mount_iso_72,205.76057080279935,0.05,Configured conceptual tool/state operation,NA
+M5_FASTEN,75,fixture_motion,概念工装翻回水平,205.81057080279936,2.8125,SIMULATION_ASSUMED supported workholder motion,NA
+M5_FASTEN,76,fixture_motion,概念升降工装复位,208.62307080279936,3.75,SIMULATION_ASSUMED supported workholder motion,NA
+M6,0,axis,后续零件上料,0.0,2.8125,Quintic conveyor speed/acceleration bound,NA
+M6,1,motion,抓取接近,2.8125,2.6143689016961074,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,2,motion,抓取轴向接近,5.426868901696107,6.250000000459934,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,3,attach,吸附/夹持 Legacy6_M6_Worm_Motor_Mount_Coupling,11.676868902156041,0.25,Configured conceptual tool/state operation,NA
+M6,4,motion,抬起工件,11.926868902156041,6.249999932804742,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,5,motion,转移至装配位,18.176868834960782,4.279615743149972,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,6,motion,装配轴向就位,22.456484578110754,6.250000000660279,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,7,release,释放 Legacy6_M6_Worm_Motor_Mount_Coupling,28.706484578771033,0.25,Configured conceptual tool/state operation,NA
+M6,8,motion,装配退刀,28.956484578771033,6.249999980718542,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6,9,motion,返回安全等待,35.206484559489574,3.6127348382309856,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,0,tool,选择批头 H4,0.0,0.6,Configured conceptual tool/state operation,NA
+M6_FASTEN,1,fixture_index,M6侧孔访问前产品平面分度,0.6,5.625,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,2,fixture_motion,概念工装抬升并移到桌面后侧,6.225,3.8471783491280984,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,3,fixture_motion,概念工装倾斜45度开放M6深孔,10.072178349128098,1.4062500000000002,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,4,axis,螺钉送料 R2_socket_head_cap_screw_iso-59,11.478428349128098,0.9202463438304622,Quintic conveyor speed/acceleration bound,NA
+M6_FASTEN,5,tool,选择批头 H4,12.39867469295856,0.6,Configured conceptual tool/state operation,NA
+M6_FASTEN,6,motion,PICK_APPROACH R2_socket_head_cap_screw_iso-59,12.99867469295856,2.192383838613853,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,7,motion,PICK_SOCKET R2_socket_head_cap_screw_iso-59,15.191058531572413,3.7499999934380384,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,8,attach,吸附/夹持 R2_socket_head_cap_screw_iso-59,18.94105852501045,0.25,Configured conceptual tool/state operation,NA
+M6_FASTEN,9,motion,PICK_LIFT R2_socket_head_cap_screw_iso-59,19.19105852501045,3.7499999997971543,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,10,motion,HOLE_APPROACH R2_socket_head_cap_screw_iso-59,22.941058524807605,3.6232759254018627,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,11,motion,INSERT_START R2_socket_head_cap_screw_iso-59,26.56433445020947,10.239574592935318,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,12,motion,ILLUSTRATIVE_FASTENING R2_socket_head_cap_screw_iso-59,36.803909043144785,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,13,release,释放 R2_socket_head_cap_screw_iso-59,37.428909043144785,0.25,Configured conceptual tool/state operation,NA
+M6_FASTEN,14,motion,RETRACT R2_socket_head_cap_screw_iso-59,37.678909043144785,11.074267909452029,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,15,motion,沿已检查路线退出 R2_socket_head_cap_screw_iso-59,48.75317695259682,3.6232760339261385,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,16,motion,返回安全等待,52.376452986522956,2.1923838386651515,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,17,screw_complete,紧固完成 R2_socket_head_cap_screw_iso-59,54.56883682518811,0.05,Configured conceptual tool/state operation,NA
+M6_FASTEN,18,axis,螺钉送料 R2_socket_head_cap_screw_iso-58,54.618836825188104,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M6_FASTEN,19,tool,选择批头 H4,55.26954925527275,0.6,Configured conceptual tool/state operation,NA
+M6_FASTEN,20,motion,PICK_APPROACH R2_socket_head_cap_screw_iso-58,55.86954925527275,2.192383838613853,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,21,motion,PICK_SOCKET R2_socket_head_cap_screw_iso-58,58.0619330938866,3.7499999934380384,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,22,attach,吸附/夹持 R2_socket_head_cap_screw_iso-58,61.81193308732464,0.25,Configured conceptual tool/state operation,NA
+M6_FASTEN,23,motion,PICK_LIFT R2_socket_head_cap_screw_iso-58,62.06193308732464,3.7499999997971543,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,24,motion,HOLE_APPROACH R2_socket_head_cap_screw_iso-58,65.81193308712179,3.75533680920691,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,25,motion,INSERT_START R2_socket_head_cap_screw_iso-58,69.5672698963287,8.750000000000291,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,26,motion,ILLUSTRATIVE_FASTENING R2_socket_head_cap_screw_iso-58,78.31726989632898,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,27,release,释放 R2_socket_head_cap_screw_iso-58,78.94226989632898,0.25,Configured conceptual tool/state operation,NA
+M6_FASTEN,28,motion,RETRACT R2_socket_head_cap_screw_iso-58,79.19226989632898,8.849999992403594,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,29,motion,沿已检查路线退出 R2_socket_head_cap_screw_iso-58,88.04226988873258,3.755336816112344,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,30,motion,返回安全等待,91.79760670484492,2.1923838386651515,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,31,screw_complete,紧固完成 R2_socket_head_cap_screw_iso-58,93.98999054351007,0.05,Configured conceptual tool/state operation,NA
+M6_FASTEN,32,fixture_motion,M6工装翻回水平,94.03999054351007,1.4062500000000002,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,33,fixture_motion,M6工装下降并回到中心,95.44624054351007,3.8471783491280984,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,34,fixture_index,M6产品平面分度复位,99.29341889263817,5.625,SIMULATION_ASSUMED supported workholder motion,NA
+M6_FASTEN,35,tool,选择批头 H3,104.91841889263817,0.6,Configured conceptual tool/state operation,NA
+M6_FASTEN,36,concept_tool,概念H2.5角度头换装 1,105.51841889263817,3.0,Configured conceptual tool/state operation,NA
+M6_FASTEN,37,motion,H2.5夹紧点接近 1,108.51841889263817,5.081905992202265,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,38,motion,H2.5孔对准 1,113.60032488484043,2.5000001629888566,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,39,dwell,H2.5示意锁紧就位,116.10032504782929,0.5,Configured conceptual tool/state operation,NA
+M6_FASTEN,40,motion,H2.5原位旋转 1,116.60032504782929,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,41,motion,H2.5退出 1,117.22532504782929,2.5000001538202756,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,42,motion,返回安全等待,119.72532520164957,5.081906001452577,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M6_FASTEN,43,clamp_complete,原位夹紧示意完成；不消耗外装库存,124.80723120310215,0.1,Configured conceptual tool/state operation,NA
+M6_FASTEN,44,concept_tool,RA3返回原工具并留在安全位置，夹具内部驱动头开始局部示意,124.90723120310214,3.0,Configured conceptual tool/state operation,NA
+M6_FASTEN,45,fixture_clamp,M6 第2处 H2.5 夹具驱动头局部动画,127.90723120310214,7.589964712471094,Configured conceptual tool/state operation,NA
+M6_FASTEN,46,clamp_complete,夹具局部夹紧动画完成；不消耗库存；非RA3运动验证,135.49719591557323,0.1,Configured conceptual tool/state operation,NA
+M7,0,axis,后续零件上料,0.0,4.125,Quintic conveyor speed/acceleration bound,NA
+M7,1,motion,抓取接近,4.125,2.1908541409250706,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,2,motion,抓取轴向接近,6.315854140925071,6.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,3,attach,吸附/夹持 Worm Gear,12.56585414092507,0.25,Configured conceptual tool/state operation,NA
+M7,4,motion,抬起工件,12.81585414092507,6.250000000000008,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,5,motion,转移至装配位,19.06585414092508,3.367377810777825,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,6,motion,装配轴向就位,22.433231951702904,6.249999999999986,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,7,release,释放 Worm Gear,28.68323195170289,0.25,Configured conceptual tool/state operation,NA
+M7,8,motion,装配退刀,28.93323195170289,6.249999999999986,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,9,motion,回程抬升避让,35.18323195170288,12.5,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7,10,motion,经高位返回安全等待,47.68323195170288,4.093100361469458,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,0,tool,选择批头 H4,0.0,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,1,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-40,0.6,0.9202463438304622,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,2,tool,选择批头 H4,1.520246343830462,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,3,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-40,2.120246343830462,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,4,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-40,4.321359588470051,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,5,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-40,8.071359616224706,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,6,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-40,8.321359616224706,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,7,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-40,12.07135961584581,3.4272987550976435,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,8,motion,INSERT_START R7_Fastening_socket head cap screw_iso-40,15.498658370943453,3.7500000089045002,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,9,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-40,19.248658379847953,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,10,release,释放 R7_Fastening_socket head cap screw_iso-40,19.873658379847953,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,11,motion,RETRACT R7_Fastening_socket head cap screw_iso-40,20.123658379847953,3.8499999997568537,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,12,motion,返回安全等待,23.973658379604807,4.065442098627354,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,13,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-40,28.03910047823216,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,14,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-42,28.08910047823216,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,15,tool,选择批头 H4,28.739812908316807,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,16,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-42,29.33981290831681,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,17,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-42,31.5409261529564,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,18,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-42,35.290926180711054,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,19,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-42,35.540926180711054,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,20,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-42,39.29092618033216,3.654170784817721,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,21,motion,INSERT_START R7_Fastening_socket head cap screw_iso-42,42.94509696514988,3.7500000079212863,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,22,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-42,46.695096973071166,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,23,release,释放 R7_Fastening_socket head cap screw_iso-42,47.320096973071166,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,24,motion,RETRACT R7_Fastening_socket head cap screw_iso-42,47.570096973071166,3.8499999998111534,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,25,motion,返回安全等待,51.42009697288232,4.2923142307673325,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,26,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-42,55.71241120364965,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,27,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-45,55.76241120364965,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,28,tool,选择批头 H4,56.413123633734294,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,29,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-45,57.013123633734295,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,30,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-45,59.21423687837388,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,31,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-45,62.96423690612854,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,32,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-45,63.21423690612854,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,33,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-45,66.96423690574964,4.533298531520684,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,34,motion,INSERT_START R7_Fastening_socket head cap screw_iso-45,71.49753543727033,3.7500000000602185,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,35,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-45,75.24753543733055,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,36,release,释放 R7_Fastening_socket head cap screw_iso-45,75.87253543733055,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,37,motion,RETRACT R7_Fastening_socket head cap screw_iso-45,76.12253543733055,3.8499999997792145,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,38,motion,返回安全等待,79.97253543710977,5.171441951885936,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,39,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-45,85.14397738899571,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,40,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-46,85.1939773889957,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,41,tool,选择批头 H4,85.84468981908036,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,42,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-46,86.44468981908035,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,43,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-46,88.64580306371994,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,44,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-46,92.39580309147459,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,45,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-46,92.64580309147459,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,46,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-46,96.3958030910957,4.444542042307756,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,47,motion,INSERT_START R7_Fastening_socket head cap screw_iso-46,100.84034513340346,3.7500000100999173,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,48,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-46,104.59034514350338,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,49,release,释放 R7_Fastening_socket head cap screw_iso-46,105.21534514350338,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,50,motion,RETRACT R7_Fastening_socket head cap screw_iso-46,105.46534514350338,3.8499999998111463,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,51,motion,返回安全等待,109.31534514331453,5.082685479015296,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,52,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-46,114.39803062232983,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,53,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-41,114.44803062232982,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,54,tool,选择批头 H4,115.09874305241448,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,55,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-41,115.69874305241447,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,56,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-41,117.89985629705406,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,57,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-41,121.64985632480871,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,58,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-41,121.89985632480871,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,59,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-41,125.6498563244298,3.5654142327225213,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,60,motion,INSERT_START R7_Fastening_socket head cap screw_iso-41,129.21527055715234,3.7500000119790187,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,61,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-41,132.96527056913135,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,62,release,释放 R7_Fastening_socket head cap screw_iso-41,133.59027056913135,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,63,motion,RETRACT R7_Fastening_socket head cap screw_iso-41,133.84027056913135,3.849999999779236,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,64,motion,返回安全等待,137.6902705689106,4.203557651083776,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,65,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-41,141.89382821999436,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,66,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-43,141.94382821999437,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,67,tool,选择批头 H4,142.594540650079,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,68,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-43,143.194540650079,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,69,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-43,145.3956538947186,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,70,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-43,149.14565392247326,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,71,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-43,149.39565392247326,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,72,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-43,153.14565392209437,4.049356373434573,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,73,motion,INSERT_START R7_Fastening_socket head cap screw_iso-43,157.19501029552893,3.750000000031598,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,74,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-43,160.94501029556054,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,75,release,释放 R7_Fastening_socket head cap screw_iso-43,161.57001029556054,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,76,motion,RETRACT R7_Fastening_socket head cap screw_iso-43,161.82001029556054,3.8499999997593974,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,77,motion,返回安全等待,165.67001029531994,4.687499697893551,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,78,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-43,170.35750999321348,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,79,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-44,170.4075099932135,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,80,tool,选择批头 H4,171.05822242329813,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,81,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-44,171.65822242329813,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,82,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-44,173.85933566793773,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,83,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-44,177.60933569569238,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,84,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-44,177.85933569569238,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,85,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-44,181.6093356953135,4.671413994151198,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,86,motion,INSERT_START R7_Fastening_socket head cap screw_iso-44,186.2807496894647,3.7500000282991945,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,87,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-44,190.03074971776388,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,88,release,释放 R7_Fastening_socket head cap screw_iso-44,190.65574971776388,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,89,motion,RETRACT R7_Fastening_socket head cap screw_iso-44,190.90574971776388,3.849999999756868,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,90,motion,返回安全等待,194.75574971752076,5.309557342266104,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,91,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-44,200.06530705978687,0.05,Configured conceptual tool/state operation,NA
+M7_FASTEN,92,axis,螺钉送料 R7_Fastening_socket head cap screw_iso-47,200.1153070597869,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M7_FASTEN,93,tool,选择批头 H4,200.76601948987152,0.6,Configured conceptual tool/state operation,NA
+M7_FASTEN,94,motion,PICK_APPROACH R7_Fastening_socket head cap screw_iso-47,201.36601948987152,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,95,motion,PICK_SOCKET R7_Fastening_socket head cap screw_iso-47,203.56713273451112,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,96,attach,吸附/夹持 R7_Fastening_socket head cap screw_iso-47,207.31713276226577,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,97,motion,PICK_LIFT R7_Fastening_socket head cap screw_iso-47,207.56713276226577,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,98,motion,HOLE_APPROACH R7_Fastening_socket head cap screw_iso-47,211.31713276188688,4.049356413208521,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,99,motion,INSERT_START R7_Fastening_socket head cap screw_iso-47,215.3664891750954,3.750000017097527,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,100,motion,ILLUSTRATIVE_FASTENING R7_Fastening_socket head cap screw_iso-47,219.11648919219294,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,101,release,释放 R7_Fastening_socket head cap screw_iso-47,219.74148919219294,0.25,Configured conceptual tool/state operation,NA
+M7_FASTEN,102,motion,RETRACT R7_Fastening_socket head cap screw_iso-47,219.99148919219294,3.8499999998072028,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,103,motion,返回安全等待,223.84148919200015,4.687499848685698,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M7_FASTEN,104,screw_complete,紧固完成 R7_Fastening_socket head cap screw_iso-47,228.52898904068584,0.05,Configured conceptual tool/state operation,NA
+M8,0,axis,后续零件上料,0.0,2.8125,Quintic conveyor speed/acceleration bound,NA
+M8,1,motion,抓取接近,2.8125,2.6143688999639854,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,2,motion,抓取轴向接近,5.426868899963985,6.250000000607216,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,3,attach,吸附/夹持 Robotic Arm Mounting Plate,11.6768689005712,0.25,Configured conceptual tool/state operation,NA
+M8,4,motion,抬起工件,11.9268689005712,6.249999922986363,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,5,motion,转移至装配位,18.176868823557562,4.775800239101702,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,6,motion,装配轴向就位,22.952669062659265,6.250000001814377,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,7,release,释放 Robotic Arm Mounting Plate,29.202669064473643,0.25,Configured conceptual tool/state operation,NA
+M8,8,motion,装配退刀,29.452669064473643,6.2499999905474715,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8,9,motion,返回安全等待,35.70266905502111,4.108919335017041,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,0,tool,选择批头 H4,0.0,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,1,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-67,0.6,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,2,tool,选择批头 H4,1.250712430084647,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,3,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-67,1.8507124300846471,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,4,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-67,4.051825674724236,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,5,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-67,7.801825702478892,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,6,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-67,8.051825702478892,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,7,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-67,11.801825702099995,4.124239396562144,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,8,motion,INSERT_START R8_Fastening_socket head cap screw_iso-67,15.92606509866214,3.7500000772747595,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,9,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-67,19.6760651759369,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,10,release,释放 R8_Fastening_socket head cap screw_iso-67,20.3010651759369,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,11,motion,RETRACT R8_Fastening_socket head cap screw_iso-67,20.5510651759369,3.8499999996872205,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,12,motion,返回安全等待,24.40106517562412,4.762382804877353,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,13,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-67,29.163447980501473,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,14,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-64,29.213447980501474,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,15,tool,选择批头 H4,29.86416041058612,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,16,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-64,30.46416041058612,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,17,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-64,32.66527365522571,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,18,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-64,36.41527368298037,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,19,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-64,36.66527368298037,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,20,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-64,40.41527368260147,4.081588725490681,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,21,motion,INSERT_START R8_Fastening_socket head cap screw_iso-64,44.496862408092156,3.7500000014707595,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,22,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-64,48.246862409562915,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,23,release,释放 R8_Fastening_socket head cap screw_iso-64,48.871862409562915,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,24,motion,RETRACT R8_Fastening_socket head cap screw_iso-64,49.121862409562915,3.849999999746693,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,25,motion,返回安全等待,52.97186240930961,4.7197321626798505,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,26,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-64,57.691594571989455,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,27,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-63,57.74159457198945,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,28,tool,选择批头 H4,58.3923070020741,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,29,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-63,58.9923070020741,2.2011132446395885,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,30,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-63,61.193420246713686,3.750000027754656,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,31,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-63,64.94342027446834,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,32,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-63,65.19342027446834,3.749999999621103,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,33,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-63,68.94342027408945,3.9837933986283414,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,34,motion,INSERT_START R8_Fastening_socket head cap screw_iso-63,72.92721367271778,3.750000000033147,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,35,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-63,76.67721367275092,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,36,release,释放 R8_Fastening_socket head cap screw_iso-63,77.30221367275092,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,37,motion,RETRACT R8_Fastening_socket head cap screw_iso-63,77.55221367275092,3.849999999743993,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,38,motion,返回安全等待,81.40221367249492,4.621936835963905,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,39,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-63,86.02415050845883,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,40,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-61,86.07415050845883,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,41,tool,选择批头 H4,86.72486293854348,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,42,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-61,87.32486293854348,2.201113244639562,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,43,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-61,89.52597618318303,3.750000027754599,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,44,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-61,93.27597621093763,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,45,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-61,93.52597621093763,3.749999999621096,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,46,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-61,97.27597621055872,3.9257789902813482,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,47,motion,INSERT_START R8_Fastening_socket head cap screw_iso-61,101.20175520084007,3.750000039655196,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,48,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-61,104.95175524049526,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,49,release,释放 R8_Fastening_socket head cap screw_iso-61,105.57675524049526,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,50,motion,RETRACT R8_Fastening_socket head cap screw_iso-61,105.82675524049526,3.849999999701467,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,51,motion,返回安全等待,109.67675524019673,4.563922412912279,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,52,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-61,114.240677653109,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,53,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-66,114.290677653109,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,54,tool,选择批头 H4,114.94139008319365,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,55,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-66,115.54139008319365,2.201113244639562,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,56,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-66,117.7425033278332,3.750000027754599,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,57,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-66,121.4925033555878,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,58,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-66,121.7425033555878,3.749999999621096,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,59,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-66,125.4925033552089,4.185293587951941,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,60,motion,INSERT_START R8_Fastening_socket head cap screw_iso-66,129.67779694316084,3.7500000000354845,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,61,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-66,133.4277969431963,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,62,release,释放 R8_Fastening_socket head cap screw_iso-66,134.0527969431963,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,63,motion,RETRACT R8_Fastening_socket head cap screw_iso-66,134.3027969431963,3.849999999710761,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,64,motion,返回安全等待,138.15279694290706,4.823437025287415,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,65,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-66,142.97623396819446,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,66,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-62,143.02623396819448,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,67,tool,选择批头 H4,143.6769463982791,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,68,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-62,144.2769463982791,2.201113244639562,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,69,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-62,146.47805964291868,3.750000027754599,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,70,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-62,150.22805967067328,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,71,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-62,150.47805967067328,3.749999999621096,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,72,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-62,154.22805967029439,3.9185605799807672,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,73,motion,INSERT_START R8_Fastening_socket head cap screw_iso-62,158.14662025027516,3.750000000095042,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,74,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-62,161.8966202503702,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,75,release,释放 R8_Fastening_socket head cap screw_iso-62,162.5216202503702,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,76,motion,RETRACT R8_Fastening_socket head cap screw_iso-62,162.7716202503702,3.849999999727032,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,77,motion,返回安全等待,166.62162025009724,4.55670401731534,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,78,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-62,171.17832426741256,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,79,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-65,171.22832426741257,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,80,tool,选择批头 H4,171.8790366974972,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,81,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-65,172.4790366974972,2.201113244639562,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,82,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-65,174.68014994213678,3.750000027754599,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,83,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-65,178.43014996989137,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,84,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-65,178.68014996989137,3.749999999621096,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,85,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-65,182.43014996951246,4.163667447950839,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,86,motion,INSERT_START R8_Fastening_socket head cap screw_iso-65,186.5938174174633,3.7500000000407,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,87,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-65,190.343817417504,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,88,release,释放 R8_Fastening_socket head cap screw_iso-65,190.968817417504,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,89,motion,RETRACT R8_Fastening_socket head cap screw_iso-65,191.218817417504,3.8499999997344787,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,90,motion,返回安全等待,195.06881741723848,4.801810885286392,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,91,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-65,199.87062830252486,0.05,Configured conceptual tool/state operation,NA
+M8_FASTEN,92,axis,螺钉送料 R8_Fastening_socket head cap screw_iso-68,199.92062830252488,0.6507124300846471,Quintic conveyor speed/acceleration bound,NA
+M8_FASTEN,93,tool,选择批头 H4,200.5713407326095,0.6,Configured conceptual tool/state operation,NA
+M8_FASTEN,94,motion,PICK_APPROACH R8_Fastening_socket head cap screw_iso-68,201.1713407326095,2.201113244639562,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,95,motion,PICK_SOCKET R8_Fastening_socket head cap screw_iso-68,203.37245397724908,3.750000027754599,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,96,attach,吸附/夹持 R8_Fastening_socket head cap screw_iso-68,207.12245400500368,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,97,motion,PICK_LIFT R8_Fastening_socket head cap screw_iso-68,207.37245400500368,3.749999999621096,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,98,motion,HOLE_APPROACH R8_Fastening_socket head cap screw_iso-68,211.12245400462479,4.01192900426286,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,99,motion,INSERT_START R8_Fastening_socket head cap screw_iso-68,215.13438300888765,3.7500000002712,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,100,motion,ILLUSTRATIVE_FASTENING R8_Fastening_socket head cap screw_iso-68,218.88438300915885,0.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,101,release,释放 R8_Fastening_socket head cap screw_iso-68,219.50938300915885,0.25,Configured conceptual tool/state operation,NA
+M8_FASTEN,102,motion,RETRACT R8_Fastening_socket head cap screw_iso-68,219.75938300915885,3.8499999996826517,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,103,motion,返回安全等待,223.60938300884152,4.650072437719378,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+M8_FASTEN,104,screw_complete,紧固完成 R8_Fastening_socket head cap screw_iso-68,228.2594554465609,0.05,Configured conceptual tool/state operation,NA
+OUTPUT_LOAD,0,product_group,已装组件组成刚性成品,0.0,0.1,Configured conceptual tool/state operation,NA
+OUTPUT_LOAD,1,motion,成品抓取接近,0.1,5.625,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,2,motion,成品抓取对准,5.725,11.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,3,attach,吸附/夹持 Demo_Finished_Product,16.975,0.25,Configured conceptual tool/state operation,NA
+OUTPUT_LOAD,4,motion,成品抬起,17.225,11.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,5,motion,成品向出料带平移,28.475,5.501144136046206,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,6,motion,成品放至出料带,33.97614413604621,11.25,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,7,release,释放 Demo_Finished_Product,45.22614413604621,0.25,Configured conceptual tool/state operation,NA
+OUTPUT_LOAD,8,motion,成品释放退出,45.47614413604621,11.250000000000007,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_LOAD,9,motion,返回安全等待,56.726144136046216,5.6250000000000195,"Quintic time scaling + monotone joint interpolation; linear speed and spindle peak speed bounded; simultaneous feed/rotation uses maximum, not sum",NA
+OUTPUT_CONVEY,0,axis,成品送出工作区,0.0,15.5625,Quintic conveyor speed/acceleration bound,NA

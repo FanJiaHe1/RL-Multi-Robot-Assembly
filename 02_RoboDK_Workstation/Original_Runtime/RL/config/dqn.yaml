@@ -1,0 +1,19 @@
+algorithm: masked_dqn
+hidden_sizes: [128, 128]
+learning_rate: 0.0003
+gamma: 1.0
+buffer_capacity: 50000
+batch_size: 64
+learning_starts: 128
+train_every: 4
+target_update_interval: 250
+gradient_clip: 10.0
+epsilon_start: 1.0
+epsilon_end: 0.05
+epsilon_decay_steps: 12000
+checkpoint_seconds: 30
+evaluation_steps: 2048
+dashboard_seconds: 3
+event_sample_every: 100
+device: cpu
+torch_threads: 1

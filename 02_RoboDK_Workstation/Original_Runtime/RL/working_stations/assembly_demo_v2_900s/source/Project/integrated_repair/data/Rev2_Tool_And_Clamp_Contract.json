@@ -1,0 +1,370 @@
+{
+  "bit_lookup": {
+    "2.5": "MODE_H2P5_EXTERNAL_EXCHANGE",
+    "3": "MODE_H3",
+    "4": "MODE_H4",
+    "5": "MODE_H5"
+  },
+  "implementation_fix": "Do not use str(int(hex_bit_mm)); it turns 2.5 into 2. H2.5 is not a telescoping mode of the existing H3 core.",
+  "H2p5_ready_requires": [
+    "validated external exchange path in current layout",
+    "actual geometry and TCP matching H2p5 reference",
+    "spindle stopped during exchange",
+    "retention/lock confirmation with simulation-only status distinguished from hardware feedback"
+  ],
+  "all_four_NEZI_are_already_present": true,
+  "new_screw_inventory_consumption_for_NEZI": 0,
+  "clamp_actions": [
+    {
+      "instance": "R2_联轴器E-LMCPS26-5-6-1/R2_NEZI_E-LMCPS26-5-6-1",
+      "socket_AF_mm": 2.56,
+      "bit_AF_mm": 2.5,
+      "socket_depth_mm": 1.3000000000000025,
+      "selected_engagement_mm": 1.0,
+      "bottom_margin_mm": 0.3000000000000025,
+      "head_top_native_mm": [
+        26.595962531929324,
+        57.819200558020064,
+        43.60245295222189
+      ],
+      "outward_axis_native": [
+        -0.4499325962492845,
+        7.71908118548608e-17,
+        0.8930625167547781
+      ],
+      "tool_tip_native_mm": [
+        27.04589512817861,
+        57.819200558020064,
+        42.709390435467114
+      ],
+      "R_native_from_tool": [
+        [
+          -0.7734148266773039,
+          -0.44653125837738905,
+          -0.4499325962492845
+        ],
+        [
+          0.5,
+          -0.8660254037844388,
+          7.71908118548608e-17
+        ],
+        [
+          -0.3896530583425675,
+          -0.22496629812464222,
+          0.8930625167547781
+        ]
+      ],
+      "tightening_torque_catalog_Nm": 1.5,
+      "catalog_transmitted_torque_Nm_not_tightening": 2.0,
+      "samples": [
+        {
+          "tip_offset_from_head_mm": 20.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 10.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 5.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 2.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 1.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 0.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.25,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.5,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.75,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -1.0,
+          "collisions": []
+        }
+      ],
+      "straight_bit_access_pass": true,
+      "whole_RA3_and_holder_validated": false,
+      "physical_clamp_preload_validated": false
+    },
+    {
+      "instance": "R2_联轴器E-LMCPS26-5-6-1/R2_NEZI_E-LMCPS26-5-6-2",
+      "socket_AF_mm": 2.56,
+      "bit_AF_mm": 2.5,
+      "socket_depth_mm": 1.2999999999999996,
+      "selected_engagement_mm": 1.0,
+      "bottom_margin_mm": 0.2999999999999996,
+      "head_top_native_mm": [
+        20.17057868459967,
+        40.319200558020064,
+        24.129023813662982
+      ],
+      "outward_axis_native": [
+        -0.8930625167547781,
+        7.378408892347662e-17,
+        -0.44993259624928456
+      ],
+      "tool_tip_native_mm": [
+        21.063641201354447,
+        40.319200558020064,
+        24.57895640991227
+      ],
+      "R_native_from_tool": [
+        [
+          0.3896530583425675,
+          0.2249662981246423,
+          -0.8930625167547781
+        ],
+        [
+          0.5,
+          -0.8660254037844387,
+          7.378408892347662e-17
+        ],
+        [
+          -0.7734148266773038,
+          -0.4465312583773891,
+          -0.44993259624928456
+        ]
+      ],
+      "tightening_torque_catalog_Nm": 1.5,
+      "catalog_transmitted_torque_Nm_not_tightening": 2.0,
+      "samples": [
+        {
+          "tip_offset_from_head_mm": 20.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 10.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 5.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 2.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 1.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 0.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.25,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.5,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.75,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -1.0,
+          "collisions": []
+        }
+      ],
+      "straight_bit_access_pass": true,
+      "whole_RA3_and_holder_validated": false,
+      "physical_clamp_preload_validated": false
+    },
+    {
+      "instance": "R2_E-LMCPS26-5-8-1/R2_NEZI_E-LMCPS26-5-8-2",
+      "socket_AF_mm": 2.56,
+      "bit_AF_mm": 2.5,
+      "socket_depth_mm": 1.2999999999999958,
+      "selected_engagement_mm": 1.0,
+      "bottom_margin_mm": 0.2999999999999958,
+      "head_top_native_mm": [
+        -39.35216589188901,
+        40.91920055797975,
+        99.00294055432876
+      ],
+      "outward_axis_native": [
+        0.07037235471613965,
+        -4.522754619034088e-16,
+        0.9975207926112146
+      ],
+      "tool_tip_native_mm": [
+        -39.42253824660514,
+        40.91920055797975,
+        98.00541976171755
+      ],
+      "R_native_from_tool": [
+        [
+          -0.8638783472045009,
+          -0.49876039630560676,
+          0.07037235471613965
+        ],
+        [
+          0.49999999999999944,
+          -0.866025403784439,
+          -4.522754619034088e-16
+        ],
+        [
+          0.06094424690830684,
+          0.03518617735806934,
+          0.9975207926112146
+        ]
+      ],
+      "tightening_torque_catalog_Nm": 1.5,
+      "catalog_transmitted_torque_Nm_not_tightening": 2.0,
+      "samples": [
+        {
+          "tip_offset_from_head_mm": 20.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 10.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 5.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 2.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 1.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 0.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.25,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.5,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.75,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -1.0,
+          "collisions": []
+        }
+      ],
+      "straight_bit_access_pass": true,
+      "whole_RA3_and_holder_validated": false,
+      "physical_clamp_preload_validated": false
+    },
+    {
+      "instance": "R2_E-LMCPS26-5-8-1/R2_NEZI_E-LMCPS26-5-8-1",
+      "socket_AF_mm": 2.56,
+      "bit_AF_mm": 2.5,
+      "socket_depth_mm": 1.2999999999999987,
+      "selected_engagement_mm": 1.0,
+      "bottom_margin_mm": 0.2999999999999987,
+      "head_top_native_mm": [
+        -25.908513542410436,
+        58.41920055797976,
+        83.51848991808214
+      ],
+      "outward_axis_native": [
+        0.9975207926112146,
+        8.335385531691573e-16,
+        -0.07037235471613973
+      ],
+      "tool_tip_native_mm": [
+        -26.90603433502165,
+        58.41920055797976,
+        83.58886227279828
+      ],
+      "R_native_from_tool": [
+        [
+          0.060944246908306264,
+          0.035186177358070496,
+          0.9975207926112146
+        ],
+        [
+          0.4999999999999996,
+          -0.866025403784439,
+          8.335385531691573e-16
+        ],
+        [
+          0.8638783472045009,
+          0.4987603963056068,
+          -0.07037235471613973
+        ]
+      ],
+      "tightening_torque_catalog_Nm": 1.5,
+      "catalog_transmitted_torque_Nm_not_tightening": 2.0,
+      "samples": [
+        {
+          "tip_offset_from_head_mm": 20.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 10.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 5.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 2.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 1.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": 0.0,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.25,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.5,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -0.75,
+          "collisions": []
+        },
+        {
+          "tip_offset_from_head_mm": -1.0,
+          "collisions": []
+        }
+      ],
+      "straight_bit_access_pass": true,
+      "whole_RA3_and_holder_validated": false,
+      "physical_clamp_preload_validated": false
+    }
+  ],
+  "clamp_rule": "In-place clamp verification. Do not apply the free-screw axial pitch law as unlimited advance into a seated clamp screw. No verified preload/torque feedback exists.",
+  "catalog_tightening_torque_Nm": 1.5,
+  "physical_or_simulated_clamp_completed": false
+}

@@ -1,0 +1,1658 @@
+{
+  "version": "1.0.0",
+  "actions": [
+    {
+      "action_id": 0,
+      "name": "BASE",
+      "task_id": "BASE",
+      "robot_id": "RA2",
+      "tool_id": "FR5 CAD 夹爪",
+      "program_or_callable": "validate_fr5_base_transfer.py",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA2",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete BASE macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "底盘几何复测通过",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "placement",
+      "priority": 0,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/validate_fr5_base_transfer.py",
+            "exists": true,
+            "sha256": "a94250608257f5bc613cb46462d92af861f9a4c66e5ba5835467ec22024ca8db",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "base_transfer",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "连续执行接口、末态工装接触验收、夹爪动作时长；现有脚本执行后自动复位",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 1,
+      "name": "M1",
+      "task_id": "M1",
+      "robot_id": "RA1",
+      "tool_id": "RobotiQ 2F85",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA1",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M1 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 1,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/legacy_scripts/trial_ra1_support.py",
+            "exists": true,
+            "sha256": "c4503ab78ac2446e598bb92a6b21a3d78d7ada9477dabd1e6315b0917c47b008",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/validate_pilot_chain.py",
+            "exists": true,
+            "sha256": "864a8232ee53ee5580370022af9540f0a15d7135f2ee27c370d5ccaedd0bcb90",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "M1 旧布局采样路径需迁移到当前 TCP/上料位置；旧宏重置并瞬移工件，不能直接调用",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 2,
+      "name": "M2",
+      "task_id": "M2",
+      "robot_id": "RA2",
+      "tool_id": "FR5 CAD 夹爪",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA2",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M2 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 2,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 3,
+      "name": "M3",
+      "task_id": "M3",
+      "robot_id": "RA1",
+      "tool_id": "RobotiQ 2F85",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA1",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M3 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 3,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 4,
+      "name": "M4",
+      "task_id": "M4",
+      "robot_id": "RA2",
+      "tool_id": "FR5 CAD 夹爪",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA2",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M4 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 4,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 5,
+      "name": "M5",
+      "task_id": "M5",
+      "robot_id": "RA1",
+      "tool_id": "RobotiQ 2F85",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA1",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M5 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 5,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空；M5 固定接口未确认",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 6,
+      "name": "M6",
+      "task_id": "M6",
+      "robot_id": "RA1",
+      "tool_id": "RobotiQ 2F85",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA1",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M6 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 6,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [
+        "M5_INTERFACE_GATE"
+      ],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空；M6 须等待 M5 接口确认；iso58/59 接收件和联轴器夹紧未确认",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 7,
+      "name": "M7",
+      "task_id": "M7",
+      "robot_id": "RA2",
+      "tool_id": "FR5 CAD 夹爪",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA2",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M7 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 7,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [
+        "M6_INTERFACE_GATE"
+      ],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 8,
+      "name": "M8",
+      "task_id": "M8",
+      "robot_id": "RA1",
+      "tool_id": "RobotiQ 2F85",
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA1",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M8 macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "完整放置待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "placement",
+      "priority": 8,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/robot_controller.py",
+            "exists": true,
+            "sha256": "97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 9,
+      "name": "M1_FASTEN",
+      "task_id": "M1_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H4"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M1_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 9,
+      "screws": [
+        "R2_Fastening_socket head cap screw_iso-4",
+        "R2_Fastening_socket head cap screw_iso-5"
+      ],
+      "inventory_consumption": {
+        "H4": 2
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 10,
+      "name": "M2_FASTEN",
+      "task_id": "M2_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H5"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M2_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 10,
+      "screws": [
+        "R3_Fastening_socket head cap screw_iso-27",
+        "R3_Fastening_socket head cap screw_iso-26"
+      ],
+      "inventory_consumption": {
+        "H5": 2
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 11,
+      "name": "M3_FASTEN",
+      "task_id": "M3_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H4"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M3_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 11,
+      "screws": [
+        "R4_Fastening_socket head cap screw_iso-18",
+        "R4_Fastening_socket head cap screw_iso-21"
+      ],
+      "inventory_consumption": {
+        "H4": 2
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 12,
+      "name": "M4_FASTEN",
+      "task_id": "M4_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H3"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M4_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 12,
+      "screws": [
+        "R5_Fastening_socket head cap screw_iso-34",
+        "R5_Fastening_socket head cap screw_iso-35",
+        "R5_Fastening_socket head cap screw_iso-36",
+        "R5_Fastening_socket head cap screw_iso-37"
+      ],
+      "inventory_consumption": {
+        "H3": 4
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 13,
+      "name": "M7_FASTEN",
+      "task_id": "M7_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H4"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M7_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 13,
+      "screws": [
+        "R7_Fastening_socket head cap screw_iso-40",
+        "R7_Fastening_socket head cap screw_iso-42",
+        "R7_Fastening_socket head cap screw_iso-45",
+        "R7_Fastening_socket head cap screw_iso-46",
+        "R7_Fastening_socket head cap screw_iso-41",
+        "R7_Fastening_socket head cap screw_iso-43",
+        "R7_Fastening_socket head cap screw_iso-44",
+        "R7_Fastening_socket head cap screw_iso-47"
+      ],
+      "inventory_consumption": {
+        "H4": 8
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 14,
+      "name": "M8_FASTEN",
+      "task_id": "M8_FASTEN",
+      "robot_id": "RA3",
+      "tool_id": [
+        "H4"
+      ],
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA3",
+        "Central_Assembly_Zone",
+        "Fixture",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Complete M8_FASTEN macro including pick/tool/retreat and state transition",
+        "uncertainty": "not measured"
+      },
+      "path_evidence": {
+        "status": "NO_VALIDATED_COMPLETE_ACTION",
+        "legacy_evidence": "抓取/插入/紧固待验证",
+        "required_bindings": [
+          "start_pose",
+          "TCP",
+          "payload",
+          "scene_hash",
+          "other_robot_wait_poses",
+          "collision_config_hash"
+        ]
+      },
+      "verification_status": "NOT_IMPLEMENTED",
+      "kind": "fastening",
+      "priority": 14,
+      "screws": [
+        "R8_Fastening_socket head cap screw_iso-67",
+        "R8_Fastening_socket head cap screw_iso-64",
+        "R8_Fastening_socket head cap screw_iso-63",
+        "R8_Fastening_socket head cap screw_iso-61",
+        "R8_Fastening_socket head cap screw_iso-66",
+        "R8_Fastening_socket head cap screw_iso-62",
+        "R8_Fastening_socket head cap screw_iso-65",
+        "R8_Fastening_socket head cap screw_iso-68"
+      ],
+      "inventory_consumption": {
+        "H4": 8
+      },
+      "gates": [],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/screw_tool_controller.py",
+            "exists": true,
+            "sha256": "82905f63a2e3cc6ce8e89453b0c6cfe8ae10cee5b5d3396a02c32ce16080a771",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/legacy_scripts/RA3_Fastening_BLOCKED.py",
+            "exists": true,
+            "sha256": "c7b5f7e4a243ffa9285e37f149ea4b2e24e2ed0f58de4c01db9fb7d39153f729",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "Project/integrated_repair/models/Reference_Runtime/performance_runtime.py",
+            "exists": true,
+            "sha256": "f9f27571f8750f83658e41664ddeb918bee52e3d7d52914e23b7317c431c2cd8",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "仅有批头/螺纹辅助及旧多机器人预览；缺当前 RA3 取钉、持钉、进孔、紧固、退刀和完成反馈链",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 15,
+      "name": "SUPPLY_A",
+      "task_id": "SUPPLY_A",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "SUPPLY_A",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Request-dependent next feed position, including stock handoff",
+        "uncertainty": "first index evidence does not calibrate arbitrary subsequent requests"
+      },
+      "path_evidence": {
+        "status": "FIRST_INDEX_OR_QUEUE_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "supply",
+      "priority": 15,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/validate_right_infeed_segment.py",
+            "exists": true,
+            "sha256": "d2f9a9cfd161879ff231ea54ad21c30af57d481ec5390552e0f83416d919a78d",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "first_feed_15",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环",
+        "rl_adapter": "src/assembly/first_feed.py:run_first_feed",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 16,
+      "name": "SUPPLY_B",
+      "task_id": "SUPPLY_B",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "SUPPLY_B",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Request-dependent next feed position, including stock handoff",
+        "uncertainty": "first index evidence does not calibrate arbitrary subsequent requests"
+      },
+      "path_evidence": {
+        "status": "FIRST_INDEX_OR_QUEUE_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "supply",
+      "priority": 16,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/legacy_scripts/validate_pilot_chain.py",
+            "exists": true,
+            "sha256": "864a8232ee53ee5580370022af9540f0a15d7135f2ee27c370d5ccaedd0bcb90",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "first_feed_16",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环",
+        "rl_adapter": "src/assembly/first_feed.py:run_first_feed",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 17,
+      "name": "SUPPLY_H3",
+      "task_id": "SUPPLY_H3",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "SUPPLY_H3",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Request-dependent next feed position, including stock handoff",
+        "uncertainty": "first index evidence does not calibrate arbitrary subsequent requests"
+      },
+      "path_evidence": {
+        "status": "FIRST_INDEX_OR_QUEUE_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "supply",
+      "priority": 17,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "rl_preparation/scripts/validate_stock_index.py",
+            "exists": true,
+            "sha256": "62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "rl_preparation/scripts/check_screw_queue.py",
+            "exists": true,
+            "sha256": "6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "first_feed_17",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环",
+        "rl_adapter": "src/assembly/first_feed.py:run_first_feed",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 18,
+      "name": "SUPPLY_H4",
+      "task_id": "SUPPLY_H4",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "SUPPLY_H4",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Request-dependent next feed position, including stock handoff",
+        "uncertainty": "first index evidence does not calibrate arbitrary subsequent requests"
+      },
+      "path_evidence": {
+        "status": "FIRST_INDEX_OR_QUEUE_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "supply",
+      "priority": 18,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "rl_preparation/scripts/validate_stock_index.py",
+            "exists": true,
+            "sha256": "62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "rl_preparation/scripts/check_screw_queue.py",
+            "exists": true,
+            "sha256": "6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "first_feed_18",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环",
+        "rl_adapter": "src/assembly/first_feed.py:run_first_feed",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 19,
+      "name": "SUPPLY_H5",
+      "task_id": "SUPPLY_H5",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": null,
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "SUPPLY_H5",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Request-dependent next feed position, including stock handoff",
+        "uncertainty": "first index evidence does not calibrate arbitrary subsequent requests"
+      },
+      "path_evidence": {
+        "status": "FIRST_INDEX_OR_QUEUE_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "supply",
+      "priority": 19,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "rl_preparation/scripts/validate_stock_index.py",
+            "exists": true,
+            "sha256": "62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          },
+          {
+            "path": "rl_preparation/scripts/check_screw_queue.py",
+            "exists": true,
+            "sha256": "6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": "first_feed_19",
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环",
+        "rl_adapter": "src/assembly/first_feed.py:run_first_feed",
+        "diagnostic_callable": "src.assembly.integration:validate_action",
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 20,
+      "name": "OUTPUT_LOAD",
+      "task_id": "OUTPUT",
+      "robot_id": "RA2",
+      "tool_id": null,
+      "program_or_callable": "validate_finished_with_screws_transfer.py",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "RA2",
+        "Conveyor_Output",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "From valid fully assembled product state; fixture-to-carrier",
+        "uncertainty": "no full assembly precondition or calibrated complete macro"
+      },
+      "path_evidence": {
+        "status": "PREASSEMBLED_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "output_load",
+      "priority": 20,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [
+        "M5_INTERFACE_GATE",
+        "M6_INTERFACE_GATE"
+      ],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "Project/integrated_repair/scripts/validate_finished_with_screws_transfer.py",
+            "exists": true,
+            "sha256": "13d173e354df4aa5031870787ffafabb5b5e35f3e700e949c64a817dded0dcb9",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "已有预摆装成品转运宏；需要接收真实装配末态，不能用预摆 9 件/26 钉代替装配完成",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 21,
+      "name": "OUTPUT_CONVEY",
+      "task_id": "OUTPUT",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": "check_loaded_outfeed.py",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "Conveyor_Output",
+        "WorkcellMotion"
+      ],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "data/operation_durations.csv",
+      "duration_model": {
+        "duration_s": null,
+        "status": "MISSING",
+        "measurement_scope": "Loaded carrier after OUTPUT_LOAD to exit 830 mm",
+        "uncertainty": "no full assembly precondition or calibrated complete macro"
+      },
+      "path_evidence": {
+        "status": "PREASSEMBLED_GEOMETRY_ONLY"
+      },
+      "verification_status": "IMPLEMENTED_NOT_VERIFIED",
+      "kind": "output_convey",
+      "priority": 21,
+      "screws": [],
+      "inventory_consumption": {},
+      "gates": [
+        "M5_INTERFACE_GATE",
+        "M6_INTERFACE_GATE"
+      ],
+      "after_actions": [
+        20
+      ],
+      "robodk_binding": {
+        "source_files": [
+          {
+            "path": "rl_preparation/scripts/check_loaded_outfeed.py",
+            "exists": true,
+            "sha256": "a6629631d92dbb771d0c7d380d3eea1f86a223a9e3b1d3a77fe732448cdae620",
+            "role": "SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION"
+          }
+        ],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "已有预摆成品出料验证；源脚本绑定旧端口，需迁移并从实际 OUTPUT_LOAD 末态交接",
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    },
+    {
+      "action_id": 22,
+      "name": "WAIT",
+      "task_id": "WAIT",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "Next existing completion event; no independent duration",
+      "duration_model": {
+        "duration_s": null,
+        "status": "EVENT_ADVANCE",
+        "measurement_scope": "advance to existing event"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "wait",
+      "priority": 22,
+      "screws": [],
+      "inventory_consumption": {},
+      "robodk_binding": {
+        "source_files": [],
+        "production_callable": null,
+        "diagnostic_scope": null,
+        "complete_motion_macro": false,
+        "complete_duration_s": null,
+        "missing": "事件等待由现有事件调度器处理；不是运动程序，也没有独立常量时长",
+        "logical_only": true,
+        "diagnostic_callable": null,
+        "scope_policy": "Never substitute scoped validation for a complete production macro"
+      }
+    }
+  ],
+  "binding_version": "real-assembly-bindings-v1"
+}

@@ -1,0 +1,141 @@
+{
+  "stages": [
+    {
+      "id": "BASE",
+      "component": 1,
+      "part": "Base Plat",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "pick_axis_mm": 130,
+      "depends_on": [],
+      "expected_connection_screws": 0,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_REQUIRED_FOR_BASE_LOADING",
+      "dependency_note": ""
+    },
+    {
+      "id": "M1",
+      "component": 2,
+      "part": "Support Base",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "pick_axis_mm": 100,
+      "depends_on": [
+        "BASE"
+      ],
+      "expected_connection_screws": 2,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    },
+    {
+      "id": "M2",
+      "component": 3,
+      "part": "Lead Screw",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "pick_axis_mm": 340,
+      "depends_on": [
+        "M1"
+      ],
+      "expected_connection_screws": 2,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    },
+    {
+      "id": "M3",
+      "component": 4,
+      "part": "Lead Screw Motor",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "pick_axis_mm": 250,
+      "depends_on": [
+        "M2"
+      ],
+      "expected_connection_screws": 2,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    },
+    {
+      "id": "M4",
+      "component": 5,
+      "part": "Adapter Platform",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "pick_axis_mm": 515,
+      "depends_on": [
+        "M3"
+      ],
+      "expected_connection_screws": 4,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    },
+    {
+      "id": "M5",
+      "component": 6,
+      "part": "Legacy6_M5_Worm_Shaft_FK10",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "pick_axis_mm": 400,
+      "depends_on": [
+        "M4"
+      ],
+      "expected_connection_screws": null,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": "M5/M6 split retains physical component6; iso58/59 and coupling clamps require receiving-interface audit"
+    },
+    {
+      "id": "M6",
+      "component": 6,
+      "part": "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "pick_axis_mm": 550,
+      "depends_on": [
+        "M5"
+      ],
+      "expected_connection_screws": null,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": "M5/M6 split retains physical component6; iso58/59 and coupling clamps require receiving-interface audit"
+    },
+    {
+      "id": "M7",
+      "component": 7,
+      "part": "Worm Gear",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "pick_axis_mm": 735,
+      "depends_on": [
+        "M6"
+      ],
+      "expected_connection_screws": 8,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    },
+    {
+      "id": "M8",
+      "component": 8,
+      "part": "Robotic Arm Mounting Plate",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "pick_axis_mm": 700,
+      "depends_on": [
+        "M7"
+      ],
+      "expected_connection_screws": 8,
+      "geometry_path_status": "NOT_YET_VALIDATED",
+      "fastening_status": "NOT_YET_VALIDATED",
+      "dependency_note": ""
+    }
+  ],
+  "output_owner": "RA2_FR5",
+  "full_product_payload_verified": false,
+  "fastening_inventory_verified": false,
+  "product_finished": false
+}

@@ -1,0 +1,194 @@
+{
+  "RA1_PiPER": {
+    "model": "AgileX PiPER",
+    "base_world": [
+      [
+        0.9659258262890683,
+        0.25881904510252074,
+        0.0,
+        1690.0
+      ],
+      [
+        -0.25881904510252074,
+        0.9659258262890683,
+        0.0,
+        350.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1050.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lower_limits_deg": [
+      -149.99999553141652,
+      0.0,
+      -169.99999837335218,
+      -99.99999702094436,
+      -69.99999562282987,
+      -169.99999837335218
+    ],
+    "upper_limits_deg": [
+      149.99999553141652,
+      179.99999692953102,
+      0.0,
+      99.99999702094436,
+      69.99999562282987,
+      169.99999837335218
+    ],
+    "home_candidate_deg": [
+      90,
+      70,
+      -70,
+      0,
+      0,
+      0
+    ],
+    "home_status": "Checked in the deployed layout; see Local_Validation/Layout_Validation.json",
+    "payload_nominal_kg": 1.5,
+    "part_ids": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "output": "RA2 only, gated by full product payload and validated path",
+    "tool_tcp_candidate_mm": [
+      0,
+      0,
+      150
+    ],
+    "flange_mount_offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "mount_evidence": "data/RA1_Gripper_Connection_Repair.json"
+  },
+  "RA2_FR5": {
+    "model": "FAIRINO FR5",
+    "base_world": [
+      [
+        6.123233995736766e-17,
+        -1.0,
+        0.0,
+        2550.0
+      ],
+      [
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        250.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        700.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lower_limits_deg": [
+      -175.0,
+      -265.0,
+      -160.0,
+      -265.0,
+      -175.0,
+      -175.0
+    ],
+    "upper_limits_deg": [
+      175.0,
+      85.0,
+      160.0,
+      85.0,
+      175.0,
+      175.0
+    ],
+    "home_candidate_deg": [
+      0,
+      -90,
+      -90,
+      0,
+      90,
+      0
+    ],
+    "home_status": "Checked in the deployed layout; see Local_Validation/Layout_Validation.json",
+    "payload_nominal_kg": 5,
+    "part_ids": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "output": "RA2 only, gated by full product payload and validated path"
+  },
+  "RA3_PiPER": {
+    "model": "AgileX PiPER",
+    "base_world": [
+      [
+        6.123233995736766e-17,
+        -1.0,
+        0.0,
+        2000.0
+      ],
+      [
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        -300.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1219.4
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lower_limits_deg": [
+      -149.99999553141652,
+      0.0,
+      -169.99999837335218,
+      -99.99999702094436,
+      -69.99999562282987,
+      -169.99999837335218
+    ],
+    "upper_limits_deg": [
+      149.99999553141652,
+      179.99999692953102,
+      0.0,
+      99.99999702094436,
+      69.99999562282987,
+      169.99999837335218
+    ],
+    "home_candidate_deg": [
+      140,
+      70,
+      -70,
+      0,
+      0,
+      0
+    ],
+    "home_status": "Checked in the deployed layout; see Local_Validation/Layout_Validation.json",
+    "payload_nominal_kg": 1.5,
+    "part_ids": [],
+    "output": "RA2 only, gated by full product payload and validated path"
+  }
+}

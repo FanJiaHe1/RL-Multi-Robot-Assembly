@@ -1,0 +1,224 @@
+{
+  "scenario_id": "assembly_v1",
+  "version": "1.0.0",
+  "data_version": "screwfeed-audit-20261115",
+  "evidence_level": "PROVISIONAL_MODEL",
+  "scope": "BLOCKED full three-robot assembly from stocked loose parts through 26 screws and final exit",
+  "blockers": [
+    "M5_INTERFACE_GATE unresolved",
+    "M6_INTERFACE_GATE unresolved",
+    "RA3 screw acquisition/fastening lacks executable verified macros",
+    "Full-action duration and transition boundaries missing",
+    "No verified independent-feed concurrency; WorkcellMotion globally serial",
+    "Source graph fastening gates are conservative assumptions pending process confirmation"
+  ],
+  "robots": [
+    "RA1",
+    "RA2",
+    "RA3"
+  ],
+  "robot_models": {
+    "RA1": "AgileX PiPER",
+    "RA2": "FAIRINO FR5",
+    "RA3": "AgileX PiPER"
+  },
+  "initial_inventory": {
+    "H3": 4,
+    "H4": 20,
+    "H5": 2
+  },
+  "initial_tool_modes": {
+    "RA1": "GRIPPER",
+    "RA2": "GRIPPER",
+    "RA3": "H3"
+  },
+  "initial_conveyors": {
+    "Conveyor_A_Infeed": 0.0,
+    "Conveyor_B_Infeed": 0.0,
+    "Screw_Infeed_H3_Index": 0.0,
+    "Screw_Infeed_H4_Index": 0.0,
+    "Screw_Infeed_H5_Index": 0.0,
+    "Conveyor_Output": 0.0
+  },
+  "conveyors": [
+    "Conveyor_A_Infeed",
+    "Conveyor_B_Infeed",
+    "Screw_Infeed_H3_Index",
+    "Screw_Infeed_H4_Index",
+    "Screw_Infeed_H5_Index",
+    "Conveyor_Output"
+  ],
+  "initial_material_ready": {
+    "BASE": false
+  },
+  "max_steps": 256,
+  "required_tasks": [
+    "BASE",
+    "M1",
+    "M1_FASTEN",
+    "M2",
+    "M2_FASTEN",
+    "M3",
+    "M3_FASTEN",
+    "M4",
+    "M4_FASTEN",
+    "M5",
+    "M6",
+    "M7",
+    "M7_FASTEN",
+    "M8",
+    "M8_FASTEN",
+    "OUTPUT"
+  ],
+  "required_action_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    21
+  ],
+  "required_placements": [
+    "BASE",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "required_screws": [
+    "R2_Fastening_socket head cap screw_iso-4",
+    "R2_Fastening_socket head cap screw_iso-5",
+    "R3_Fastening_socket head cap screw_iso-27",
+    "R3_Fastening_socket head cap screw_iso-26",
+    "R4_Fastening_socket head cap screw_iso-18",
+    "R4_Fastening_socket head cap screw_iso-21",
+    "R5_Fastening_socket head cap screw_iso-34",
+    "R5_Fastening_socket head cap screw_iso-35",
+    "R5_Fastening_socket head cap screw_iso-36",
+    "R5_Fastening_socket head cap screw_iso-37",
+    "R7_Fastening_socket head cap screw_iso-40",
+    "R7_Fastening_socket head cap screw_iso-42",
+    "R7_Fastening_socket head cap screw_iso-45",
+    "R7_Fastening_socket head cap screw_iso-46",
+    "R7_Fastening_socket head cap screw_iso-41",
+    "R7_Fastening_socket head cap screw_iso-43",
+    "R7_Fastening_socket head cap screw_iso-44",
+    "R7_Fastening_socket head cap screw_iso-47",
+    "R8_Fastening_socket head cap screw_iso-67",
+    "R8_Fastening_socket head cap screw_iso-64",
+    "R8_Fastening_socket head cap screw_iso-63",
+    "R8_Fastening_socket head cap screw_iso-61",
+    "R8_Fastening_socket head cap screw_iso-66",
+    "R8_Fastening_socket head cap screw_iso-62",
+    "R8_Fastening_socket head cap screw_iso-65",
+    "R8_Fastening_socket head cap screw_iso-68"
+  ],
+  "completion_scope": "One OUTPUT parent completes only after action 20 and 21; no parent duration is added",
+  "time_boundary": "Before first necessary material preparation to required 26 screws completed and loaded product exit",
+  "position_classes": [
+    "HOME",
+    "WORK",
+    "OUTPUT"
+  ],
+  "tool_classes": [
+    "NONE",
+    "GRIPPER",
+    "H3",
+    "H4",
+    "H5"
+  ],
+  "initial_state_mapping": {
+    "source_file": "data/reset_initial_fingerprint.json",
+    "source_sha256": "6e34d6c155ed70de8360da196e3e95d6dbe76d56d174a8f93b1d1719f8819598",
+    "scene_sha256": "38ffd0358b0c6b7c645f70ebd1b7d8e2e497fdf527b639bbae353a47d1ccdad5",
+    "scope": "INITIAL_SCENE_ONLY; captured simulator categories, not physical grip/lock or safe-home approval",
+    "tool_mapping": {
+      "RA1": {
+        "class": "GRIPPER",
+        "evidence_object": "RA1_RobotiQ_2F85_Mechanism",
+        "simulated_jaw_mm": 85.0,
+        "physical_grip_verified": false
+      },
+      "RA2": {
+        "class": "GRIPPER",
+        "evidence_object": "RA2_ActualCAD_Gripping_TCP_CANDIDATE",
+        "simulated_extension_mm": 84.4,
+        "physical_grip_verified": false
+      },
+      "RA3": {
+        "class": "H3",
+        "station_parameter": "Bit_Mode_State",
+        "station_value": "MODE_H3",
+        "logical_value": "MODE_H3_SIMULATED",
+        "BIT_MODE_READY": 1.0,
+        "AXIAL_LOCK_SIMULATED": 1.0,
+        "physical_lock_verified": false
+      }
+    },
+    "robot_position_classes": {
+      "RA1": {
+        "class": "HOME",
+        "object_name": "RA1_PiPER",
+        "snapshot_joints_deg": [
+          90.0,
+          70.0,
+          -70.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "meaning": "Captured baseline pose only; shared-zone occupancy and motion eligibility remain separately gated"
+      },
+      "RA2": {
+        "class": "HOME",
+        "object_name": "RA2_FR5",
+        "snapshot_joints_deg": [
+          0.0,
+          -90.0,
+          -90.0,
+          0.0,
+          90.0,
+          0.0
+        ],
+        "meaning": "Captured baseline pose only; shared-zone occupancy and motion eligibility remain separately gated"
+      },
+      "RA3": {
+        "class": "HOME",
+        "object_name": "RA3_PiPER",
+        "snapshot_joints_deg": [
+          140.0,
+          70.0,
+          -70.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "meaning": "Captured baseline pose only; shared-zone occupancy and motion eligibility remain separately gated"
+      }
+    },
+    "inventory_source": "logical_state.inventory individual screw identities; H3/H4/H5 = 4/20/2",
+    "conveyor_source": "Each named one-axis object joints[0], all six axes at 0 mm",
+    "material_ready_source": "station_parameters.SUPPLY_READY = 0, BASE is not ready at pick",
+    "initial_progress_source": "logical_state has empty events/reservations/placed/fastened; ASSEMBLY_COMPLETE and PRODUCT_FINISHED are 0",
+    "limitations": [
+      "BIT_MODE_READY and AXIAL_LOCK_SIMULATED are simulator flags, not physical lock verification",
+      "HOME identifies captured joints, not an independently verified shared-zone-safe waiting pose",
+      "Stored ERROR_REASON is legacy diagnostic text while ERROR=0; unresolved engineering gates remain blocked"
+    ]
+  }
+}

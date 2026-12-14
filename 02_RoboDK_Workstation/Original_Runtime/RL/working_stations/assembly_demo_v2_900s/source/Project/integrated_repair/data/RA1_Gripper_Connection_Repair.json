@@ -1,0 +1,114 @@
+{
+  "status": "CONNECTED_FOLLOW_OPEN_CLOSE_PASS",
+  "before": {
+    "mount": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        40.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tcp": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        190.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "joints": [
+      90.0,
+      70.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gripper_q": [
+      85.0
+    ]
+  },
+  "tests": [
+    {
+      "name": "actual_robot_follow_2deg",
+      "path_result": 0,
+      "relative_matrix_error": 2.220446049250313e-16
+    },
+    {
+      "name": "gripper_move",
+      "target_mm": 0,
+      "test_result": 0
+    },
+    {
+      "name": "gripper_move",
+      "target_mm": 85,
+      "test_result": 0
+    }
+  ],
+  "scope": "CAD flange attachment only; bolt pattern, mounting adapter and real TCP calibration require mechanical verification",
+  "direct_mount_contacts": [],
+  "flange_to_gripper_base": [
+    [
+      1.0000000000000002,
+      0.0,
+      1.3877787807814457e-17,
+      0.0
+    ],
+    [
+      0.0,
+      1.0000000000000004,
+      -4.549493369041652e-24,
+      0.0
+    ],
+    [
+      1.3877787807814457e-17,
+      -4.549493369041652e-24,
+      1.0000000000000004,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "final_contacts": []
+}

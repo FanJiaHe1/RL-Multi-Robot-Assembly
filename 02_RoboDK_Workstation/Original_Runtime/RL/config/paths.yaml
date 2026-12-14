@@ -1,0 +1,13 @@
+schema_version: paths-v1
+project_root: .
+source_root: ../SB_IAR_ScrewFeed
+source_station: ../SB_IAR_ScrewFeed/Project/integrated_repair/Group14_3Robot_Repaired.rdk
+source_launcher: ../SB_IAR_ScrewFeed/Launchers/Start_RoboDK_Offline.cmd
+source_snapshot: data/source_snapshot
+working_stations: working_stations
+runs: runs
+reports: reports
+robodk_executable: ''
+robodk_host: 127.0.0.1
+robodk_port: 20523
+offline_only: true

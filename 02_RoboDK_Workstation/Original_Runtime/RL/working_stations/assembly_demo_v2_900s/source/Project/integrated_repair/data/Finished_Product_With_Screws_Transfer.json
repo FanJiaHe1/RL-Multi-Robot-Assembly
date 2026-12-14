@@ -1,0 +1,663 @@
+{
+  "status": "TRANSPORT_WITH_26_SCREWS_PASS_CONDITIONAL_INTERNAL_FIT_AND_PAYLOAD_UNVERIFIED",
+  "scope": "EXTERNAL PATH ONLY. Nine native main CAD groups and 26 source-verified external screw instances placed using native assembly transforms for transport geometry only; screw insertion, torque, internal fit, force and total payload not certified",
+  "motions": [
+    {
+      "label": "Finished_Pick_Approach",
+      "kind": "MoveJ",
+      "q0": [
+        0.0,
+        -90.0,
+        -90.0,
+        0.0,
+        90.0,
+        0.0
+      ],
+      "q1": [
+        -66.04275609709188,
+        -68.82206584835207,
+        61.33737216255548,
+        -82.5153063142034,
+        -90.0,
+        -21.042756097091882
+      ],
+      "step_deg": 2,
+      "result": 0
+    },
+    {
+      "label": "Finished_Pick_Align",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          6.123233995736766e-17,
+          1.0,
+          1.2246467991473532e-16,
+          2000.0
+        ],
+        [
+          1.0,
+          -6.123233995736766e-17,
+          -7.498798913309288e-33,
+          -31.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          887.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Lift",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          6.123233995736766e-17,
+          1.0,
+          1.2246467991473532e-16,
+          2000.0
+        ],
+        [
+          1.0,
+          -6.123233995736766e-17,
+          -7.498798913309288e-33,
+          -31.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          1067.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Carry_To_Output",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          2.886579864025407e-15,
+          1.0,
+          1.1348692592859557e-14,
+          2500.0000000000005
+        ],
+        [
+          1.0,
+          -2.886579864025407e-15,
+          4.901305041049439e-15,
+          -200.99999999999963
+        ],
+        [
+          4.889769232125503e-15,
+          1.1306291502258438e-14,
+          -1.0,
+          1066.9999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Place_On_Output",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          2.886579864025407e-15,
+          1.0,
+          1.1348692592859557e-14,
+          2500.0000000000005
+        ],
+        [
+          1.0,
+          -2.886579864025407e-15,
+          4.901305041049439e-15,
+          -200.99999999999963
+        ],
+        [
+          4.889769232125503e-15,
+          1.1306291502258438e-14,
+          -1.0,
+          886.9999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Release_Retract",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          2.886579864025407e-15,
+          1.0,
+          1.1348692592859557e-14,
+          2500.0000000000005
+        ],
+        [
+          1.0,
+          -2.886579864025407e-15,
+          4.901305041049439e-15,
+          -200.99999999999963
+        ],
+        [
+          4.889769232125503e-15,
+          1.1306291502258438e-14,
+          -1.0,
+          1066.9999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Return_Home",
+      "kind": "MoveJ",
+      "q0": [
+        -16.560658394634988,
+        -87.01635955058735,
+        83.63087625226441,
+        -86.61451670167655,
+        -89.99999999999946,
+        28.439341605365165
+      ],
+      "q1": [
+        0.0,
+        -90.0,
+        -90.0,
+        0.0,
+        90.0,
+        0.0
+      ],
+      "step_deg": 2,
+      "result": 0
+    }
+  ],
+  "internal_contacts": [
+    [
+      "Base Plat",
+      "Lead Screw",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R5_Fastening_socket head cap screw_iso-34",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R5_Fastening_socket head cap screw_iso-35",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R5_Fastening_socket head cap screw_iso-36",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R5_Fastening_socket head cap screw_iso-37",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R2_Fastening_socket head cap screw_iso-4",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R2_Fastening_socket head cap screw_iso-5",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R4_Fastening_socket head cap screw_iso-18",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R4_Fastening_socket head cap screw_iso-21",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R3_Fastening_socket head cap screw_iso-27",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "R3_Fastening_socket head cap screw_iso-26",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "R3_Fastening_socket head cap screw_iso-27",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "R3_Fastening_socket head cap screw_iso-26",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Worm Gear",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M5_Worm_Shaft_FK10",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R5_Fastening_socket head cap screw_iso-34",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R5_Fastening_socket head cap screw_iso-35",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R5_Fastening_socket head cap screw_iso-36",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R5_Fastening_socket head cap screw_iso-37",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-40",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-42",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-45",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-46",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-41",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-43",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-44",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "R7_Fastening_socket head cap screw_iso-47",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "Legacy6_M5_Worm_Shaft_FK10",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "Robotic Arm Mounting Plate",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-40",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-42",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-45",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-46",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-41",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-43",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-44",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R7_Fastening_socket head cap screw_iso-47",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-67",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-64",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-63",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-61",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-66",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-62",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-65",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "R8_Fastening_socket head cap screw_iso-68",
+      0,
+      0
+    ],
+    [
+      "Support Base",
+      "R2_Fastening_socket head cap screw_iso-4",
+      0,
+      0
+    ],
+    [
+      "Support Base",
+      "R2_Fastening_socket head cap screw_iso-5",
+      0,
+      0
+    ],
+    [
+      "Lead Screw Motor",
+      "R4_Fastening_socket head cap screw_iso-18",
+      0,
+      0
+    ],
+    [
+      "Lead Screw Motor",
+      "R4_Fastening_socket head cap screw_iso-21",
+      0,
+      0
+    ],
+    [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-67",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-64",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-63",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-61",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-66",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-62",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-65",
+      0,
+      0
+    ],
+    [
+      "Robotic Arm Mounting Plate",
+      "R8_Fastening_socket head cap screw_iso-68",
+      0,
+      0
+    ]
+  ],
+  "main_group_count": 9,
+  "external_screw_count": 26,
+  "screw_pose_source": "External_Screw_Inventory native_transform, transformed by the corresponding host group pose in Final_CAD_Poses (all nine currently share the same native-to-product matrix); original Reference_Runtime screw_pose at full feed equals native_transform",
+  "orientation_policy": "Positive elbow / negative wrist branch at pickup; MoveL preferred for carry, otherwise same branch and <=0.1 degree orientation change sampled every 2 joint degrees",
+  "grasp_height_refinement": {
+    "tcp_z_mm": 887.0,
+    "basis": "Contact-onset diagnostic plus native mesh outer faces X1918.5/2081.5, Z887..893 mm; prior failures preserved",
+    "grasp_component": "Worm Gear outer plate edges"
+  },
+  "joint_candidate_trials": [
+    {
+      "label": "Finished_Pick_Approach",
+      "q": [
+        -66.04275609709188,
+        -68.82206584835207,
+        61.33737216255548,
+        -82.5153063142034,
+        -90.0,
+        -21.042756097091882
+      ],
+      "result": 0,
+      "wall_seconds": 2.3192072000001644
+    }
+  ],
+  "grip_q_mm": 67.02473632812502,
+  "grip_contacts": [
+    [
+      "RA2_Gripper_CAD_Slide_1",
+      "Worm Gear",
+      1,
+      0
+    ],
+    [
+      "RA2_Gripper_CAD_Slide_4",
+      "Worm Gear",
+      1,
+      0
+    ]
+  ],
+  "contact_bracket_mm": [
+    67.02973632812501,
+    67.033984375
+  ],
+  "gripper_closure_step_mm": 0.5,
+  "grasp_checkpoint_saved": true,
+  "linear_carry_trial": {
+    "result": 0,
+    "wall_seconds": 1.4709622000000309
+  },
+  "placed_datum_error": 1.7053025658242404e-13,
+  "output_parent": "Conveyor_Output_CarrierPlate_CONCEPT",
+  "gripper_release_step_mm": 0.5,
+  "screenshot_scope": "External-path scoped collision map; 66 rigid internal baseline contacts remain unverified and recorded",
+  "final_component_relation_error": 0.0,
+  "reset_contacts": []
+}

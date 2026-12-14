@@ -1,0 +1,278 @@
+{
+  "version": "1.0.0",
+  "tasks": [
+    {
+      "task_id": "BASE",
+      "predecessors": [],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M1",
+      "predecessors": [
+        "BASE"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M1_FASTEN",
+      "predecessors": [
+        "M1"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R2_Fastening_socket head cap screw_iso-4",
+        "R2_Fastening_socket head cap screw_iso-5"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "M2",
+      "predecessors": [
+        "M1",
+        "M1_FASTEN"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M2_FASTEN",
+      "predecessors": [
+        "M2"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R3_Fastening_socket head cap screw_iso-27",
+        "R3_Fastening_socket head cap screw_iso-26"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "M3",
+      "predecessors": [
+        "M2",
+        "M2_FASTEN"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M3_FASTEN",
+      "predecessors": [
+        "M3"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R4_Fastening_socket head cap screw_iso-18",
+        "R4_Fastening_socket head cap screw_iso-21"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "M4",
+      "predecessors": [
+        "M3",
+        "M3_FASTEN"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M4_FASTEN",
+      "predecessors": [
+        "M4"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R5_Fastening_socket head cap screw_iso-34",
+        "R5_Fastening_socket head cap screw_iso-35",
+        "R5_Fastening_socket head cap screw_iso-36",
+        "R5_Fastening_socket head cap screw_iso-37"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "M5",
+      "predecessors": [
+        "M4",
+        "M4_FASTEN"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M5_INTERFACE_GATE",
+      "predecessors": [
+        "M5"
+      ],
+      "kind": "gate",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "核实 iso-58/59 或联轴器接口、工具和紧固要求",
+      "screws": [],
+      "gate_state": "UNRESOLVED"
+    },
+    {
+      "task_id": "M6",
+      "predecessors": [
+        "M5",
+        "M5_INTERFACE_GATE"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M6_INTERFACE_GATE",
+      "predecessors": [
+        "M6"
+      ],
+      "kind": "gate",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "核实 iso-58/59 或联轴器接口、工具和紧固要求",
+      "screws": [],
+      "gate_state": "UNRESOLVED"
+    },
+    {
+      "task_id": "M7",
+      "predecessors": [
+        "M6",
+        "M6_INTERFACE_GATE"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M7_FASTEN",
+      "predecessors": [
+        "M7"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R7_Fastening_socket head cap screw_iso-40",
+        "R7_Fastening_socket head cap screw_iso-42",
+        "R7_Fastening_socket head cap screw_iso-45",
+        "R7_Fastening_socket head cap screw_iso-46",
+        "R7_Fastening_socket head cap screw_iso-41",
+        "R7_Fastening_socket head cap screw_iso-43",
+        "R7_Fastening_socket head cap screw_iso-44",
+        "R7_Fastening_socket head cap screw_iso-47"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "M8",
+      "predecessors": [
+        "M7",
+        "M7_FASTEN"
+      ],
+      "kind": "placement",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "达到 CAD 位姿，释放后退，机械臂退出共享区",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "M8_FASTEN",
+      "predecessors": [
+        "M8"
+      ],
+      "kind": "fastening",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "该批全部螺丝紧固后工具退出并确认结果",
+      "screws": [
+        "R8_Fastening_socket head cap screw_iso-67",
+        "R8_Fastening_socket head cap screw_iso-64",
+        "R8_Fastening_socket head cap screw_iso-63",
+        "R8_Fastening_socket head cap screw_iso-61",
+        "R8_Fastening_socket head cap screw_iso-66",
+        "R8_Fastening_socket head cap screw_iso-62",
+        "R8_Fastening_socket head cap screw_iso-65",
+        "R8_Fastening_socket head cap screw_iso-68"
+      ],
+      "gate_state": null
+    },
+    {
+      "task_id": "OUTPUT",
+      "predecessors": [
+        "M8",
+        "M8_FASTEN",
+        "M5_INTERFACE_GATE",
+        "M6_INTERFACE_GATE"
+      ],
+      "kind": "output",
+      "source": "rl_preparation/models/Assembly_Task_Graph.json",
+      "completion_condition": "装配和负载证据齐全，成品落托盘，FR5 退出",
+      "screws": [],
+      "gate_state": null
+    },
+    {
+      "task_id": "SUPPLY_A",
+      "predecessors": [],
+      "kind": "supply",
+      "completion_condition": "Requested next required material is ready with verified index/stock transition",
+      "source": "RL_Action_Space_Proposal.md; repeated index request semantics not yet calibrated"
+    },
+    {
+      "task_id": "SUPPLY_B",
+      "predecessors": [],
+      "kind": "supply",
+      "completion_condition": "Requested next required material is ready with verified index/stock transition",
+      "source": "RL_Action_Space_Proposal.md; repeated index request semantics not yet calibrated"
+    },
+    {
+      "task_id": "SUPPLY_H3",
+      "predecessors": [],
+      "kind": "supply",
+      "completion_condition": "Requested next required material is ready with verified index/stock transition",
+      "source": "RL_Action_Space_Proposal.md; repeated index request semantics not yet calibrated"
+    },
+    {
+      "task_id": "SUPPLY_H4",
+      "predecessors": [],
+      "kind": "supply",
+      "completion_condition": "Requested next required material is ready with verified index/stock transition",
+      "source": "RL_Action_Space_Proposal.md; repeated index request semantics not yet calibrated"
+    },
+    {
+      "task_id": "SUPPLY_H5",
+      "predecessors": [],
+      "kind": "supply",
+      "completion_condition": "Requested next required material is ready with verified index/stock transition",
+      "source": "RL_Action_Space_Proposal.md; repeated index request semantics not yet calibrated"
+    }
+  ]
+}

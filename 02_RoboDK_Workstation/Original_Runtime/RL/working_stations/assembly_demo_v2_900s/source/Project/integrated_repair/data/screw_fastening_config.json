@@ -1,0 +1,41 @@
+{
+  "schema": "ra3-simulation-fastening-v1",
+  "mode": "SIMULATION_ONLY",
+  "screw_rotation_direction": "CCW_VIEW_FROM_TOOL_TOWARD_SCREW_HEAD",
+  "rotation_sign_about_insertion_axis": -1,
+  "thread_handedness": "RIGHT_KINEMATIC_ASSUMPTION_FROM_REV2; no physical thread certification",
+  "mechanical_inconsistency": "CCW viewed from the tool towards the head is opposite to tightening an ordinary right-hand thread. Requested animation is not a physically correct tightening-direction claim.",
+  "screw_turns": null,
+  "screw_pitch": null,
+  "insertion_depth": null,
+  "simulation_only_engagement_override_mm": {"M1": 1.6},
+  "approach_distance": 60.0,
+  "retract_distance": 60.0,
+  "rotation_speed": 10.0,
+  "rotation_speed_unit": "rpm",
+  "parameter_resolution": {
+    "screw_pitch": "Use existing nominal_pitch_mm when null; not physically measured. Missing values require an explicit positive SIMULATION_ONLY override.",
+    "insertion_depth": "Use Rev2 locally verified thread_engagement_mm, otherwise an explicit SIMULATION_ONLY task override. M1=1.6 mm is a two-turn animation demo only, not a measured engagement. Never use full screw length.",
+    "screw_turns": "Use insertion_depth / screw_pitch when null. Reject inconsistent explicit turns/pitch/depth.",
+    "approach_distance": "SIMULATION_ONLY candidate, every path must pass the current-scene check.",
+    "retract_distance": "SIMULATION_ONLY candidate, every path must pass the current-scene check.",
+    "rotation_speed": "SIMULATION_ONLY requested animation rate; actual motion and observed turns are logged."
+  },
+  "linear_speed_mm_s": 50.0,
+  "joint_speed_deg_s": 15.0,
+  "linear_acceleration_mm_s2": 100.0,
+  "joint_acceleration_deg_s2": 30.0,
+  "max_animation_angle_step_deg": 30.0,
+  "position_tolerance_mm": 0.01,
+  "matrix_tolerance": 0.0001,
+  "motion_timeout_s": 600,
+  "production_registry_promotion": false,
+  "preserve_gates": ["BASE_FIXTURE_CONTACT", "M5_INTERFACE_GATE", "M6_INTERFACE_GATE"],
+  "user_authorized_internal_fit_waiver": {
+    "gate": "M5_INTERNAL_FK10_WORM_FIT_GATE",
+    "scope": "Only FK10 versus worm INTERNAL fit during offline assembly simulation",
+    "status": "IGNORED_BY_USER_FOR_SIMULATION_ONLY",
+    "excludes": ["external tool collisions", "loaded robot paths", "BASE support contact", "H2.5 tool exchange", "M5/M6 remaining process gates"]
+  },
+  "direction_reference": "https://www.parktool.com/en-us/blog/repair-help/basic-thread-concepts"
+}

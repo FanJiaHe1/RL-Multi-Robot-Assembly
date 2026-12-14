@@ -1,0 +1,2176 @@
+scenario_id: assembly_demo_v1
+version: 1.0.0
+evidence_level: MODEL_ESTIMATED
+evidence_label: ASSEMBLY_DEMO / MODEL_ESTIMATED
+scope: 'One product: 9 placements, 32 illustrative external screws, 4 existing H2.5
+  clamps, loaded output'
+MODEL_READY: true
+ANIMATION_READY: true
+PHYSICAL_VALIDATION_STATUS: NOT_VALIDATED
+blockers: []
+robots:
+- RA1
+- RA2
+- RA3
+initial_inventory:
+  H3: 8
+  H4: 22
+  H5: 2
+initial_tool_modes:
+  RA1: GRIPPER
+  RA2: GRIPPER
+  RA3: H3
+initial_conveyors:
+  Conveyor_A_Infeed: 0
+  Conveyor_B_Infeed: 0
+  Screw_Infeed_H3_Index: 0
+  Screw_Infeed_H4_Index: 0
+  Screw_Infeed_H5_Index: 0
+  Conveyor_Output: 0
+conveyors:
+- Conveyor_A_Infeed
+- Conveyor_B_Infeed
+- Screw_Infeed_H3_Index
+- Screw_Infeed_H4_Index
+- Screw_Infeed_H5_Index
+- Conveyor_Output
+initial_material_ready:
+  SUPPLY_A: false
+  SUPPLY_B: false
+  SUPPLY_H3: false
+  SUPPLY_H4: false
+  SUPPLY_H5: false
+required_tasks:
+- BASE
+- M1
+- M1_FASTEN
+- M2
+- M2_FASTEN
+- M3
+- M3_FASTEN
+- M4
+- M4_FASTEN
+- M5
+- M5_FASTEN
+- M6
+- M6_FASTEN
+- M7
+- M7_FASTEN
+- M8
+- M8_FASTEN
+- OUTPUT
+- SUPPLY_A
+- SUPPLY_B
+- SUPPLY_H3
+- SUPPLY_H4
+- SUPPLY_H5
+required_action_ids:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 23
+- 24
+required_placements:
+- BASE
+- M1
+- M2
+- M3
+- M4
+- M5
+- M6
+- M7
+- M8
+required_screws:
+- R2_Fastening_socket head cap screw_iso-4
+- R4_Fastening_socket head cap screw_iso-18
+- R2_Fastening_socket head cap screw_iso-5
+- R3_Fastening_socket head cap screw_iso-27
+- R7_Fastening_socket head cap screw_iso-40
+- R7_Fastening_socket head cap screw_iso-42
+- R4_Fastening_socket head cap screw_iso-21
+- R7_Fastening_socket head cap screw_iso-45
+- R3_Fastening_socket head cap screw_iso-26
+- R7_Fastening_socket head cap screw_iso-46
+- R5_Fastening_socket head cap screw_iso-34
+- R5_Fastening_socket head cap screw_iso-35
+- R5_Fastening_socket head cap screw_iso-36
+- R5_Fastening_socket head cap screw_iso-37
+- R7_Fastening_socket head cap screw_iso-41
+- R7_Fastening_socket head cap screw_iso-43
+- R7_Fastening_socket head cap screw_iso-44
+- R7_Fastening_socket head cap screw_iso-47
+- R8_Fastening_socket head cap screw_iso-67
+- R8_Fastening_socket head cap screw_iso-64
+- R2_socket_head_cap_screw_iso-59
+- R8_Fastening_socket head cap screw_iso-63
+- R8_Fastening_socket head cap screw_iso-61
+- R2_socket_head_cap_screw_iso-58
+- R8_Fastening_socket head cap screw_iso-66
+- R8_Fastening_socket head cap screw_iso-62
+- R8_Fastening_socket head cap screw_iso-65
+- R8_Fastening_socket head cap screw_iso-68
+- M5_FK10_Mount_iso_69
+- M5_FK10_Mount_iso_70
+- M5_FK10_Mount_iso_71
+- M5_FK10_Mount_iso_72
+required_internal_clamps:
+- M3_H2P5_1
+- M3_H2P5_2
+- M6_H2P5_1
+- M6_H2P5_2
+position_classes:
+- HOME
+- WORK
+- OUTPUT
+tool_classes:
+- NONE
+- GRIPPER
+- H3
+- H4
+- H5
+- H2.5
+max_steps: 128
+max_process_time_s: 10000
+resources:
+- Central_Assembly_Zone
+- Conveyor_Output
+- Fixture
+- RA1
+- RA2
+- RA3
+- SUPPLY_A
+- SUPPLY_B
+- SUPPLY_H3
+- SUPPLY_H4
+- SUPPLY_H5
+tasks:
+- task_id: BASE
+  kind: placement
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M1
+  kind: placement
+  predecessors:
+  - BASE
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M1_FASTEN
+  kind: fastening
+  predecessors:
+  - M1
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M2
+  kind: placement
+  predecessors:
+  - M1_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M2_FASTEN
+  kind: fastening
+  predecessors:
+  - M2
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M3
+  kind: placement
+  predecessors:
+  - M2_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M3_FASTEN
+  kind: fastening
+  predecessors:
+  - M3
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 2
+- task_id: M4
+  kind: placement
+  predecessors:
+  - M3_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M4_FASTEN
+  kind: fastening
+  predecessors:
+  - M4
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M5
+  kind: placement
+  predecessors:
+  - M4_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M5_FASTEN
+  kind: fastening
+  predecessors:
+  - M5
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M6
+  kind: placement
+  predecessors:
+  - M5_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M6_FASTEN
+  kind: fastening
+  predecessors:
+  - M6
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 2
+- task_id: M7
+  kind: placement
+  predecessors:
+  - M6_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M7_FASTEN
+  kind: fastening
+  predecessors:
+  - M7
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M8
+  kind: placement
+  predecessors:
+  - M7_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: M8_FASTEN
+  kind: fastening
+  predecessors:
+  - M8
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: OUTPUT
+  kind: output
+  predecessors:
+  - M8_FASTEN
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: SUPPLY_A
+  kind: supply
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: SUPPLY_B
+  kind: supply
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: SUPPLY_H3
+  kind: supply
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: SUPPLY_H4
+  kind: supply
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+- task_id: SUPPLY_H5
+  kind: supply
+  predecessors: []
+  physical_gates_preserved_in: assembly_v1 and ra3_rev3
+  demo_internal_clamps: 0
+actions:
+- action_id: 0
+  name: BASE
+  task_id: BASE
+  robot_id: RA2
+  tool_id: FR5 CAD 夹爪
+  program_or_callable: src.demo.playback:BASE
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for BASE
+  reserved_resources:
+  - RA2
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_A
+  start_state_requirements:
+    materials:
+    - SUPPLY_A
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_A_Infeed: 130.0
+    internal_conveyor_active_s:
+      Conveyor_A_Infeed: 2.4375
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 90.39167687337891
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: BASE macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 10
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/validate_fr5_base_transfer.py
+      exists: true
+      sha256: a94250608257f5bc613cb46462d92af861f9a4c66e5ba5835467ec22024ca8db
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: base_transfer
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 连续执行接口、末态工装接触验收、夹爪动作时长；现有脚本执行后自动复位
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 0
+  predecessors: []
+  after_actions: []
+- action_id: 1
+  name: M1
+  task_id: M1
+  robot_id: RA1
+  tool_id: RobotiQ 2F85
+  program_or_callable: src.demo.playback:M1
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M1
+  reserved_resources:
+  - RA1
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_B
+  start_state_requirements:
+    materials:
+    - SUPPLY_B
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_B_Infeed: 170.0
+    internal_conveyor_active_s:
+      Conveyor_B_Infeed: 3.1875
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 40.4362017796373
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M1 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 11
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/legacy_scripts/trial_ra1_support.py
+      exists: true
+      sha256: c4503ab78ac2446e598bb92a6b21a3d78d7ada9477dabd1e6315b0917c47b008
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    - path: Project/integrated_repair/legacy_scripts/validate_pilot_chain.py
+      exists: true
+      sha256: 864a8232ee53ee5580370022af9540f0a15d7135f2ee27c370d5ccaedd0bcb90
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: M1 旧布局采样路径需迁移到当前 TCP/上料位置；旧宏重置并瞬移工件，不能直接调用
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 1
+  predecessors:
+  - BASE
+  after_actions: []
+- action_id: 2
+  name: M2
+  task_id: M2
+  robot_id: RA2
+  tool_id: FR5 CAD 夹爪
+  program_or_callable: src.demo.playback:M2
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M2
+  reserved_resources:
+  - RA2
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_A
+  start_state_requirements:
+    materials:
+    - SUPPLY_A
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_A_Infeed: 340.0
+    internal_conveyor_active_s:
+      Conveyor_A_Infeed: 3.9375
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 60.71031770867762
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M2 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 12
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 2
+  predecessors:
+  - M1_FASTEN
+  after_actions: []
+- action_id: 3
+  name: M3
+  task_id: M3
+  robot_id: RA1
+  tool_id: RobotiQ 2F85
+  program_or_callable: src.demo.playback:M3
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M3
+  reserved_resources:
+  - RA1
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_B
+  start_state_requirements:
+    materials:
+    - SUPPLY_B
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_B_Infeed: 320.0
+    internal_conveyor_active_s:
+      Conveyor_B_Infeed: 2.8125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 39.09392888499226
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M3 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 13
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 3
+  predecessors:
+  - M2_FASTEN
+  after_actions: []
+- action_id: 4
+  name: M4
+  task_id: M4
+  robot_id: RA2
+  tool_id: FR5 CAD 夹爪
+  program_or_callable: src.demo.playback:M4
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M4
+  reserved_resources:
+  - RA2
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_A
+  start_state_requirements:
+    materials:
+    - SUPPLY_A
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_A_Infeed: 515.0
+    internal_conveyor_active_s:
+      Conveyor_A_Infeed: 3.28125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 50.769517696226615
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M4 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 14
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 4
+  predecessors:
+  - M3_FASTEN
+  after_actions: []
+- action_id: 5
+  name: M5
+  task_id: M5
+  robot_id: RA1
+  tool_id: RobotiQ 2F85
+  program_or_callable: src.demo.playback:M5
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M5
+  reserved_resources:
+  - RA1
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_B
+  start_state_requirements:
+    materials:
+    - SUPPLY_B
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_B_Infeed: 470.0
+    internal_conveyor_active_s:
+      Conveyor_B_Infeed: 2.8125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 39.3951114091897
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M5 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 15
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空；M5 固定接口未确认
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 5
+  predecessors:
+  - M4_FASTEN
+  after_actions: []
+- action_id: 6
+  name: M6
+  task_id: M6
+  robot_id: RA1
+  tool_id: RobotiQ 2F85
+  program_or_callable: src.demo.playback:M6
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M6
+  reserved_resources:
+  - RA1
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_B
+  start_state_requirements:
+    materials:
+    - SUPPLY_B
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_B_Infeed: 620.0
+    internal_conveyor_active_s:
+      Conveyor_B_Infeed: 2.8125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 38.81921939772056
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M6 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 16
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空；M6 须等待 M5 接口确认；iso58/59
+      接收件和联轴器夹紧未确认
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 6
+  predecessors:
+  - M5_FASTEN
+  after_actions: []
+- action_id: 7
+  name: M7
+  task_id: M7
+  robot_id: RA2
+  tool_id: FR5 CAD 夹爪
+  program_or_callable: src.demo.playback:M7
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M7
+  reserved_resources:
+  - RA2
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_A
+  start_state_requirements:
+    materials:
+    - SUPPLY_A
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_A_Infeed: 735.0
+    internal_conveyor_active_s:
+      Conveyor_A_Infeed: 4.125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 51.77633231317234
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M7 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 17
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 7
+  predecessors:
+  - M6_FASTEN
+  after_actions: []
+- action_id: 8
+  name: M8
+  task_id: M8
+  robot_id: RA1
+  tool_id: RobotiQ 2F85
+  program_or_callable: src.demo.playback:M8
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M8
+  reserved_resources:
+  - RA1
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_B
+  start_state_requirements:
+    materials:
+    - SUPPLY_B
+  end_state:
+    position: HOME
+    conveyor_positions:
+      Conveyor_B_Infeed: 770.0
+    internal_conveyor_active_s:
+      Conveyor_B_Infeed: 2.8125
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 39.81158839003815
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M8 macro from prior HOME/presented material to end state; internal
+      rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: placement
+  priority: 18
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/robot_controller.py
+      exists: true
+      sha256: 97e7e9e359eb0eb3452613b2fef994608a861bbf2c9407803ba97f47950c0405
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 当前三机器人工作站缺少该工件的取放、装配、退出运动路径；Validated_Paths.json 为空
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 8
+  predecessors:
+  - M7_FASTEN
+  after_actions: []
+- action_id: 9
+  name: M1_FASTEN
+  task_id: M1_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M1_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M1_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H4
+  start_state_requirements:
+    materials:
+    - SUPPLY_H4
+  end_state:
+    position: HOME
+    tool_mode: H4
+    conveyor_positions:
+      Screw_Infeed_H4_Index: 49.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H4_Index: 1.3715868990457833
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 56.7975371634392
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M1_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 19
+  screws:
+  - R2_Fastening_socket head cap screw_iso-4
+  - R2_Fastening_socket head cap screw_iso-5
+  inventory_consumption:
+    H4: 2
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 9
+  predecessors:
+  - M1
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 10
+  name: M2_FASTEN
+  task_id: M2_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H5
+  program_or_callable: src.demo.playback:M2_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M2_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H5
+  start_state_requirements:
+    materials:
+    - SUPPLY_H5
+  end_state:
+    position: HOME
+    tool_mode: H5
+    conveyor_positions:
+      Screw_Infeed_H5_Index: 49.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H5_Index: 1.3715868990457833
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 57.0717338367041
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M2_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 20
+  screws:
+  - R3_Fastening_socket head cap screw_iso-27
+  - R3_Fastening_socket head cap screw_iso-26
+  inventory_consumption:
+    H5: 2
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 10
+  predecessors:
+  - M2
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 11
+  name: M3_FASTEN
+  task_id: M3_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M3_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M3_FASTEN
+  - Existing H2.5 clamp operation M3_H2P5_1
+  - Existing H2.5 clamp operation M3_H2P5_2
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H4
+  start_state_requirements:
+    materials:
+    - SUPPLY_H4
+  end_state:
+    position: HOME
+    tool_mode: H4
+    conveyor_positions:
+      Screw_Infeed_H4_Index: 93.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H4_Index: 1.3014248601692942
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 95.71544024693908
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M3_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 21
+  screws:
+  - R4_Fastening_socket head cap screw_iso-18
+  - R4_Fastening_socket head cap screw_iso-21
+  inventory_consumption:
+    H4: 2
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 11
+  predecessors:
+  - M3
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  - accept both existing H2.5 coupling clamp points; do not consume external inventory
+  after_actions: []
+  internal_clamps:
+  - M3_H2P5_1
+  - M3_H2P5_2
+- action_id: 12
+  name: M4_FASTEN
+  task_id: M4_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H3
+  program_or_callable: src.demo.playback:M4_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M4_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H3
+  start_state_requirements:
+    materials:
+    - SUPPLY_H3
+  end_state:
+    position: HOME
+    tool_mode: H3
+    conveyor_positions:
+      Screw_Infeed_H3_Index: 93.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H3_Index: 2.6730117592150773
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 113.26213603336983
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M4_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 22
+  screws:
+  - R5_Fastening_socket head cap screw_iso-34
+  - R5_Fastening_socket head cap screw_iso-35
+  - R5_Fastening_socket head cap screw_iso-36
+  - R5_Fastening_socket head cap screw_iso-37
+  inventory_consumption:
+    H3: 4
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 12
+  predecessors:
+  - M4
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 13
+  name: M7_FASTEN
+  task_id: M7_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M7_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M7_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H4
+  start_state_requirements:
+    materials:
+    - SUPPLY_H4
+  end_state:
+    position: HOME
+    tool_mode: H4
+    conveyor_positions:
+      Screw_Infeed_H4_Index: 313.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H4_Index: 5.4752333544229925
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 228.57898904068585
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M7_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 23
+  screws:
+  - R7_Fastening_socket head cap screw_iso-40
+  - R7_Fastening_socket head cap screw_iso-42
+  - R7_Fastening_socket head cap screw_iso-45
+  - R7_Fastening_socket head cap screw_iso-46
+  - R7_Fastening_socket head cap screw_iso-41
+  - R7_Fastening_socket head cap screw_iso-43
+  - R7_Fastening_socket head cap screw_iso-44
+  - R7_Fastening_socket head cap screw_iso-47
+  inventory_consumption:
+    H4: 8
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 13
+  predecessors:
+  - M7
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 14
+  name: M8_FASTEN
+  task_id: M8_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M8_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M8_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H4
+  start_state_requirements:
+    materials:
+    - SUPPLY_H4
+  end_state:
+    position: HOME
+    tool_mode: H4
+    conveyor_positions:
+      Screw_Infeed_H4_Index: 489.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H4_Index: 5.205699440677177
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 228.30945544656092
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M8_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 24
+  screws:
+  - R8_Fastening_socket head cap screw_iso-67
+  - R8_Fastening_socket head cap screw_iso-64
+  - R8_Fastening_socket head cap screw_iso-63
+  - R8_Fastening_socket head cap screw_iso-61
+  - R8_Fastening_socket head cap screw_iso-66
+  - R8_Fastening_socket head cap screw_iso-62
+  - R8_Fastening_socket head cap screw_iso-65
+  - R8_Fastening_socket head cap screw_iso-68
+  inventory_consumption:
+    H4: 8
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: 14
+  predecessors:
+  - M8
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 15
+  name: SUPPLY_A
+  task_id: SUPPLY_A
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:SUPPLY_A
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for SUPPLY_A
+  reserved_resources:
+  - SUPPLY_A
+  start_state_requirements: {}
+  end_state:
+    materials_ready:
+    - SUPPLY_A
+    position_mm: 0
+  duration_source: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness
+    preparation; every actual index is timed inside its placement/fastening macro,
+    never counted twice'
+  duration_model:
+    duration_s: 0.5
+    status: MODEL_ESTIMATED
+    basis: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation;
+      every actual index is timed inside its placement/fastening macro, never counted
+      twice'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: SUPPLY_A macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: supply
+  priority: 0
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/validate_right_infeed_segment.py
+      exists: true
+      sha256: d2f9a9cfd161879ff231ea54ad21c30af57d481ec5390552e0f83416d919a78d
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: first_feed_15
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环
+    rl_adapter: src/assembly/first_feed.py:run_first_feed
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 15
+  gates: []
+  predecessors: []
+  after_actions: []
+  conveyor_id: Conveyor_A_Infeed
+- action_id: 16
+  name: SUPPLY_B
+  task_id: SUPPLY_B
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:SUPPLY_B
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for SUPPLY_B
+  reserved_resources:
+  - SUPPLY_B
+  start_state_requirements: {}
+  end_state:
+    materials_ready:
+    - SUPPLY_B
+    position_mm: 0
+  duration_source: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness
+    preparation; every actual index is timed inside its placement/fastening macro,
+    never counted twice'
+  duration_model:
+    duration_s: 0.5
+    status: MODEL_ESTIMATED
+    basis: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation;
+      every actual index is timed inside its placement/fastening macro, never counted
+      twice'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: SUPPLY_B macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: supply
+  priority: 1
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/legacy_scripts/validate_pilot_chain.py
+      exists: true
+      sha256: 864a8232ee53ee5580370022af9540f0a15d7135f2ee27c370d5ccaedd0bcb90
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: first_feed_16
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环
+    rl_adapter: src/assembly/first_feed.py:run_first_feed
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 16
+  gates: []
+  predecessors: []
+  after_actions: []
+  conveyor_id: Conveyor_B_Infeed
+- action_id: 17
+  name: SUPPLY_H3
+  task_id: SUPPLY_H3
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:SUPPLY_H3
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for SUPPLY_H3
+  reserved_resources:
+  - SUPPLY_H3
+  start_state_requirements: {}
+  end_state:
+    materials_ready:
+    - SUPPLY_H3
+    position_mm: 0
+  duration_source: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness
+    preparation; every actual index is timed inside its placement/fastening macro,
+    never counted twice'
+  duration_model:
+    duration_s: 0.5
+    status: MODEL_ESTIMATED
+    basis: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation;
+      every actual index is timed inside its placement/fastening macro, never counted
+      twice'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: SUPPLY_H3 macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: supply
+  priority: 4
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files:
+    - path: rl_preparation/scripts/validate_stock_index.py
+      exists: true
+      sha256: 62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    - path: rl_preparation/scripts/check_screw_queue.py
+      exists: true
+      sha256: 6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: first_feed_17
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环
+    rl_adapter: src/assembly/first_feed.py:run_first_feed
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 17
+  gates: []
+  predecessors: []
+  after_actions: []
+  conveyor_id: Screw_Infeed_H3_Index
+- action_id: 18
+  name: SUPPLY_H4
+  task_id: SUPPLY_H4
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:SUPPLY_H4
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for SUPPLY_H4
+  reserved_resources:
+  - SUPPLY_H4
+  start_state_requirements: {}
+  end_state:
+    materials_ready:
+    - SUPPLY_H4
+    position_mm: 0
+  duration_source: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness
+    preparation; every actual index is timed inside its placement/fastening macro,
+    never counted twice'
+  duration_model:
+    duration_s: 0.5
+    status: MODEL_ESTIMATED
+    basis: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation;
+      every actual index is timed inside its placement/fastening macro, never counted
+      twice'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: SUPPLY_H4 macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: supply
+  priority: 2
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files:
+    - path: rl_preparation/scripts/validate_stock_index.py
+      exists: true
+      sha256: 62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    - path: rl_preparation/scripts/check_screw_queue.py
+      exists: true
+      sha256: 6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: first_feed_18
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环
+    rl_adapter: src/assembly/first_feed.py:run_first_feed
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 18
+  gates: []
+  predecessors: []
+  after_actions: []
+  conveyor_id: Screw_Infeed_H4_Index
+- action_id: 19
+  name: SUPPLY_H5
+  task_id: SUPPLY_H5
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:SUPPLY_H5
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for SUPPLY_H5
+  reserved_resources:
+  - SUPPLY_H5
+  start_state_requirements: {}
+  end_state:
+    materials_ready:
+    - SUPPLY_H5
+    position_mm: 0
+  duration_source: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness
+    preparation; every actual index is timed inside its placement/fastening macro,
+    never counted twice'
+  duration_model:
+    duration_s: 0.5
+    status: MODEL_ESTIMATED
+    basis: 'SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation;
+      every actual index is timed inside its placement/fastening macro, never counted
+      twice'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: SUPPLY_H5 macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: supply
+  priority: 3
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files:
+    - path: rl_preparation/scripts/validate_stock_index.py
+      exists: true
+      sha256: 62a9439a4194d4b587011c1355c7728b50b6783a9f39321d54e70b8d2c498a10
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    - path: rl_preparation/scripts/check_screw_queue.py
+      exists: true
+      sha256: 6ea28e00b60a495e84b4a9729d8c454253d6682d40b556f2e3d14333f4272d1a
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: first_feed_19
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 首件呈送适配器已实现；后续逐件分度、机械臂取走确认、库存消费和完整供料计时未闭环
+    rl_adapter: src/assembly/first_feed.py:run_first_feed
+    diagnostic_callable: src.assembly.integration:validate_action
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 19
+  gates: []
+  predecessors: []
+  after_actions: []
+  conveyor_id: Screw_Infeed_H5_Index
+- action_id: 20
+  name: OUTPUT_LOAD
+  task_id: OUTPUT
+  robot_id: RA2
+  tool_id: null
+  program_or_callable: src.demo.playback:OUTPUT_LOAD
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for OUTPUT_LOAD
+  reserved_resources:
+  - RA2
+  - Central_Assembly_Zone
+  - Fixture
+  - Conveyor_Output
+  start_state_requirements: {}
+  end_state:
+    position: HOME
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 62.35114413604624
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: OUTPUT_LOAD macro from prior HOME/presented material to end
+      state; internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: output_load
+  priority: 30
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: Project/integrated_repair/scripts/validate_finished_with_screws_transfer.py
+      exists: true
+      sha256: 13d173e354df4aa5031870787ffafabb5b5e35f3e700e949c64a817dded0dcb9
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 已有预摆装成品转运宏；需要接收真实装配末态，不能用预摆 9 件/26 钉代替装配完成
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 20
+  predecessors:
+  - M8_FASTEN
+  after_actions: []
+- action_id: 21
+  name: OUTPUT_CONVEY
+  task_id: OUTPUT
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:OUTPUT_CONVEY
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for OUTPUT_CONVEY
+  reserved_resources:
+  - Conveyor_Output
+  start_state_requirements: {}
+  end_state:
+    position_mm: 830
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 15.5625
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: OUTPUT_CONVEY macro from prior HOME/presented material to end
+      state; internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: output_convey
+  priority: 31
+  screws: []
+  inventory_consumption: {}
+  gates: []
+  after_actions:
+  - 20
+  robodk_binding:
+    source_files:
+    - path: rl_preparation/scripts/check_loaded_outfeed.py
+      exists: true
+      sha256: a6629631d92dbb771d0c7d380d3eea1f86a223a9e3b1d3a77fe732448cdae620
+      role: SOURCE_REFERENCE_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 已有预摆成品出料验证；源脚本绑定旧端口，需迁移并从实际 OUTPUT_LOAD 末态交接
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: IMPLEMENTED_NOT_VERIFIED
+  legacy_action_id: 21
+  predecessors:
+  - M8_FASTEN
+  additional_runtime_preconditions:
+  - OUTPUT_LOAD evidence and robot clearance
+  conveyor_id: Conveyor_Output
+- action_id: 22
+  name: WAIT
+  task_id: WAIT
+  robot_id: null
+  tool_id: null
+  program_or_callable: src.demo.playback:WAIT
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for WAIT
+  reserved_resources: []
+  start_state_requirements: {}
+  end_state:
+    position: HOME
+  duration_source: 'Event advance only: no extra process duration added'
+  duration_model:
+    duration_s: 0.001
+    status: MODEL_ESTIMATED
+    basis: 'Event advance only: no extra process duration added'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: WAIT macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: MODEL_ONLY
+    physical_validation: NOT_VALIDATED
+  verification_status: MODEL_ONLY
+  kind: wait
+  priority: 32
+  screws: []
+  inventory_consumption: {}
+  robodk_binding:
+    source_files: []
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: 事件等待由现有事件调度器处理；不是运动程序，也没有独立常量时长
+    logical_only: true
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: MODEL_ONLY
+  legacy_action_id: 22
+  gates: []
+  after_actions: []
+- action_id: 23
+  name: M5_FASTEN
+  task_id: M5_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M5_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M5_FASTEN
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H3
+  start_state_requirements:
+    materials:
+    - SUPPLY_H3
+  end_state:
+    position: HOME
+    tool_mode: H3
+    conveyor_positions:
+      Screw_Infeed_H3_Index: 181.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H3_Index: 2.6028497203385883
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 212.37307080279936
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M5_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 33
+  screws:
+  - M5_FK10_Mount_iso_69
+  - M5_FK10_Mount_iso_70
+  - M5_FK10_Mount_iso_71
+  - M5_FK10_Mount_iso_72
+  inventory_consumption:
+    H3: 4
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: null
+  predecessors:
+  - M5
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  after_actions: []
+  internal_clamps: []
+- action_id: 24
+  name: M6_FASTEN
+  task_id: M6_FASTEN
+  robot_id: RA3
+  tool_id:
+  - H4
+  program_or_callable: src.demo.playback:M6_FASTEN
+  preconditions:
+  - Task predecessors completed
+  - Exclusive resource lease
+  - Inventory available
+  postconditions:
+  - Recorded model completion event for M6_FASTEN
+  - Existing H2.5 clamp operation M6_H2P5_1
+  - Existing H2.5 clamp operation M6_H2P5_2
+  reserved_resources:
+  - RA3
+  - Central_Assembly_Zone
+  - Fixture
+  - SUPPLY_H4
+  start_state_requirements:
+    materials:
+    - SUPPLY_H4
+  end_state:
+    position: HOME
+    tool_mode: H3
+    conveyor_positions:
+      Screw_Infeed_H4_Index: 115.0
+    internal_conveyor_active_s:
+      Screw_Infeed_H4_Index: 1.5709587739151094
+  duration_source: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit
+    tool events'
+  duration_model:
+    duration_s: 135.59719591557322
+    status: MODEL_ESTIMATED
+    basis: 'MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool
+      events'
+    uncertainty: Teaching model; no measured production calibration
+    measurement_scope: M6_FASTEN macro from prior HOME/presented material to end state;
+      internal rotation and feed overlap
+  path_evidence:
+    scenario: assembly_demo_v1
+    animation_status: DEMO_EXECUTED
+    physical_validation: NOT_VALIDATED
+    result_folder: historical-evidence
+    trajectory_hash: 41fd502a329bd244c7c7f36a6a5f00198b35548c45203560ddfbd2a6ca50a91f
+    internal_clamp_limitation: M6_H2P5_2 uses FIXTURE_TIP_ONLY_SIMULATION; RA3 access
+      NOT_VERIFIED_OBSTRUCTED; body/drive omitted
+  verification_status: DEMO_EXECUTABLE
+  kind: fastening
+  priority: 34
+  screws:
+  - R2_socket_head_cap_screw_iso-59
+  - R2_socket_head_cap_screw_iso-58
+  inventory_consumption:
+    H4: 2
+  gates: []
+  robodk_binding:
+    source_files:
+    - path: working_stations/ra3_rev3/ra3_motion_guard.py
+      role: FAIL_CLOSED_GUARD_ONLY
+    - path: working_stations/ra3_rev3/working_stations/replay/Project/integrated_repair/scripts/rl_screw_fastening.py
+      role: EXISTING_MACRO_NOT_EXECUTION_PERMISSION
+    production_callable: null
+    diagnostic_scope: null
+    complete_motion_macro: false
+    complete_duration_s: null
+    missing: Native MoveL, process prerequisites, measured insertion depth and full
+      single/batch/Reset proof
+    diagnostic_callable: null
+    scope_policy: Never substitute scoped validation for a complete production macro
+  version: ra3-rev3-candidate-1
+  complete_production_action: false
+  implementation_status: NOT_IMPLEMENTED
+  legacy_action_id: null
+  predecessors:
+  - M6
+  candidate_callable: rl_screw_fastening.ScrewFastener.fasten_batch
+  internal_steps:
+  - ensure process prerequisites
+  - feed-next with pickup acknowledgement
+  - select matched tool mode
+  - pick
+  - transfer
+  - insert
+  - release
+  - retract
+  - return-safe
+  - accept both existing H2.5 coupling clamp points; do not consume external inventory
+  after_actions: []
+  internal_clamps:
+  - M6_H2P5_1
+  - M6_H2P5_2
+reward:
+  T_ref: 1000.0
+  failure_penalty: 100.0
+  success_bonus: 10.0
+parameters:
+  reference_status: SIMULATION_ASSUMED
+  joint_reference_speed_deg_s: 100
+  transfer_reference_speed_mm_s: 300
+  approach_reference_speed_mm_s: 50
+  spindle_reference_rpm: 600
+  speed_override: 0.6
+  joint_acceleration_deg_s2: 180
+  linear_acceleration_mm_s2: 300
+  conveyor_speed_mm_s: 100
+  tool_selection_s: 0.6
+  acquisition_s: 0.25
+  release_s: 0.25
+  illustrative_turns: 2
+  illustrative_feed_mm: 1.6
+  position_tolerance_mm: 1.0
+  orientation_tolerance_deg: 1.0
+  playback_fps: 25
+  default_playback_multiplier: 5
+  concept_tool_exchange_s: 3.0
+  clamp_settle_s: 0.5
+  supply_readiness_s: 0.5
+  positioner_lift_speed_mm_s: 100
+  positioner_tilt_speed_deg_s: 60
+  fixture_tip_clearance_retract_mm: 20.0
+  fixture_tip_park_y_distance_mm: 80.0
+  physical_preload_N: null
+  physical_torque_Nm: null
+  real_production_time_s: null
+  source: User-authorized teaching reference speeds; existing motion trials used slow
+    diagnostic speeds, not manufacturer ratings
+parallelism: Independent first presentation may overlap. Central assembly exclusive.
+  Subsequent indexing included inside related macro.
+checkpoint_policy: New scene/hash only. Old six/23-action checkpoints rejected.
+physical_gates_policy: Simplified conceptual actions in demo only; old strict scene
+  unchanged

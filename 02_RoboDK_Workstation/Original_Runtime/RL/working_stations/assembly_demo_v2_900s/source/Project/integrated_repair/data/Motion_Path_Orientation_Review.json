@@ -1,0 +1,35 @@
+{
+  "Finished_Product_External_Transfer.json": {
+    "status": "EXTERNAL_TRANSPORT_PASS_CONDITIONAL_INTERNAL_CONTACTS_UNVERIFIED",
+    "carry": [
+      {
+        "type": "MoveJ",
+        "max_abs_joint_change_deg": 179.99999999999955,
+        "TCP_orientation_sample_max_deg": 180.0,
+        "FK_joint_step_deg": 2
+      }
+    ]
+  },
+  "Finished_Product_Upright_Transfer.json": {
+    "status": "EXTERNAL_UPRIGHT_TRANSPORT_PASS_CONDITIONAL_INTERNAL_CONTACTS_UNVERIFIED",
+    "carry": [
+      {
+        "type": "MoveL",
+        "orientation": "Same downward start/end TCP orientation; native linear interpolation",
+        "start_end_orientation_error_deg": 0.0,
+        "collision_result": 0
+      }
+    ]
+  },
+  "Finished_Product_With_Screws_Transfer.json": {
+    "status": "TRANSPORT_WITH_26_SCREWS_PASS_CONDITIONAL_INTERNAL_FIT_AND_PAYLOAD_UNVERIFIED",
+    "carry": [
+      {
+        "type": "MoveL",
+        "orientation": "Same downward start/end TCP orientation; native linear interpolation",
+        "start_end_orientation_error_deg": 0.0,
+        "collision_result": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+from repair_common import *
+baseline=read('Station_Inventory_Before.json');swapped=read('Base_Swap_Frame_Audit.json')['new_bases']
+robots={}
+for n in ['RA1_PiPER','RA2_FR5','RA3_PiPER']:
+ b=next(x for x in baseline['items'] if x['name']==n);robots[n]={'model':'FAIRINO FR5' if n=='RA2_FR5' else 'AgileX PiPER','base_world':swapped[n],'lower_limits_deg':b['limits_lower'],'upper_limits_deg':b['limits_upper'],'home_candidate_deg':b['home'],'home_status':'Requires post-repair collision and workspace validation','payload_nominal_kg':5 if n=='RA2_FR5' else 1.5,'part_ids':[1,3,5,7] if n=='RA2_FR5' else [2,4,6,8] if n=='RA1_PiPER' else [],'output':'RA2 only, gated by full product payload and validated path'}
+stages=[]
+parts=read('Infeed_Allocation.json')
+for index,p in enumerate(sorted(parts,key=lambda p:p['component'])):
+ key='BASE' if index==0 else 'M'+str(index)
+ external={0:0,1:2,2:2,3:2,4:4,5:None,6:None,7:8,8:8}[index]
+ stages.append({'id':key,'component':p['component'],'part':p['name'],'owner':p['owner'],'conveyor':p['conveyor'],'pick_axis_mm':p['pick_axis_mm'],'depends_on':[] if index==0 else [stages[-1]['id']],'expected_connection_screws':external,'geometry_path_status':'NOT_YET_VALIDATED','fastening_status':'NOT_YET_VALIDATED' if external!=0 else 'NOT_REQUIRED_FOR_BASE_LOADING','dependency_note':'M5/M6 split retains physical component6; iso58/59 and coupling clamps require receiving-interface audit' if index in [5,6] else ''})
+zones=[{'name':'RA1_Supply_Zone','center_mm':[1200,650,1075],'size_mm':[1200,500,950],'owner':'RA1','shared':False},{'name':'RA2_Supply_Zone','center_mm':[3000,650,1075],'size_mm':[1200,500,950],'owner':'RA2','shared':False},{'name':'Central_Assembly_Zone','center_mm':[2000,0,1060],'size_mm':[500,430,620],'owner':'exclusive scheduler','shared':True},{'name':'RA3_Fastening_Zone','center_mm':[2000,-80,1230],'size_mm':[560,590,960],'owner':'RA3 exclusive, conflicts with Central','shared':True},{'name':'Conveyor_Transfer_Zone','center_mm':[2600,-170,1050],'size_mm':[500,420,600],'owner':'RA2/output','shared':True},{'name':'RA1_Safe_Waiting_Zone','center_mm':[1500,300,1400],'size_mm':[900,650,1150],'owner':'RA1','shared':False},{'name':'RA2_Safe_Waiting_Zone','center_mm':[2500,250,1250],'size_mm':[1250,1250,1800],'owner':'RA2','shared':False},{'name':'RA3_Safe_Waiting_Zone','center_mm':[2000,-450,1660],'size_mm':[650,650,1880],'owner':'RA3','shared':False}]
+frames={'fixture_world':read('Base_Swap_Frame_Audit.json')['fixture_world'],'final_CAD_source':'data/Final_CAD_Poses.json','infeed':'data/Infeed_Allocation.json','unit':'mm and degrees','world_axes':'X right in delivered top view; Z up'}
+for fn,obj in [('robots.yaml',robots),('frames.yaml',frames),('safety_zones.yaml',{'zones':zones,'geometry_margin_mm':20,'method':'Per-link and full tool/carried object AABBs; conservative intersection. No TCP-only gate.'}),('assembly_sequence.yaml',{'stages':stages,'output_owner':'RA2_FR5','full_product_payload_verified':False,'fastening_inventory_verified':False,'product_finished':False}),('tool_modes.yaml',{'modes':[{'name':'MODE_H3','hex_mm':3,'pitch_mm':.7},{'name':'MODE_H4','hex_mm':4,'pitch_mm':.8},{'name':'MODE_H5','hex_mm':5,'pitch_mm':1.0}],'concept_only':True,'handedness':'right handed per user','axial_rule':'advance = pitch * revolutions','torque_verified':False})]:
+ (ROOT/'config'/fn).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf8')
+if not (ROOT/'data/Validated_Paths.json').exists():dump('Validated_Paths.json',{})
+print('CONFIGS_WRITTEN')

@@ -1,0 +1,6 @@
+validation_seeds: [101]
+test_seeds: [202]
+future_training_seeds: [7, 17, 27]
+deterministic: true
+note: "Deterministic fixture seeds are reproducibility identifiers, not independent generalization scenarios."
+selection_order: [success_rate, no_invalid_execution, mean_success_makespan]

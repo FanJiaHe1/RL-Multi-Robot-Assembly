@@ -1,0 +1,9 @@
+{
+  "robodk_exe": "",
+  "python_exe": "",
+  "api_host": "127.0.0.1",
+  "api_port": 20505,
+  "api_timeout_seconds": 180,
+  "solidworks_template": "",
+  "source_project_for_historical_audit": ""
+}

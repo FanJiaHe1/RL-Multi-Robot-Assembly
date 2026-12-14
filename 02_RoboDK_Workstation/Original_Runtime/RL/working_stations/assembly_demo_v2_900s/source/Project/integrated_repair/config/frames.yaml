@@ -1,0 +1,32 @@
+{
+  "fixture_world": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      2000.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      780.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "final_CAD_source": "data/Final_CAD_Poses.json",
+  "infeed": "data/Infeed_Allocation.json",
+  "unit": "mm and degrees",
+  "world_axes": "X right in delivered top view; Z up"
+}

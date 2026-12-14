@@ -1,0 +1,7 @@
+# Byte-preserve frozen motion and config inputs on Windows and Unix.
+* -text
+*.pt binary
+*.mp4 binary
+*.gif binary
+*.png binary
+*cache.json -diff

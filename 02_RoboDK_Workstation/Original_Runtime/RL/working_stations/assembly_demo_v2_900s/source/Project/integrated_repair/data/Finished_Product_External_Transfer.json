@@ -1,0 +1,304 @@
+{
+  "status": "EXTERNAL_TRANSPORT_PASS_CONDITIONAL_INTERNAL_CONTACTS_UNVERIFIED",
+  "scope": "EXTERNAL PATH ONLY. Nine native CAD groups treated as preassembled; internal CAD contacts preserved in report, fastening/force/total payload not certified",
+  "motions": [
+    {
+      "label": "Finished_Pick_Approach",
+      "kind": "MoveJ",
+      "q0": [
+        0.0,
+        -90.0,
+        -90.0,
+        0.0,
+        90.0,
+        0.0
+      ],
+      "q1": [
+        147.27617346949003,
+        -88.97051605178422,
+        -87.71774241211331,
+        -93.31174153610249,
+        90.00000000000001,
+        12.276173469490038
+      ],
+      "step_deg": 2,
+      "result": 0
+    },
+    {
+      "label": "Finished_Pick_Align",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          6.123233995736766e-17,
+          1.0,
+          1.2246467991473532e-16,
+          2000.0
+        ],
+        [
+          1.0,
+          -6.123233995736766e-17,
+          -7.498798913309288e-33,
+          -31.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          887.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Lift",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          6.123233995736766e-17,
+          1.0,
+          1.2246467991473532e-16,
+          2000.0
+        ],
+        [
+          1.0,
+          -6.123233995736766e-17,
+          -7.498798913309288e-33,
+          -31.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          1067.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Carry_To_Output",
+      "kind": "MoveJ",
+      "q0": [
+        147.27617346949003,
+        -88.97051605178467,
+        -87.7177424121128,
+        -93.31174153610331,
+        90.0,
+        12.276173469490105
+      ],
+      "q1": [
+        5.1690730745616245,
+        -84.4435711060388,
+        80.85161069752516,
+        -86.40803959148573,
+        -89.99999999999953,
+        50.169073074561695
+      ],
+      "step_deg": 2,
+      "result": 0
+    },
+    {
+      "label": "Finished_Place_On_Output",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          1.27675647831893e-15,
+          1.0,
+          7.270612020800694e-15,
+          2500.0000000000005
+        ],
+        [
+          1.0,
+          -1.2212453270876722e-15,
+          1.152790714667479e-14,
+          -201.00000000000006
+        ],
+        [
+          1.1596477060814708e-14,
+          7.306049323920246e-15,
+          -1.0,
+          886.9999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Release_Retract",
+      "kind": "MoveL",
+      "target_world": [
+        [
+          1.27675647831893e-15,
+          1.0,
+          7.270612020800694e-15,
+          2500.0000000000005
+        ],
+        [
+          1.0,
+          -1.2212453270876722e-15,
+          1.152790714667479e-14,
+          -201.00000000000006
+        ],
+        [
+          1.1596477060814708e-14,
+          7.306049323920246e-15,
+          -1.0,
+          1066.9999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "step_mm": 5,
+      "result": 0
+    },
+    {
+      "label": "Finished_Return_Home",
+      "kind": "MoveJ",
+      "q0": [
+        5.169073074561726,
+        -84.44357110603768,
+        80.85161069752378,
+        -86.40803959148352,
+        -89.99999999999982,
+        50.16907307456199
+      ],
+      "q1": [
+        0.0,
+        -90.0,
+        -90.0,
+        0.0,
+        90.0,
+        0.0
+      ],
+      "step_deg": 2,
+      "result": 0
+    }
+  ],
+  "internal_contacts": [
+    [
+      "Base Plat",
+      "Lead Screw",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Worm Gear",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M5_Worm_Shaft_FK10",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "Robotic Arm Mounting Plate",
+      0,
+      0
+    ],
+    [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ]
+  ],
+  "grasp_height_refinement": {
+    "tcp_z_mm": 887.0,
+    "basis": "Contact-onset diagnostic plus native mesh outer faces X1918.5/2081.5, Z887..893 mm; prior failures preserved",
+    "grasp_component": "Worm Gear outer plate edges"
+  },
+  "grip_q_mm": 67.02473632812502,
+  "grip_contacts": [
+    [
+      "RA2_Gripper_CAD_Slide_1",
+      "Worm Gear",
+      1,
+      0
+    ],
+    [
+      "RA2_Gripper_CAD_Slide_4",
+      "Worm Gear",
+      1,
+      0
+    ]
+  ],
+  "contact_bracket_mm": [
+    67.02973632812501,
+    67.033984375
+  ],
+  "gripper_closure_step_mm": 0.5,
+  "grasp_checkpoint_saved": true,
+  "placed_datum_error": 3.723243935382925e-12,
+  "output_parent": "Conveyor_Output_CarrierPlate_CONCEPT",
+  "final_component_relation_error": 0.0,
+  "reset_contacts": []
+}

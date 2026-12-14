@@ -1,0 +1,349 @@
+{
+  "scenario_id": "software_test",
+  "version": "software-scheduling-v1",
+  "evidence_level": "SOFTWARE_TEST",
+  "scope": "Synthetic two-order resource scheduling test; no correspondence to assembly production performance",
+  "tasks": [
+    {
+      "task_id": "A",
+      "predecessors": [],
+      "kind": "placement"
+    },
+    {
+      "task_id": "B",
+      "predecessors": [],
+      "kind": "placement"
+    },
+    {
+      "task_id": "C",
+      "predecessors": [
+        "B"
+      ],
+      "kind": "placement"
+    },
+    {
+      "task_id": "D",
+      "predecessors": [
+        "A"
+      ],
+      "kind": "fastening"
+    },
+    {
+      "task_id": "E",
+      "predecessors": [
+        "C",
+        "D"
+      ],
+      "kind": "output"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": 0,
+      "name": "A",
+      "task_id": "A",
+      "robot_id": "TEST_R1",
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "TEST_R1"
+      ],
+      "start_state_requirements": {
+        "position": "HOME"
+      },
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": 2.0,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "placement",
+      "priority": 2,
+      "screws": [],
+      "inventory_consumption": {}
+    },
+    {
+      "action_id": 1,
+      "name": "B",
+      "task_id": "B",
+      "robot_id": "TEST_R1",
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "TEST_R1"
+      ],
+      "start_state_requirements": {
+        "position": "HOME"
+      },
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": 5.0,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "placement",
+      "priority": 0,
+      "screws": [],
+      "inventory_consumption": {}
+    },
+    {
+      "action_id": 2,
+      "name": "C",
+      "task_id": "C",
+      "robot_id": "TEST_R2",
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "TEST_R2"
+      ],
+      "start_state_requirements": {
+        "position": "HOME"
+      },
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": 8.0,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "placement",
+      "priority": 1,
+      "screws": [],
+      "inventory_consumption": {}
+    },
+    {
+      "action_id": 3,
+      "name": "D",
+      "task_id": "D",
+      "robot_id": "TEST_R3",
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "TEST_R3"
+      ],
+      "start_state_requirements": {
+        "position": "HOME"
+      },
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": 3.0,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "fastening",
+      "priority": 3,
+      "screws": [
+        "TEST_S1",
+        "TEST_S2"
+      ],
+      "inventory_consumption": {
+        "TEST_H4": 2
+      }
+    },
+    {
+      "action_id": 4,
+      "name": "E",
+      "task_id": "E",
+      "robot_id": "TEST_R2",
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [
+        "TEST_R2"
+      ],
+      "start_state_requirements": {
+        "position": "HOME"
+      },
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": 1.0,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "output",
+      "priority": 4,
+      "screws": [],
+      "inventory_consumption": {}
+    },
+    {
+      "action_id": 5,
+      "name": "WAIT",
+      "task_id": "WAIT",
+      "robot_id": null,
+      "tool_id": null,
+      "program_or_callable": "EventSimulationBackend.dispatch",
+      "preconditions": [
+        "DAG predecessors have completion evidence",
+        "resources free"
+      ],
+      "postconditions": [
+        "event ended",
+        "resource leases released",
+        "unique completion evidence"
+      ],
+      "reserved_resources": [],
+      "start_state_requirements": {},
+      "end_state": {
+        "position": "HOME"
+      },
+      "duration_source": "tests/fixtures/software_test.yaml: hand-defined deterministic test problem",
+      "duration_model": {
+        "duration_s": null,
+        "status": "SOFTWARE_TEST",
+        "measurement_scope": "Complete synthetic macro from HOME to HOME",
+        "uncertainty": "not an engineering measurement",
+        "basis": "hand-calculable scheduling fixture"
+      },
+      "path_evidence": {},
+      "verification_status": "MODEL_ONLY",
+      "kind": "wait",
+      "priority": 5,
+      "screws": [],
+      "inventory_consumption": {}
+    }
+  ],
+  "blockers": [],
+  "resources": [
+    "TEST_R1",
+    "TEST_R2",
+    "TEST_R3"
+  ],
+  "robots": [
+    "TEST_R1",
+    "TEST_R2",
+    "TEST_R3"
+  ],
+  "initial_inventory": {
+    "TEST_H4": 2
+  },
+  "initial_tool_modes": {},
+  "initial_conveyors": {},
+  "initial_material_ready": {},
+  "max_steps": 64,
+  "required_tasks": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "required_action_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "required_placements": [
+    "A",
+    "B",
+    "C"
+  ],
+  "required_screws": [
+    "TEST_S1",
+    "TEST_S2"
+  ],
+  "conveyors": [],
+  "reward": {
+    "T_ref": 16.0,
+    "success_bonus": 2.0,
+    "failure_penalty": 10.0,
+    "gamma": 1.0
+  },
+  "time_boundary": "First synthetic macro at logical 0 to completion of E",
+  "hand_calculation": {
+    "fixed_A_first_s": 16.0,
+    "B_first_s": 14.0
+  },
+  "transition_time": "All synthetic macros explicitly include return to HOME; no omitted inter-task travel",
+  "position_classes": [
+    "HOME",
+    "WORK",
+    "OUTPUT"
+  ],
+  "tool_classes": [
+    "NONE",
+    "GRIPPER",
+    "H3",
+    "H4",
+    "H5"
+  ]
+}

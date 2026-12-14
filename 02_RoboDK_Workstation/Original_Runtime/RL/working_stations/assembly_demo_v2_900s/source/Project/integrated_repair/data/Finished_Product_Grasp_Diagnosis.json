@@ -1,0 +1,209 @@
+{
+  "status": "CANDIDATE_FOUND_NOT_TRANSFER_VALIDATED",
+  "scope": "Final CAD configuration set explicitly for static grasp diagnosis; not an executed assembly cycle or output path",
+  "payload": "Finished mass/COG unknown",
+  "candidates": [
+    {
+      "tcp_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2000.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          0.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          792.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "offset_mm": 0,
+      "yaw_deg": 0.0,
+      "reachable": true,
+      "q": [
+        132.40419495694556,
+        -99.68759177730789,
+        -118.86732668824095,
+        -51.44508153445114,
+        90.00000000000001,
+        87.40419495694557
+      ],
+      "open_tool_product_contacts": [
+        [
+          "Lead Screw Motor",
+          "RA2_Gripper_CAD_Slide_1"
+        ],
+        [
+          "Lead Screw Motor",
+          "RA2_Gripper_CAD_Slide_2"
+        ],
+        [
+          "Adapter Platform",
+          "RA2_Gripper_CAD_Slide_2"
+        ],
+        [
+          "Adapter Platform",
+          "RA2_Gripper_CAD_Slide_3"
+        ],
+        [
+          "Legacy6_M6_Worm_Motor_Mount_Coupling",
+          "RA2_Gripper_CAD_Slide_2"
+        ],
+        [
+          "Worm Gear",
+          "RA2_ActualCAD_Gripping_TCP_CANDIDATE"
+        ],
+        [
+          "Worm Gear",
+          "RA2_Gripper_CAD_Slide_2"
+        ],
+        [
+          "Worm Gear",
+          "RA2_Gripper_CAD_Slide_3"
+        ],
+        [
+          "Robotic Arm Mounting Plate",
+          "RA2_ActualCAD_Gripping_TCP_CANDIDATE"
+        ]
+      ]
+    },
+    {
+      "grasped_component": "Adapter Platform",
+      "tcp_world": [
+        [
+          6.123233995736766e-17,
+          1.0,
+          1.2246467991473532e-16,
+          2000.0
+        ],
+        [
+          1.0,
+          -6.123233995736766e-17,
+          -7.498798913309288e-33,
+          -31.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          849.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "yaw_deg": 90,
+      "reachable": true,
+      "scope": "Requires completed fastening between frame and rest of product",
+      "q": [
+        147.27617346949003,
+        -95.69202476752888,
+        -113.58276584584901,
+        -60.72520938662209,
+        90.00000000000001,
+        12.276173469490038
+      ],
+      "open_tool_product_contacts": [],
+      "result": "STATIC_OPEN_TOOL_CLEAR_ONLY; two-sided grip and transport not yet proved"
+    }
+  ],
+  "final_cad_relation_error": 0.0,
+  "full_scene_contacts_at_final_CAD_setup": [
+    [
+      "Base Plat",
+      "Lead Screw",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Base Plat",
+      "Fixture_Carrier_CONCEPT",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Adapter Platform",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Support Base",
+      0,
+      0
+    ],
+    [
+      "Lead Screw",
+      "Lead Screw Motor",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Worm Gear",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M5_Worm_Shaft_FK10",
+      0,
+      0
+    ],
+    [
+      "Adapter Platform",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ],
+    [
+      "Worm Gear",
+      "Robotic Arm Mounting Plate",
+      0,
+      0
+    ],
+    [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      0,
+      0
+    ]
+  ],
+  "restored_pose_error": 0.0,
+  "restored_scene_contacts": []
+}

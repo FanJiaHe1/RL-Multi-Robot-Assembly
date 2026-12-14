@@ -1,0 +1,17 @@
+{
+  "resources": [
+    "Central_Assembly_Zone",
+    "Conveyor_Output",
+    "Fixture",
+    "RA1",
+    "RA2",
+    "RA3",
+    "SUPPLY_A",
+    "SUPPLY_B",
+    "SUPPLY_H3",
+    "SUPPLY_H4",
+    "SUPPLY_H5",
+    "WorkcellMotion"
+  ],
+  "concurrency_evidence": "No shared-zone or feed overlap verified; WorkcellMotion serial until explicit new evidence"
+}

@@ -1,0 +1,26 @@
+﻿action_id,action,modeled_duration_s,duration_source,evidence_level,physical_duration_s
+0,BASE,90.39167687337891,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+1,M1,40.4362017796373,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+2,M2,60.71031770867762,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+3,M3,39.09392888499226,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+4,M4,50.769517696226615,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+5,M5,39.3951114091897,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+6,M6,38.81921939772056,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+7,M7,51.77633231317234,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+8,M8,39.81158839003815,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+9,M1_FASTEN,56.7975371634392,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+10,M2_FASTEN,57.0717338367041,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+11,M3_FASTEN,95.71544024693908,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+12,M4_FASTEN,113.26213603336983,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+13,M7_FASTEN,228.57898904068585,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+14,M8_FASTEN,228.30945544656092,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+15,SUPPLY_A,0.5,"SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation; every actual index is timed inside its placement/fastening macro, never counted twice",ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+16,SUPPLY_B,0.5,"SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation; every actual index is timed inside its placement/fastening macro, never counted twice",ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+17,SUPPLY_H3,0.5,"SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation; every actual index is timed inside its placement/fastening macro, never counted twice",ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+18,SUPPLY_H4,0.5,"SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation; every actual index is timed inside its placement/fastening macro, never counted twice",ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+19,SUPPLY_H5,0.5,"SIMULATION_ASSUMED: independent feeder enable/presence-readiness preparation; every actual index is timed inside its placement/fastening macro, never counted twice",ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+20,OUTPUT_LOAD,62.35114413604624,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+21,OUTPUT_CONVEY,15.5625,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+22,WAIT,0.001,Event advance only: no extra process duration added,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+23,M5_FASTEN,212.37307080279936,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA
+24,M6_FASTEN,135.59719591557322,MODEL_ESTIMATED: sum of time-parameterized cached path and explicit tool events,ASSEMBLY_DEMO / MODEL_ESTIMATED,NA

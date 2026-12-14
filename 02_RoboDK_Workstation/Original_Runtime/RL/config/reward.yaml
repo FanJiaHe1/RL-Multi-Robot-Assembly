@@ -1,0 +1,7 @@
+{
+  "T_ref": 300.0,
+  "scale_source": "explicit software scale only, full baseline unavailable",
+  "success_bonus": 2.0,
+  "failure_penalty": 100.0,
+  "gamma": 1.0
+}

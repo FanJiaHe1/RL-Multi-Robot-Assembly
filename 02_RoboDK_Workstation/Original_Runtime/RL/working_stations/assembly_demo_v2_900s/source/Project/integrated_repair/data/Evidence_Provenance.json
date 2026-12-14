@@ -1,0 +1,352 @@
+[
+  {
+    "file": "Adaptive_Tool_Modes.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "7c6282566638f450a069750f25335fbb5a840221e20e335ce12abec848e41b22"
+  },
+  {
+    "file": "API_Read_Probe.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "da6ee9ec325f7fd4d528c6b535c9673809c40bd4d8de03f7b49bfd3e05ebedc1"
+  },
+  {
+    "file": "API_Read_Probe_5_9_4.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "3dffb521954f7ffde0077aef47912bb09205009c05f75041969c8403387c931c"
+  },
+  {
+    "file": "Assembly_Sequence_Audit.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "4c929ca8a0e1689c672cc82282b8b9fe51f204ae6b679d65434e777620514ff9"
+  },
+  {
+    "file": "Base_Swap_Frame_Audit.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "112c3904d5a67a79bc383470f6447220e0c4bc0aca4dc58ebd3f627fd15aeaf3"
+  },
+  {
+    "file": "Cell_Reset_State.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "708a263769d27d45d56c1c82a2b86a750bf43699ef24bea4fc22fa2a0d7c6e22"
+  },
+  {
+    "file": "Collision_Freshness_Check.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "ba44557f346b6fb2f4c518ffc27adea82c3ea4ee64027a6431d5a032181274e6"
+  },
+  {
+    "file": "Collision_Map.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "9181dc118a84cee8faa1a13221e05b50fae8ea3d7da4fda7a7d671e97c716754"
+  },
+  {
+    "file": "Conveyor_Final_Layout_Delta_Proof.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "14bf0e43dae1c8dbc2dd8783d608f3b9cf8c4fd9bbbf14a55bc044348b01106d"
+  },
+  {
+    "file": "Conveyor_Foundation_Config.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "769f30275392c8ff1d087332fc369ce91c8f064684c3c9a82af466afd670ca1f"
+  },
+  {
+    "file": "Conveyor_Synchronous_Revalidation.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "e68b4550c094e1f3794e80c86a21c2a88c126ecc4ed68cdfe2df2640d5b173cd"
+  },
+  {
+    "file": "Conveyor_Trials.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "5e198e02136d20830ffa202dfe9f67ed60222852a2c4363fbc705b9dbc6ce086"
+  },
+  {
+    "file": "Corrected_Component_Manifest.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "db3fd2615ff438276539c16e7b520b351d0473369214f8d7f22b0488986a7563"
+  },
+  {
+    "file": "Current_Repair_Table_Manifest.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "48fc56cb38e6b2375564dadc565668fd3727b501c0b4c7eac93e862caf2822eb"
+  },
+  {
+    "file": "Delivery_Tables.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "65568ab31d4a0f0b61d589eb5a64357d661adbb2e27858f2718079e6860d7c72"
+  },
+  {
+    "file": "External_Screw_Inventory.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "ce8cc4ba9eedbb84bd729028b998ca02f9a7a83269edb0df87691399ab96e539"
+  },
+  {
+    "file": "Final_CAD_Poses.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "7e6f4f3b71d5728f55b3e3af54e70f22d858d471648e432e6a7bc8426fabbbed"
+  },
+  {
+    "file": "Final_Reset_Equipment_Bounds.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "66d284fc02575a2af026048180185528d1041cd26dde37060caa53f87c6629c7"
+  },
+  {
+    "file": "Final_Save_Reload_Verification.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "883928735fe95ca03e4fa41ca316fa7bfb59bc37b123f5bd19f85b2ca47091d4"
+  },
+  {
+    "file": "Final_Station_Inventory.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "43b00db5ce559c89d7594344107ab20a58e1332e14bf7f74738e06a8c337b6b8"
+  },
+  {
+    "file": "Flange_Pre_Repair.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "2c78dee9869347994ca1793a06add088716daba15435dc3421bdc55bcb080739"
+  },
+  {
+    "file": "Flange_Static_Mesh_Normalisation.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "121ac4c7b2be665ccc4145397242082436ee35b26c8e6bdeeb21ecd4c7e83128"
+  },
+  {
+    "file": "Flange_TCP_Repair.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "e87654407168972e601e28ecc99c13ab1eb6f34ea563cc6fa305df0235ef130e"
+  },
+  {
+    "file": "Gripper_Contact_Inspection.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "4ae682f30929355d5dca81252ed98f545a4aef6e21023ea30a655214b296eba1"
+  },
+  {
+    "file": "Infeed_Allocation.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "110f168b6e99c0f9b7b0c2ff9a56d919d9d2da66e1290dddea2ccc3f231cf4ac"
+  },
+  {
+    "file": "Initial_Cell_Collision_Result.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "07b7030fedef774fd27c299acbed5369f2a3c9ec10bc5e140cb298b7d0f38173"
+  },
+  {
+    "file": "Initial_Reachability_Probe.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "10497b2e6e4fee6f9522a817691253cab41dbc4089fe87674e23f50bf5a67c6f"
+  },
+  {
+    "file": "Integrated_Collision_Map.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "423df2788f019e0ac0986c03a469995fc1484f30d4395e14bfe8ae53f020133b"
+  },
+  {
+    "file": "Layout_Repair_Checkpoint.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "039b61e532926d4ce9fae2ffe953182ca4f555f21c7a6e39c4f4638f6665e5d9"
+  },
+  {
+    "file": "Native_Mount_Surface_Audit.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "41942902c9997b28e1c6fb4853bb2ce08bbb9e9260b8b75bd3c15c368f9419d8"
+  },
+  {
+    "file": "Offline_Unit_Test_Result.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "65acba2eeceb405fd4c1bdd248b98418a4645550d2891fdf09920f586243d380"
+  },
+  {
+    "file": "Pilot_Chain_Final_Layout.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "d1e39fb8e101eee952237284764f86faa686f72c32aa0b635f88a13184aaec5b"
+  },
+  {
+    "file": "Product_SW_Mass_Audit.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "3f01403603a6b2a4f448fc1b7a3a3811077a9af88b19ed6e5cc38af5b228584d"
+  },
+  {
+    "file": "RA1_Mount_Refinement.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "676daaf6b57c7d2444e03b3e7973312b5ab64b6878868c7417235edf1f97a48d"
+  },
+  {
+    "file": "RA1_Support_Trial.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "aaeffcb14fbf7a795ba75b7b49c3cc6869786f44793f73213fee291e0104ae76"
+  },
+  {
+    "file": "RA2_Adapter_Design.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "6f423443d1d81b92d0c3a4b78a13a45101dafb49b9575b1135dd867071bc7dd6"
+  },
+  {
+    "file": "RA2_Base_Trial.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "b317e09fb24411ea1406edacd8a671c184216786970c5a2d8eba90354bd96ddb"
+  },
+  {
+    "file": "RA2_Gripper_Mate_Audit.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "aec8c3e0edb3b7ceda502ab262161e754db707e443665365bb25fab7e4247028"
+  },
+  {
+    "file": "RA2_Gripper_Mate_Trial.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "f7fef2f0264284bb1126e664174ece66bb87ea9876dfdfd6ef1b6513b8b92cc0"
+  },
+  {
+    "file": "RA2_Gripper_Mesh_Manifest.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "61ccd1fb05065d5640478e2905e106601de5015f7791cad8e8e87f9ce1adef95"
+  },
+  {
+    "file": "RA2_Gripper_RoboDK_Motion.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "513c304be8ae0a26ff06f1e5069bde5d5fb18d359273ea79be4b0d67c40673da"
+  },
+  {
+    "file": "RA2_Gripper_SW_Inspection.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "8dc5d7e9f60e863912f338266c118dd8d54d18fcff77945170a18b673d6edca7"
+  },
+  {
+    "file": "RA2_Limit_Mate_Entities.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "1c54888d7aa4d7dec5ce80e64415f19e02e5a348850677f7a481a2e018e31093"
+  },
+  {
+    "file": "RA3_Bit_Dock_Probe.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "f790a449fb7c27c2e7d32216a2eb2bde5e12686b96b3746b03062a9b6472810b"
+  },
+  {
+    "file": "RA3_Layout_Revision_Result.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "b32f64898b5e1d148f2072ebf7ec31b8dbe953256c6a6e3ff32814c7b38e5cfa"
+  },
+  {
+    "file": "RA3_Proposed_Layout_Calculation.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "8023fba018eadc750d6268e13eb31d849b62fa800abd5d561c7e9fa50672f41b"
+  },
+  {
+    "file": "RA3_Screw_Reachability.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "2710e972d31f9bf8f4143ab02a984e0386181824b2b9c76ddc4c7c25119315fe"
+  },
+  {
+    "file": "Reachability_Candidates.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "f7fa8868b14a38e344cf224a4608ac004ed4223f6395d1c3665a8a7866bbd59d"
+  },
+  {
+    "file": "Reference_Baseline_Selection_Decision.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "e946ed69b54e25d9a60927388757d2d0e8be5089fd086d8c4d76da62425c302c"
+  },
+  {
+    "file": "Reference_Baseline_Settings.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "deafb71579478d6b75d24ef35c580f9e23f9cb183acee8725caa02442ae82790"
+  },
+  {
+    "file": "Refined_Cell_Collision_Result.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "6d3a3a6c3d494ff85773deb3c8fa1dd0e5576cc61825aba72ad1bc0bbe65ea6b"
+  },
+  {
+    "file": "Repair_Source_Integrity.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "05f1842c91e6f29133e40635fa47c9b5877638ea172a76accbc9ccab62555237"
+  },
+  {
+    "file": "Robot_Foundation_Config.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "bc794acd3b6996a6bd1706a8f7565b97d5961def0161996f6eb6c5729a183a68"
+  },
+  {
+    "file": "Robot_Position_Repair.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "c42c61a104a90494d3b5c202cb2061f525aedbbe9b099615124f122cc1c6f178"
+  },
+  {
+    "file": "Safe_Home_Probe.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "5a0a999d1ddd76439fabd7983db094c4c5a820728428ce2fbbf9d46eaca2fd37"
+  },
+  {
+    "file": "Screw_Positions_and_Tools.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "6b9d0f34011c43f16e014a3c97066839e6caba3fd153697913ef12ea62e7fe8e"
+  },
+  {
+    "file": "Screw_Source_Audit.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "e1cbbac13fca7de68bbec397cbac27d87ed609f54da96256ec4b0bf36f91bff1"
+  },
+  {
+    "file": "SolidWorks_Final_View_Record.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "a304f7e2632bf90fa1b18ad9bcc3e53bb6c10579405093bca1d977b7c710d967"
+  },
+  {
+    "file": "Source_Integrity_After.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "c8e625511a17b29244c6a6ac71007715bae44ed8470a5d153fbbfc6f63f0fa30"
+  },
+  {
+    "file": "Source_Integrity_Before.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "3c9f789e4a234c0722e6d12385436b012064ebee05a46bfd9bdba3d29a5f6cf9"
+  },
+  {
+    "file": "Static_Collision_After_Repair.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "908d24eea819731711512d79f39c4e0934f31b35c0d04e149d1deab54756cfa5"
+  },
+  {
+    "file": "Static_Interference_Inspection.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "3021d4a98190ab53398968a5af65ad113c00e19f92b0320d947cb73a6e34ada4"
+  },
+  {
+    "file": "Static_Tool_Contact_Repairs.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "0f3563c8d7deba486a623380617d386ecb431dc527e5d978354bb8c8685c41d0"
+  },
+  {
+    "file": "Station_Inventory_Before.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "b020fb695961291b0d6e5a1f3735a5eab6d3368fa84038ae19330a35599c38dd"
+  },
+  {
+    "file": "Task_Allocation.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "29aed3023858584297187a12172b803b7cb1d101d1b883232d8c21ed25ed0dbf"
+  },
+  {
+    "file": "Validated_Paths.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+    "file": "VSCode_Connection_Test.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "4f1c33f7e5030c79a1469981afe05b8dd4f79ac412bb3646a000cf9c642eec5b"
+  },
+  {
+    "file": "Worktable_Design.json",
+    "classification": "CURRENT_REPAIR_OR_CURRENT_EXPORT",
+    "sha256": "4073acde2b1b2eb7d544e92e587041b53e72dfcd2698b3f5e8a23aa16f807ffa"
+  },
+  {
+    "file": "Worm_Body_Inspection.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "7dc04b6e99c2a6a280ddc0712ea94f781c21b282e3d32eb816406267b3272756"
+  },
+  {
+    "file": "Worm_Split_Audit.json",
+    "classification": "INHERITED_REFERENCE_NOT_CURRENT_VALIDATION",
+    "sha256": "b267e75442ec72a189a365fa842b73388a5022ed414f33309607535f35b12518"
+  }
+]

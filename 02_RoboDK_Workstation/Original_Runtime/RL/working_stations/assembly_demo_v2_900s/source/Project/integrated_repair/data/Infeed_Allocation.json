@@ -1,0 +1,1064 @@
+[
+  {
+    "component": 1,
+    "name": "Base Plat",
+    "owner": "RA2_FR5",
+    "conveyor": "Conveyor_A_Infeed",
+    "frame": "Infeed_A_C1",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        720.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        -692.8692005580201
+      ],
+      [
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        -95.29547328299054
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        685.5803492164259
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        -1.2246467991473532e-16,
+        -1.0,
+        2664.419650783574
+      ],
+      [
+        1.232595164407831e-32,
+        -1.0,
+        1.2246467991473532e-16,
+        772.8692005580202
+      ],
+      [
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        804.7045267170096
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        2532.5,
+        702.5,
+        750.0
+      ],
+      "max": [
+        2727.5,
+        897.5,
+        807.0
+      ],
+      "size": [
+        195.0,
+        195.0,
+        57.0
+      ]
+    },
+    "initial_axis_x_mm": 720,
+    "pick_axis_mm": 130,
+    "pick_center_world": [
+      2500.0,
+      800.0000000000001,
+      750.0
+    ],
+    "transverse_width_mm": 195.0,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "RIGHT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 3,
+    "name": "Lead Screw",
+    "owner": "RA2_FR5",
+    "conveyor": "Conveyor_A_Infeed",
+    "frame": "Infeed_A_C3",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        510.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        -469.7442005580201
+      ],
+      [
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        -105.29547328299054
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        475.58034921642593
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        -1.2246467991473532e-16,
+        -1.0,
+        2874.419650783574
+      ],
+      [
+        1.232595164407831e-32,
+        -1.0,
+        1.2246467991473532e-16,
+        759.7442005580201
+      ],
+      [
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        794.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        2814.0,
+        715.625,
+        750.0
+      ],
+      "max": [
+        2866.0,
+        884.375,
+        797.0
+      ],
+      "size": [
+        52.0,
+        168.75,
+        47.0
+      ]
+    },
+    "initial_axis_x_mm": 510,
+    "pick_axis_mm": 340,
+    "pick_center_world": [
+      2500.0,
+      800.0000000000001,
+      750.0
+    ],
+    "transverse_width_mm": 168.75,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "RIGHT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 5,
+    "name": "Adapter Platform",
+    "owner": "RA2_FR5",
+    "conveyor": "Conveyor_A_Infeed",
+    "frame": "Infeed_A_C5",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        335.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        -276.8692005580201
+      ],
+      [
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        -152.29547328299054
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        300.58034921642593
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        -1.2246467991473532e-16,
+        -1.0,
+        3049.419650783574
+      ],
+      [
+        1.232595164407831e-32,
+        -1.0,
+        1.2246467991473532e-16,
+        741.8692005580201
+      ],
+      [
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        747.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        2921.0,
+        726.5,
+        750.0
+      ],
+      "max": [
+        3109.0,
+        873.5,
+        800.0
+      ],
+      "size": [
+        188.0,
+        147.0,
+        50.0
+      ]
+    },
+    "initial_axis_x_mm": 335,
+    "pick_axis_mm": 515,
+    "pick_center_world": [
+      2500.0,
+      800.0000000000001,
+      750.0
+    ],
+    "transverse_width_mm": 147.0,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "RIGHT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 7,
+    "name": "Worm Gear",
+    "owner": "RA2_FR5",
+    "conveyor": "Conveyor_A_Infeed",
+    "frame": "Infeed_A_C7",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        115.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        -60.36920055802011
+      ],
+      [
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        -176.29547328299054
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        80.58034921642593
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        -1.2246467991473532e-16,
+        -1.0,
+        3269.419650783574
+      ],
+      [
+        1.232595164407831e-32,
+        -1.0,
+        1.2246467991473532e-16,
+        745.3692005580201
+      ],
+      [
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        723.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        3153.5,
+        730.0,
+        750.0
+      ],
+      "max": [
+        3316.5,
+        870.0,
+        797.0
+      ],
+      "size": [
+        163.0,
+        140.0,
+        47.0
+      ]
+    },
+    "initial_axis_x_mm": 115,
+    "pick_axis_mm": 735,
+    "pick_center_world": [
+      2500.0,
+      800.0000000000001,
+      750.0
+    ],
+    "transverse_width_mm": 140.0,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "RIGHT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 2,
+    "name": "Support Base",
+    "owner": "RA1_PiPER",
+    "conveyor": "Conveyor_B_Infeed",
+    "frame": "Infeed_B_C2",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        750.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736765e-17,
+        -1.0,
+        -1.2246467991473532e-16,
+        -868.6307994419798
+      ],
+      [
+        -1.0,
+        -6.123233995736767e-17,
+        1.224646799147353e-16,
+        -105.29547328299066
+      ],
+      [
+        -1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        784.4196507835741
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        1564.419650783574
+      ],
+      [
+        -1.232595164407831e-32,
+        -1.0,
+        -1.2246467991473532e-16,
+        681.3692005580202
+      ],
+      [
+        -1.0,
+        -4.8271527307690214e-33,
+        6.123233995736764e-17,
+        794.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        1509.0,
+        794.0,
+        750.0
+      ],
+      "max": [
+        1551.0,
+        806.0,
+        785.0
+      ],
+      "size": [
+        42.0,
+        12.0,
+        35.0
+      ]
+    },
+    "initial_axis_x_mm": 750,
+    "pick_axis_mm": 100,
+    "pick_center_world": [
+      1630.0,
+      800.0,
+      750.0
+    ],
+    "transverse_width_mm": 12.0,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "LEFT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 4,
+    "name": "Lead Screw Motor",
+    "owner": "RA1_PiPER",
+    "conveyor": "Conveyor_B_Infeed",
+    "frame": "Infeed_B_C4",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        600.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736765e-17,
+        -1.0,
+        -1.2246467991473532e-16,
+        -527.1557994419799
+      ],
+      [
+        -1.0,
+        -6.123233995736767e-17,
+        1.224646799147353e-16,
+        -105.29547328299066
+      ],
+      [
+        -1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        634.4196507835741
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        1414.419650783574
+      ],
+      [
+        -1.232595164407831e-32,
+        -1.0,
+        -1.2246467991473532e-16,
+        872.8442005580201
+      ],
+      [
+        -1.0,
+        -4.8271527307690214e-33,
+        6.123233995736764e-17,
+        794.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        1345.0,
+        763.475,
+        750.0
+      ],
+      "max": [
+        1415.0,
+        836.525,
+        794.0
+      ],
+      "size": [
+        70.0,
+        73.05,
+        44.0
+      ]
+    },
+    "initial_axis_x_mm": 600,
+    "pick_axis_mm": 250,
+    "pick_center_world": [
+      1630.0,
+      800.0,
+      750.0
+    ],
+    "transverse_width_mm": 73.05,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "LEFT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 6,
+    "name": "Legacy6_M5_Worm_Shaft_FK10",
+    "owner": "RA1_PiPER",
+    "conveyor": "Conveyor_B_Infeed",
+    "frame": "Infeed_B_C6_M5",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        450.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736765e-17,
+        -1.0,
+        -1.2246467991473532e-16,
+        -491.8807994419798
+      ],
+      [
+        -1.0,
+        -6.123233995736767e-17,
+        1.224646799147353e-16,
+        -160.29547328299066
+      ],
+      [
+        -1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        542.4196507835741
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        1322.419650783574
+      ],
+      [
+        -1.232595164407831e-32,
+        -1.0,
+        -1.2246467991473532e-16,
+        758.1192005580202
+      ],
+      [
+        -1.0,
+        -4.8271527307690214e-33,
+        6.123233995736764e-17,
+        739.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        1209.0,
+        709.75,
+        750.0
+      ],
+      "max": [
+        1251.0,
+        890.25,
+        792.0
+      ],
+      "size": [
+        42.0,
+        180.5,
+        42.0
+      ]
+    },
+    "initial_axis_x_mm": 450,
+    "pick_axis_mm": 400,
+    "pick_center_world": [
+      1630.0,
+      800.0,
+      750.0
+    ],
+    "transverse_width_mm": 180.5,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "LEFT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 6,
+    "name": "Legacy6_M6_Worm_Motor_Mount_Coupling",
+    "owner": "RA1_PiPER",
+    "conveyor": "Conveyor_B_Infeed",
+    "frame": "Infeed_B_C6_M6",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        300.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736765e-17,
+        -1.0,
+        -1.2246467991473532e-16,
+        -237.33079944197976
+      ],
+      [
+        -1.0,
+        -6.123233995736767e-17,
+        1.224646799147353e-16,
+        -160.29547328299066
+      ],
+      [
+        -1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        387.91965078357316
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        1167.9196507835732
+      ],
+      [
+        -1.232595164407831e-32,
+        -1.0,
+        -1.2246467991473532e-16,
+        862.6692005580203
+      ],
+      [
+        -1.0,
+        -4.8271527307690214e-33,
+        6.123233995736764e-17,
+        739.7045267170095
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        1045.5,
+        752.7,
+        750.0
+      ],
+      "max": [
+        1114.5,
+        847.3,
+        792.0
+      ],
+      "size": [
+        69.0,
+        94.6,
+        42.0
+      ]
+    },
+    "initial_axis_x_mm": 300,
+    "pick_axis_mm": 550,
+    "pick_center_world": [
+      1630.0,
+      800.0,
+      750.0
+    ],
+    "transverse_width_mm": 94.6,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "LEFT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  },
+  {
+    "component": 8,
+    "name": "Robotic Arm Mounting Plate",
+    "owner": "RA1_PiPER",
+    "conveyor": "Conveyor_B_Infeed",
+    "frame": "Infeed_B_C8",
+    "frame_pose": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        150.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "part_pose": [
+      [
+        6.123233995736765e-17,
+        -1.0,
+        -1.2246467991473532e-16,
+        -204.63079944197983
+      ],
+      [
+        -1.0,
+        -6.123233995736767e-17,
+        1.224646799147353e-16,
+        -223.29547328299066
+      ],
+      [
+        -1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        -1.0,
+        184.41965078357316
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "initial_world_pose": [
+      [
+        -6.123233995736766e-17,
+        1.2246467991473532e-16,
+        -1.0,
+        964.4196507835732
+      ],
+      [
+        -1.232595164407831e-32,
+        -1.0,
+        -1.2246467991473532e-16,
+        745.3692005580201
+      ],
+      [
+        -1.0,
+        -4.8271527307690214e-33,
+        6.123233995736764e-17,
+        676.7045267170093
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bbox": {
+      "min": [
+        890.001,
+        760.05,
+        750.0
+      ],
+      "max": [
+        969.999,
+        839.95,
+        758.0
+      ],
+      "size": [
+        79.997,
+        79.899,
+        8.0
+      ]
+    },
+    "initial_axis_x_mm": 150,
+    "pick_axis_mm": 700,
+    "pick_center_world": [
+      1630.0,
+      800.0,
+      750.0
+    ],
+    "transverse_width_mm": 79.899,
+    "belt_width_mm": 300,
+    "support_bottom_z_mm": 750.0,
+    "support_top_z_mm": 750,
+    "mode": "Direct belt transport; per-part carrier frame without a physical pallet",
+    "supply_validated": true,
+    "side": "LEFT",
+    "latest_user_instruction": "2026-11-13 FR5 right including its component1/3/5/7 conveyor; RA1 left",
+    "supply_validation": "Isolated staged conveyor travel; preceding parts removed from the belt as per sequence."
+  }
+]

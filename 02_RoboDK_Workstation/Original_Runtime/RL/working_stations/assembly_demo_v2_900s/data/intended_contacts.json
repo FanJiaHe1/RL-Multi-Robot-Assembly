@@ -1,0 +1,3866 @@
+[
+  {
+    "objects": [
+      "Base Plat",
+      "RA2_Gripper_CAD_Slide_1"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "BASE",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "RA2_Gripper_CAD_Slide_2"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "BASE",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "RA2_Gripper_CAD_Slide_3"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "BASE",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "RA2_Gripper_CAD_Slide_4"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "BASE",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "Conveyor_A_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "BASE",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "Fixture_Carrier_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "BASE",
+    "phase": "final_seating/installed",
+    "reason": "Base support on fixture",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      2
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      3
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      4
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      5
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M1",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "Conveyor_B_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Support Base",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-4",
+      "Support Base"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M1_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_Fastening_socket head cap screw_iso-5",
+      "Support Base"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M1_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "RA2_Gripper_CAD_Slide_1"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "RA2_Gripper_CAD_Slide_2"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "RA2_Gripper_CAD_Slide_3"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "RA2_Gripper_CAD_Slide_4"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "Conveyor_A_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw",
+      "Support Base"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "Screw_Infeed_H5_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-27",
+      "Lead Screw"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M2_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "Screw_Infeed_H5_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R3_Fastening_socket head cap screw_iso-26",
+      "Lead Screw"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M2_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      2
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      3
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      4
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      5
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M3",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "Conveyor_B_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Lead Screw Motor",
+      "Lead Screw"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-18",
+      "Lead Screw Motor"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M3_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R4_Fastening_socket head cap screw_iso-21",
+      "Lead Screw Motor"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_H2P5_Bit_AF2p5",
+      "Lead Screw Motor"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M3_FASTEN",
+    "phase": "H2.5_socket/clamp",
+    "reason": "Current 2.5mm hexagonal concept bit engaged with existing NEZI socket; body and all non-target geometry remain checked",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "RA2_Gripper_CAD_Slide_1"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "RA2_Gripper_CAD_Slide_2"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "RA2_Gripper_CAD_Slide_3"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "RA2_Gripper_CAD_Slide_4"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "Conveyor_A_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Adapter Platform",
+      "Lead Screw"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-34",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-35",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-36",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M4_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "Base Plat"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R5_Fastening_socket head cap screw_iso-37",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M4_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      2
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      3
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      4
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      5
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M5",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "Conveyor_B_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M5_Worm_Shaft_FK10",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_69",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_70",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_71",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M5_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "Screw_Infeed_H3_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "M5_FK10_Mount_iso_72",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M5_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      2
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      3
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      4
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      5
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M6",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "Conveyor_B_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_Trunnion_Lift_Column",
+      "Fixture_Carrier_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "support/installed",
+    "reason": "Concept trunnion column supports plate edge; no product contact permitted",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_Trunnion_Lift_Column",
+      "Central_Worktable_OFFICIAL_LIBRARY_400x360x750"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "support/installed",
+    "reason": "Concept lift column seated on fixed table",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "Demo_H4_Extension_AF4"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement with 30mm concept H4 extension",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-59",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "Demo_H4_Extension_AF4"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement with 30mm concept H4 extension",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R2_socket_head_cap_screw_iso-58",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_H2P5_Angled_Body",
+      "Demo_H2P5_Bit_AF2p5"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "concept_tool_active",
+    "reason": "Concept head-to-bit mounting interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_H2P5_Angled_Body",
+      "RA3_PiPER"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M6_FASTEN",
+    "phase": "concept_tool_active",
+    "reason": "Concept holder seated on flange",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_H2P5_Bit_AF2p5",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "H2.5_socket/clamp",
+    "reason": "Current 2.5mm hexagonal concept bit engaged with existing NEZI socket; body and all non-target geometry remain checked",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Demo_Fixture_H2P5_Working_Tip",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M6_FASTEN",
+    "phase": "socket/clamp",
+    "reason": "Current NEZI socket only; subsequent full withdrawal and parking outside product lifting footprint",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_1"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_2"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_3"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_4"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "Conveyor_A_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "Legacy6_M5_Worm_Shaft_FK10"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "Legacy6_M6_Worm_Motor_Mount_Coupling"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7",
+    "phase": "final_seating/installed",
+    "reason": "Rev2 final CAD mating faces coincide at world Y=42.5mm in the nominal fixture pose; declared seating contact, not a blanket collision-depth tolerance",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-40",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-42",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-45",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-46",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-41",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-43",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-44",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M7_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "Adapter Platform"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R7_Fastening_socket head cap screw_iso-47",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M7_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      2
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      3
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      4
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      5
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "RA1_RobotiQ_2F85_Mechanism"
+    ],
+    "links": [
+      0,
+      6
+    ],
+    "task": "M8",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "Conveyor_B_Infeed"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8",
+    "phase": "lift",
+    "reason": "Departing belt support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Robotic Arm Mounting Plate",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8",
+    "phase": "final_seating/installed",
+    "reason": "Final CAD rigid mating interface",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-67",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-64",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-63",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-61",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-66",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-62",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-65",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "H3_Central_Shaft_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "H4_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "H5_Telescopic_Sleeve_CONCEPT"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "M8_FASTEN",
+    "phase": "socket/acquire/carry",
+    "reason": "Current screw drive engagement; fine thread details simplified",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "Screw_Infeed_H4_Index"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "lift",
+    "reason": "Departing screw rail support",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "Worm Gear"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "R8_Fastening_socket head cap screw_iso-68",
+      "Robotic Arm Mounting Plate"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "M8_FASTEN",
+    "phase": "insertion/installed",
+    "reason": "Assigned final CAD screw-to-assembly contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_1"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "OUTPUT_LOAD",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_2"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "OUTPUT_LOAD",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_3"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "OUTPUT_LOAD",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Worm Gear",
+      "RA2_Gripper_CAD_Slide_4"
+    ],
+    "links": [
+      0,
+      1
+    ],
+    "task": "OUTPUT_LOAD",
+    "phase": "grip/carry",
+    "reason": "Current workpiece and gripper contact",
+    "physical_validation": "NOT_VALIDATED"
+  },
+  {
+    "objects": [
+      "Base Plat",
+      "Conveyor_Output_CarrierPlate_CONCEPT"
+    ],
+    "links": [
+      0,
+      0
+    ],
+    "task": "OUTPUT_LOAD",
+    "phase": "output_seating/installed",
+    "reason": "Finished product supported on output carrier",
+    "physical_validation": "NOT_VALIDATED"
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "zones": [
+    {
+      "name": "RA1_Supply_Zone",
+      "center_mm": [
+        1280.0,
+        800.0,
+        1075
+      ],
+      "size_mm": [
+        1200,
+        500,
+        950
+      ],
+      "owner": "RA1",
+      "shared": false
+    },
+    {
+      "name": "RA2_Supply_Zone",
+      "center_mm": [
+        2850.0,
+        800.0,
+        1075
+      ],
+      "size_mm": [
+        1200,
+        500,
+        950
+      ],
+      "owner": "RA2",
+      "shared": false
+    },
+    {
+      "name": "Central_Assembly_Zone",
+      "center_mm": [
+        2000,
+        0,
+        1060
+      ],
+      "size_mm": [
+        500,
+        430,
+        620
+      ],
+      "owner": "exclusive scheduler",
+      "shared": true
+    },
+    {
+      "name": "RA3_Fastening_Zone",
+      "center_mm": [
+        2000,
+        -80,
+        1230
+      ],
+      "size_mm": [
+        560,
+        590,
+        960
+      ],
+      "owner": "RA3 exclusive, conflicts with Central",
+      "shared": true
+    },
+    {
+      "name": "Conveyor_Transfer_Zone",
+      "center_mm": [
+        2600,
+        -170,
+        1050
+      ],
+      "size_mm": [
+        500,
+        420,
+        600
+      ],
+      "owner": "RA2/output",
+      "shared": true
+    },
+    {
+      "name": "RA1_Safe_Waiting_Zone",
+      "center_mm": [
+        1500,
+        300,
+        1400
+      ],
+      "size_mm": [
+        900,
+        650,
+        1150
+      ],
+      "owner": "RA1",
+      "shared": false
+    },
+    {
+      "name": "RA2_Safe_Waiting_Zone",
+      "center_mm": [
+        2500,
+        250,
+        1250
+      ],
+      "size_mm": [
+        1250,
+        1250,
+        1800
+      ],
+      "owner": "RA2",
+      "shared": false
+    },
+    {
+      "name": "RA3_Safe_Waiting_Zone",
+      "center_mm": [
+        2000,
+        -450,
+        1660
+      ],
+      "size_mm": [
+        650,
+        650,
+        1860
+      ],
+      "owner": "RA3",
+      "shared": false
+    }
+  ],
+  "geometry_margin_mm": 20,
+  "method": "Per-link and full tool/carried object AABBs; conservative intersection. No TCP-only gate."
+}

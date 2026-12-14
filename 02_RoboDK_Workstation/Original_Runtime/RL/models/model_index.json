@@ -1,0 +1,20 @@
+{
+  "runs": [
+    {
+      "run_id": "maskable_ppo_20261116T011836_412e3e",
+      "scenario": "assembly_demo_v2_900s",
+      "algorithm": "ppo",
+      "seed": 7,
+      "global_steps": 3559168,
+      "training_wall_s": 5857.629348400027,
+      "latest": "RL/models/ppo_v2.pt",
+      "latest_sha256": "1a9fc264288bb271a41f9ce76a7d147f8fec2a48c91960c790fcbe2ad9792b9a"
+    }
+  ],
+  "selected": {
+    "ppo": {
+      "run_id": "maskable_ppo_20261116T011836_412e3e",
+      "kind": "latest"
+    }
+  }
+}

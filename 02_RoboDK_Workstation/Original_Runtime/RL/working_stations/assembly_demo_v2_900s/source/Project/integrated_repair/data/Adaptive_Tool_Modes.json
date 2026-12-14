@@ -1,0 +1,41 @@
+[
+  {
+    "mode": "MODE_H3",
+    "hex_mm": 3,
+    "screw": "M4",
+    "pitch_mm": 0.7,
+    "h4_extension_mm": 0,
+    "h5_extension_mm": 0,
+    "tcp_z_mm": 333.78177643,
+    "status": "Concept kinematic selection; not torque-certified",
+    "axial_lock": "Simulated position latch",
+    "torque_validation": false,
+    "thin_sleeve_wall_nominal_mm": 0.45
+  },
+  {
+    "mode": "MODE_H4",
+    "hex_mm": 4,
+    "screw": "M5",
+    "pitch_mm": 0.8,
+    "h4_extension_mm": 10,
+    "h5_extension_mm": 0,
+    "tcp_z_mm": 333.78177643,
+    "status": "Concept kinematic selection; not torque-certified",
+    "axial_lock": "Simulated position latch",
+    "torque_validation": false,
+    "thin_sleeve_wall_nominal_mm": 0.45
+  },
+  {
+    "mode": "MODE_H5",
+    "hex_mm": 5,
+    "screw": "M6",
+    "pitch_mm": 1.0,
+    "h4_extension_mm": 10,
+    "h5_extension_mm": 20,
+    "tcp_z_mm": 333.78177643,
+    "status": "Concept kinematic selection; not torque-certified",
+    "axial_lock": "Simulated position latch",
+    "torque_validation": false,
+    "thin_sleeve_wall_nominal_mm": 0.45
+  }
+]

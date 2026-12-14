@@ -1,0 +1,6 @@
+project_root: .
+source_root: source
+robodk_host: 127.0.0.1
+robodk_port: 20642
+offline_only: true
+robodk_executable: ''

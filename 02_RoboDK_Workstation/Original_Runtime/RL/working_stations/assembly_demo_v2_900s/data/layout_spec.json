@@ -1,0 +1,6 @@
+{
+  "RA1_base_and_pedestal_dx_mm": 60,
+  "geometry_source": "Rev2 immutable 32-screw scene",
+  "TCP_and_limits": "UNCHANGED",
+  "display_markers": "NONPHYSICAL_COLLISION_EXCLUDED"
+}

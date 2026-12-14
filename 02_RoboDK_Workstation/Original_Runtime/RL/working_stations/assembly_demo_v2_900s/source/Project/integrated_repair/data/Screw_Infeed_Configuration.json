@@ -1,0 +1,110 @@
+{
+  "scope": "Concept geometry and kinematic indexing; tool pickup pending.",
+  "tracks": [
+    {
+      "axis": "Screw_Infeed_H3_Index",
+      "bit_mm": 3,
+      "slot_width_mm": 5.0,
+      "rail_length_mm": 490,
+      "first_index_mm": 27,
+      "pitch_mm": 22,
+      "max_travel_mm": 181,
+      "first_pick_xyz": [
+        1600.0,
+        -548.0,
+        800.0
+      ],
+      "screws": [
+        "R5_Fastening_socket head cap screw_iso-34",
+        "R5_Fastening_socket head cap screw_iso-35",
+        "R5_Fastening_socket head cap screw_iso-36",
+        "R5_Fastening_socket head cap screw_iso-37",
+        "M5_FK10_Mount_iso_69",
+        "M5_FK10_Mount_iso_70",
+        "M5_FK10_Mount_iso_71",
+        "M5_FK10_Mount_iso_72"
+      ]
+    },
+    {
+      "axis": "Screw_Infeed_H4_Index",
+      "bit_mm": 4,
+      "slot_width_mm": 6.0,
+      "rail_length_mm": 490,
+      "first_index_mm": 27,
+      "pitch_mm": 22,
+      "max_travel_mm": 489,
+      "first_pick_xyz": [
+        1700.0,
+        -548.0,
+        800.0
+      ],
+      "screws": [
+        "R2_Fastening_socket head cap screw_iso-4",
+        "R2_Fastening_socket head cap screw_iso-5",
+        "R4_Fastening_socket head cap screw_iso-18",
+        "R4_Fastening_socket head cap screw_iso-21",
+        "R2_socket_head_cap_screw_iso-58",
+        "R2_socket_head_cap_screw_iso-59",
+        "R7_Fastening_socket head cap screw_iso-40",
+        "R7_Fastening_socket head cap screw_iso-42",
+        "R7_Fastening_socket head cap screw_iso-45",
+        "R7_Fastening_socket head cap screw_iso-46",
+        "R7_Fastening_socket head cap screw_iso-41",
+        "R7_Fastening_socket head cap screw_iso-43",
+        "R7_Fastening_socket head cap screw_iso-44",
+        "R7_Fastening_socket head cap screw_iso-47",
+        "R8_Fastening_socket head cap screw_iso-67",
+        "R8_Fastening_socket head cap screw_iso-64",
+        "R8_Fastening_socket head cap screw_iso-63",
+        "R8_Fastening_socket head cap screw_iso-61",
+        "R8_Fastening_socket head cap screw_iso-66",
+        "R8_Fastening_socket head cap screw_iso-62",
+        "R8_Fastening_socket head cap screw_iso-65",
+        "R8_Fastening_socket head cap screw_iso-68"
+      ]
+    },
+    {
+      "axis": "Screw_Infeed_H5_Index",
+      "bit_mm": 5,
+      "slot_width_mm": 7.0,
+      "rail_length_mm": 490,
+      "first_index_mm": 27,
+      "pitch_mm": 22,
+      "max_travel_mm": 49,
+      "first_pick_xyz": [
+        1800.0,
+        -548.0,
+        800.0
+      ],
+      "screws": [
+        "R3_Fastening_socket head cap screw_iso-27",
+        "R3_Fastening_socket head cap screw_iso-26"
+      ]
+    }
+  ],
+  "outfeed_bounds": {
+    "min": [
+      2320.0,
+      -373.0,
+      0.0
+    ],
+    "max": [
+      3520.0,
+      31.0,
+      750.0
+    ],
+    "size": [
+      1200.0,
+      404.0,
+      750.0
+    ]
+  },
+  "outfeed_travel_mm": 830,
+  "removed": [
+    "RA1_Input_Buffer_CONCEPT",
+    "RA2_Input_Buffer_CONCEPT",
+    "Conveyor_A_Infeed_Spare_CarrierPlate_ON_FLOOR",
+    "Conveyor_B_Infeed_Spare_CarrierPlate_ON_FLOOR"
+  ],
+  "collision_map_pairs": 5778
+}

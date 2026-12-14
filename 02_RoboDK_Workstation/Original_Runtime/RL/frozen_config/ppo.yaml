@@ -1,0 +1,20 @@
+algorithm: maskable_ppo
+hidden_sizes:
+- 128
+- 128
+learning_rate: 0.0003
+gamma: 1.0
+gae_lambda: 0.95
+n_steps: 256
+batch_size: 64
+n_epochs: 5
+ent_coef: 0.01
+clip_range: 0.2
+vf_coef: 0.5
+max_grad_norm: 0.5
+checkpoint_seconds: 60
+evaluation_steps: 16384
+dashboard_seconds: 5
+event_sample_every: 1000
+device: cpu
+torch_threads: 1

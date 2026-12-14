@@ -1,0 +1,23 @@
+{
+  "modes": [
+    {
+      "name": "MODE_H3",
+      "hex_mm": 3,
+      "pitch_mm": 0.7
+    },
+    {
+      "name": "MODE_H4",
+      "hex_mm": 4,
+      "pitch_mm": 0.8
+    },
+    {
+      "name": "MODE_H5",
+      "hex_mm": 5,
+      "pitch_mm": 1.0
+    }
+  ],
+  "concept_only": true,
+  "handedness": "right handed per user",
+  "axial_rule": "advance = pitch * revolutions",
+  "torque_verified": false
+}

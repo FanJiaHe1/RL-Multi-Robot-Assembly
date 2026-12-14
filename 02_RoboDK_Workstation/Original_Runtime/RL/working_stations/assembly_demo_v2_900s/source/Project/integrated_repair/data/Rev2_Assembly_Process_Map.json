@@ -1,0 +1,293 @@
+{
+  "purpose": "Migration specification; preserve receiving 23 action IDs and add versioned substeps for any newly approved fastening actions. Not a drop-in dispatcher.",
+  "robots": {
+    "RA1": "PiPER left; entities 2 4 6 8",
+    "RA2": "FR5 right; entities 1 3 5 7; BASE and finished transfer",
+    "RA3": "PiPER; current H3 H4 H5 retained. H2.5 requires a separately validated tool/cartridge exchange."
+  },
+  "operations": [
+    {
+      "process": "BASE",
+      "legacy_entity": 1,
+      "station_item_name": "Base Plat",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "purpose_cn": "底座与预装导轨上台",
+      "required_screw_ids": [],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "SUPPLY_A_BASE_PRESENTED",
+        "FIXTURE_AVAILABLE"
+      ]
+    },
+    {
+      "process": "M1",
+      "legacy_entity": 2,
+      "station_item_name": "Support Base",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "purpose_cn": "支撑座安装",
+      "required_screw_ids": [
+        4,
+        5
+      ],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "BASE_SUPPORTED_AND_RESTRAINED"
+      ]
+    },
+    {
+      "process": "M2",
+      "legacy_entity": 3,
+      "station_item_name": "Lead Screw",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "purpose_cn": "丝杠预装件穿入支撑座",
+      "required_screw_ids": [
+        26,
+        27
+      ],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M1_PLACED",
+        "M1_FASTENED"
+      ]
+    },
+    {
+      "process": "M3",
+      "legacy_entity": 4,
+      "station_item_name": "Lead Screw Motor",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "purpose_cn": "丝杠电机及联轴器安装",
+      "required_screw_ids": [
+        18,
+        21
+      ],
+      "required_interface_gates": [
+        "H2P5_EXCHANGE_AND_CLAMP_GATE",
+        "CURRENT_LAYOUT_PATH_GATE"
+      ],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M2_PLACED",
+        "M2_FASTENED"
+      ],
+      "coupling_clamp_operation": "Tighten existing shaft-side NEZI after shaft engagement; motor-side requires verified preassembly or separate acceptance; not a new H4-fed screw"
+    },
+    {
+      "process": "M4",
+      "legacy_entity": 5,
+      "station_item_name": "Adapter Platform",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "purpose_cn": "转接平台落在四滑块上",
+      "required_screw_ids": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M3_PLACED",
+        "M3_FASTENED",
+        "LEAD_COUPLING_ACCEPTED"
+      ]
+    },
+    {
+      "process": "M5",
+      "legacy_entity": 6,
+      "station_item_name": "Legacy6_M5_Worm_Shaft_FK10",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "purpose_cn": "蜗杆轴及 FK10 穿装",
+      "required_screw_ids": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "required_interface_gates": [
+        "M5_INTERNAL_FK10_WORM_FIT_GATE",
+        "M5_LOADED_PATH_GATE",
+        "FK10_STRENGTH_GATE"
+      ],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M4_PLACED",
+        "M4_FASTENED"
+      ]
+    },
+    {
+      "process": "M6",
+      "legacy_entity": 6,
+      "station_item_name": "Legacy6_M6_Worm_Motor_Mount_Coupling",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "purpose_cn": "蜗杆电机 安装件 联轴器结合",
+      "required_screw_ids": [
+        58,
+        59
+      ],
+      "required_interface_gates": [
+        "M5_INTERNAL_FK10_WORM_FIT_GATE",
+        "M6_LOADED_PATH_GATE",
+        "H2P5_EXCHANGE_AND_CLAMP_GATE"
+      ],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M5_INSTALLED_AND_RETAINED",
+        "M5_INTERFACE_ACCEPTED"
+      ],
+      "pending_screw_status": "COPY CAD revised to M5x40. Local endpoint and insertion envelope checks passed; strength, robot path and tool execution remain unvalidated.",
+      "coupling_clamp_operation": "Existing NEZI-1 motor side and NEZI-2 shaft side both require acceptance. No four new screws are consumed. H2.5 exchange and torque/preload remain gated."
+    },
+    {
+      "process": "M7",
+      "legacy_entity": 7,
+      "station_item_name": "Worm Gear",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_A_Infeed",
+      "purpose_cn": "蜗轮组件与转接块及蜗杆结合",
+      "required_screw_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "required_interface_gates": [
+        "M5_INTERNAL_FK10_WORM_FIT_GATE",
+        "ALL_PRIOR_FASTENING_AND_CLAMP_COMPLETE",
+        "CURRENT_LAYOUT_PATH_GATE"
+      ],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M6_INSTALLED_AND_RETAINED",
+        "M6_INTERFACE_ACCEPTED",
+        "WORM_COUPLING_ACCEPTED"
+      ]
+    },
+    {
+      "process": "M8",
+      "legacy_entity": 8,
+      "station_item_name": "Robotic Arm Mounting Plate",
+      "owner": "RA1_PiPER",
+      "conveyor": "Conveyor_B_Infeed",
+      "purpose_cn": "顶部机器人安装板安装",
+      "required_screw_ids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M7_PLACED",
+        "M7_FASTENED"
+      ]
+    },
+    {
+      "process": "OUTPUT_LOAD",
+      "legacy_entity": null,
+      "station_item_name": "ASSEMBLED_CURRENT_PRODUCT",
+      "owner": "RA2_FR5",
+      "conveyor": "Conveyor_Output",
+      "purpose_cn": "从当前实际装配末态转运成品",
+      "required_screw_ids": [],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "M8_PLACED",
+        "M8_FASTENED",
+        "ALL_PRODUCT_CONNECTIONS_ACCEPTED"
+      ]
+    },
+    {
+      "process": "OUTPUT_CONVEY",
+      "legacy_entity": null,
+      "station_item_name": "ASSEMBLED_CURRENT_PRODUCT",
+      "owner": "Conveyor_Output",
+      "conveyor": "Conveyor_Output",
+      "purpose_cn": "成品随输出轴离开",
+      "required_screw_ids": [],
+      "required_interface_gates": [],
+      "current_layout_validated": false,
+      "full_duration_s": null,
+      "recommended_production_preconditions": [
+        "OUTPUT_LOAD_SUPPORTED",
+        "ALL_ROBOTS_CLEAR_OF_OUTPUT"
+      ]
+    }
+  ],
+  "receiving_report": {
+    "robodk_version": "6.2.0.27007",
+    "offline_endpoint": "127.0.0.1:20503",
+    "action_slots": 23,
+    "physical_action_slots": 22,
+    "validated_local_interfaces": 6,
+    "validated_continuous_production_actions": 0,
+    "full_cycle_time_s": null,
+    "real_training_started": false
+  },
+  "no_state_promotion": true,
+  "schema_version": 2,
+  "full_assembly_status": "BLOCKED",
+  "blocking_geometry": {
+    "status": "BLOCKED",
+    "regions": [
+      {
+        "region": 1,
+        "volume_mm3": 184.37850826563846,
+        "approximate_box_native_mm": [
+          -38.30275851306278,
+          22.611580207796564,
+          85.97255672596503,
+          -24.848384549822164,
+          33.24186556398923,
+          99.42694666355497
+        ]
+      },
+      {
+        "region": 2,
+        "volume_mm3": 203.37470746050656,
+        "approximate_box_native_mm": [
+          -39.70319276725952,
+          -1.6358004419204581,
+          84.01192597335861,
+          -22.887753798725786,
+          3.374201557879596,
+          100.82737559378855
+        ]
+      }
+    ],
+    "total_overlap_mm3": 387.753215726145,
+    "source": "Actual BREP intersection in repaired native copy; already present before mounting repair",
+    "conclusion": "Mounting screws and side-bolt geometry can be checked separately; overall worm/FK10 assembly cannot be marked collision-free. Determine actual shaft shoulder and bearing/locknut receiving geometry before any redesign or live deployment.",
+    "no_collision_exemption_granted": true,
+    "diagnostic_step": "Diagnostic_ONLY/FK10_Worm_Interference.STEP"
+  }
+}

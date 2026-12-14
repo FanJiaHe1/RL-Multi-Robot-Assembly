@@ -1,0 +1,62 @@
+{
+  "station": "Group14_3Robot_Repaired",
+  "runmode": 1,
+  "FR5_world_base": [
+    [
+      6.123233995736766e-17,
+      -1.0,
+      0.0,
+      2350.0
+    ],
+    [
+      1.0,
+      6.123233995736766e-17,
+      0.0,
+      250.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      700.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "global_collision_on": true,
+  "collisions_after_save_and_map_restore": [],
+  "boundary_fail": [],
+  "RA1_mount_to_flange": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "main_state": "Nine main components restored to infeed frames; 26 screws restored to inventory; robots at waiting poses",
+  "restored_objects_checked": 35,
+  "restore_map_after_reopen_required": true
+}

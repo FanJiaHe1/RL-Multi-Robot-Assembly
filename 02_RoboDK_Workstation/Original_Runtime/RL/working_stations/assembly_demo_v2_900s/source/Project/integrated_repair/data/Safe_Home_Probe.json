@@ -1,0 +1,316 @@
+{
+  "scope": "Static reset-pose selection; no path from the previous state is claimed",
+  "initial": {
+    "RA1_PiPER": [
+      0.0,
+      70.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "RA2_FR5": [
+      0.0,
+      -90.0,
+      -90.0,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "RA3_PiPER": [
+      0.0,
+      70.0,
+      -70.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "candidates": [
+    {
+      "joints": {
+        "RA1_PiPER": [
+          90,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ],
+        "RA2_FR5": [
+          0,
+          -90,
+          -90,
+          0,
+          90,
+          0
+        ],
+        "RA3_PiPER": [
+          140,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ]
+      },
+      "collisions": [],
+      "boundary_fail": [
+        [
+          "Floor_Concept",
+          {
+            "min": [
+              0.0,
+              -1215.0,
+              -30.0
+            ],
+            "max": [
+              12200.0,
+              1215.0,
+              0.0
+            ],
+            "size": [
+              12200.0,
+              2430.0,
+              30.0
+            ]
+          }
+        ],
+        [
+          "Conveyor_A_Infeed_Spare_CarrierPlate_ON_FLOOR",
+          {
+            "min": [
+              3725.0,
+              325.0,
+              -15.0
+            ],
+            "max": [
+              3975.0,
+              575.0,
+              15.0
+            ],
+            "size": [
+              250.0,
+              250.0,
+              30.0
+            ]
+          }
+        ],
+        [
+          "Conveyor_B_Infeed_Spare_CarrierPlate_ON_FLOOR",
+          {
+            "min": [
+              3725.0,
+              675.0,
+              -15.0
+            ],
+            "max": [
+              3975.0,
+              925.0,
+              15.0
+            ],
+            "size": [
+              250.0,
+              250.0,
+              30.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "joints": {
+        "RA1_PiPER": [
+          90,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ],
+        "RA2_FR5": [
+          0,
+          -90,
+          90,
+          -90,
+          -90,
+          0
+        ],
+        "RA3_PiPER": [
+          140,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ]
+      },
+      "collisions": [],
+      "boundary_fail": [
+        [
+          "Floor_Concept",
+          {
+            "min": [
+              0.0,
+              -1215.0,
+              -30.0
+            ],
+            "max": [
+              12200.0,
+              1215.0,
+              0.0
+            ],
+            "size": [
+              12200.0,
+              2430.0,
+              30.0
+            ]
+          }
+        ],
+        [
+          "Conveyor_A_Infeed_Spare_CarrierPlate_ON_FLOOR",
+          {
+            "min": [
+              3725.0,
+              325.0,
+              -15.0
+            ],
+            "max": [
+              3975.0,
+              575.0,
+              15.0
+            ],
+            "size": [
+              250.0,
+              250.0,
+              30.0
+            ]
+          }
+        ],
+        [
+          "Conveyor_B_Infeed_Spare_CarrierPlate_ON_FLOOR",
+          {
+            "min": [
+              3725.0,
+              675.0,
+              -15.0
+            ],
+            "max": [
+              3975.0,
+              925.0,
+              15.0
+            ],
+            "size": [
+              250.0,
+              250.0,
+              30.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "joints": {
+        "RA1_PiPER": [
+          120,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ],
+        "RA2_FR5": [
+          0,
+          -90,
+          90,
+          -90,
+          -90,
+          0
+        ],
+        "RA3_PiPER": [
+          -140,
+          70,
+          -70,
+          0,
+          0,
+          0
+        ]
+      },
+      "collisions": [],
+      "boundary_fail": [
+        [
+          "Floor_Concept",
+          {
+            "min": [
+              0.0,
+              -1215.0,
+              -30.0
+            ],
+            "max": [
+              12200.0,
+              1215.0,
+              0.0
+            ],
+            "size": [
+              12200.0,
+              2430.0,
+              30.0
+            ]
+          }
+        ],
+        [
+          "Conveyor_B_Infeed_Spare_CarrierPlate_ON_FLOOR",
+          {
+            "min": [
+              3725.0,
+              675.0,
+              -15.0
+            ],
+            "max": [
+              3975.0,
+              925.0,
+              15.0
+            ],
+            "size": [
+              250.0,
+              250.0,
+              30.0
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "selected": {
+    "RA1_PiPER": [
+      90,
+      70,
+      -70,
+      0,
+      0,
+      0
+    ],
+    "RA2_FR5": [
+      0,
+      -90,
+      -90,
+      0,
+      90,
+      0
+    ],
+    "RA3_PiPER": [
+      140,
+      70,
+      -70,
+      0,
+      0,
+      0
+    ]
+  },
+  "final_recheck": {
+    "collisions": [],
+    "boundary_fail": [],
+    "spare_plates_corrected": true,
+    "ground_slab_z_below_floor_excluded_only": true
+  }
+}
